@@ -494,9 +494,10 @@ def crowd_factor(asset: dict, data, as_of: pd.Timestamp | None = None) -> Factor
     long_share = float(df["small_long"].iloc[-1]) / total * 100 if total > 0 else 50.0
     res.score = pts
     res.available = True
-    res.value = f"Kleinspekulanten {fmt(long_share, 0)} % long"
-    res.detail = (f"Index {fmt(idx, 0)} von 100 (52 Wochen) · CFTC, nicht meldepflichtige Positionen · "
-                  f"kontra: stark long = bearish")
+    lage = ("so long wie selten" if idx >= 65 else "so wenig long wie selten" if idx <= 35 else "durchschnittlich")
+    res.value = f"Kleinspekulanten {lage} (Index {fmt(idx, 0)}/100)"
+    res.detail = (f"{fmt(long_share, 0)} % ihrer Positionen long; Index = Lage in der 52-Wochen-Spanne · "
+                  f"CFTC, nicht meldepflichtige Positionen · kontra: ungewöhnlich viele Longs = bearish")
     res.source = "CFTC"
     res.date = df.index[-1].strftime("%Y-%m-%d")
     res.period = f"Stand {df.index[-1].strftime('%d.%m.%Y')}"
