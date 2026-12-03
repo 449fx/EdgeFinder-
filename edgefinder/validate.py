@@ -162,7 +162,12 @@ def _tv_cross(data, snap) -> list[Check]:
             continue
         dec = a.get("decimals", 2)
         ours = float(p.iloc[-1])
-        diff = abs(ours / ref["close"] - 1) * 100
+        cands = [abs(ours / ref["close"] - 1)]
+        if len(p) > 1:   # TradingView noch auf dem Vortagesschluss (Verzögerung zur Börseneröffnung)
+            cands.append(abs(float(p.iloc[-2]) / ref["close"] - 1))
+        if ref.get("change") is not None and ref["change"] > -99:   # unsere Quelle noch auf dem Vortag
+            cands.append(abs(ours / (ref["close"] / (1 + ref["change"] / 100)) - 1))
+        diff = min(cands) * 100
         part = f"{a['name']} {factors.fmt(diff, 2)} %"
         if diff > _TV_TOL.get(a["id"], 0.5):
             bad.append(f"{a['name']}: Kurs hier {factors.fmt(ours, dec)}, TradingView {factors.fmt(ref['close'], dec)}")

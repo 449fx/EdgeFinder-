@@ -184,4 +184,4 @@ FACTOR_ORDER = MARKET_FACTORS + [f["key"] for f in MACRO_FACTORS]
 
 # Rückrechnung der Historie (wöchentlich)
 BACKFILL_WEEKS = 156        # 3 Jahre
-BACKFILL_VERSION = 5        # erhöhen, wenn sich die Rechenlogik ändert -> Verlauf wird neu berechnet
+BACKFILL_VERSION = 6        # erhöhen, wenn sich die Rechenlogik ändert -> Verlauf wird neu berechnet

@@ -281,3 +281,22 @@ def test_tradingview_crosscheck():
     b.screener["XAUUSD"]["sma200"] = tr.metrics["sma_slow"] * 1.05
     by = {c.name: c for c in validate.run_checks(b, snap, hist, NOW)[0]}
     assert by["Gegenprobe TradingView"].status == "warn"
+
+
+def test_cnbc_drops_weekend_copies_and_tv_delay_tolerated():
+    from edgefinder import fetch
+    bars = [{"tradeTime": d.strftime("%Y%m%d000000"), "close": str(100 + i)}
+            for i, d in enumerate(pd.date_range("2026-11-16", "2026-11-30"))]
+    s = fetch.parse_cnbc({"barData": {"priceBars": bars}})
+    assert (s.index.dayofweek < 5).all() and len(s) == 11
+    b = make_bundle()
+    snap = factors.snapshot(b)
+    prev = float(b.prices["SPX500"].iloc[-2])
+    b.prices["SPX500"].iloc[-1] = prev * 0.99                       # Eröffnung: -1 %, TradingView noch alt
+    b.screener = {"SPX500": {"symbol": "SP:SPX", "close": prev, "change": 0.1, "sma50": None, "sma200": None}}
+    hist = pd.DataFrame(factors.history_rows(snap, pd.Timestamp("2026-12-03"), "live"))
+    by = {c.name: c for c in validate.run_checks(b, snap, hist, NOW)[0]}
+    assert by["Gegenprobe TradingView"].status == "ok"
+    b.screener["SPX500"]["close"] = prev * 1.03                     # echter Fehler wird erkannt
+    by = {c.name: c for c in validate.run_checks(b, snap, hist, NOW)[0]}
+    assert by["Gegenprobe TradingView"].status == "warn"

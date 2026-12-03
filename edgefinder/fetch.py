@@ -479,7 +479,10 @@ def parse_cnbc(payload: dict, symbol: str = "") -> pd.Series:
     idx = pd.to_datetime([str(b.get("tradeTime", ""))[:8] for b in bars], format="%Y%m%d", errors="coerce")
     vals = pd.to_numeric(pd.Series([b.get("close") for b in bars]), errors="coerce").to_numpy()
     s = pd.Series(vals, index=idx, name=symbol)
-    return s[s.index.notna()]
+    s = s[s.index.notna()]
+    # CNBC liefert seit 2025 auch Samstag/Sonntag (Kopie des Freitagskurses). Weg damit, sonst
+    # umfassen 200 "Tage" nur gut 7 statt 9 Monate und die gleitenden Durchschnitte stimmen nicht.
+    return s[s.index.dayofweek < 5]
 
 
 def fetch_cnbc(symbol: str, start: str = "2000-01-01") -> pd.Series:
@@ -542,7 +545,7 @@ def fetch_spot(metal: str, live_out: dict, use_cache: bool = False) -> pd.Series
         hist = _load_cache("spot", metal)
         if hist is None or not len(hist):
             raise RuntimeError("kein Spot-Zwischenspeicher")
-        hist = _check_prices(hist)
+        hist = _check_prices(hist[hist.index.dayofweek < 5])
     else:
         hist = fetch_cnbc(f"{metal}=")
         _save_cache("spot", metal, hist)
