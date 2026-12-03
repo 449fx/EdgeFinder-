@@ -123,4 +123,4 @@ FACTOR_ORDER = ["cot", "season", "trend", "gdp", "industry", "retail", "sentimen
 
 # Rückrechnung der Historie (wöchentlich)
 BACKFILL_WEEKS = 156        # 3 Jahre
-BACKFILL_VERSION = 2        # erhöhen, wenn sich die Rechenlogik ändert -> Verlauf wird neu berechnet
+BACKFILL_VERSION = 3        # erhöhen, wenn sich die Rechenlogik ändert -> Verlauf wird neu berechnet

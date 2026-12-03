@@ -374,7 +374,8 @@ def backfill(data, end: pd.Timestamp, weeks: int = config.BACKFILL_WEEKS) -> pd.
     """Wöchentliche Rückrechnung (freitags) mit Veröffentlichungsverzögerung."""
     end = pd.Timestamp(end).normalize()
     last_friday = end - pd.Timedelta(days=(end.weekday() - 4) % 7)
-    days = [last_friday - pd.Timedelta(weeks=w) for w in range(weeks, 0, -1)]
+    days = [last_friday - pd.Timedelta(weeks=w) for w in range(weeks - 1, -1, -1)]
+    days = [d for d in days if d < end]   # heute kommt aus dem Live-Lauf
     rows = []
     for d in days:
         assets, _ = snapshot(data, as_of=d)
