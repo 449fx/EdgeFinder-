@@ -1,30 +1,30 @@
 {
- "generated_at": "2026-12-03T14:04+01:00",
- "generated_label": "03.12.2026, 14:04 Uhr",
+ "generated_at": "2026-12-03T14:16+01:00",
+ "generated_label": "03.12.2026, 14:16 Uhr",
  "thresholds": {
   "very": 8,
   "mild": 3
  },
  "bias": {
   "XAUUSD": {
-   "total": -3,
+   "total": -7,
    "label": "Bearish"
   },
   "XAGUSD": {
-   "total": -4,
-   "label": "Bearish"
+   "total": -8,
+   "label": "Very bearish"
   },
   "DXY": {
-   "total": 3,
+   "total": 7,
    "label": "Bullish"
   },
   "SPX500": {
-   "total": 4,
-   "label": "Bullish"
-  },
-  "NAS100": {
    "total": -2,
    "label": "Neutral"
+  },
+  "NAS100": {
+   "total": -8,
+   "label": "Very bearish"
   }
  },
  "assets": [
@@ -32,12 +32,12 @@
    "id": "XAUUSD",
    "name": "Gold",
    "ticker": "XAU/USD",
-   "total": -3,
+   "total": -7,
    "label": "Bearish",
-   "n_factors": 3,
-   "max_abs": 6,
+   "n_factors": 12,
+   "max_abs": 24,
    "price": {
-    "last": 3782.800048828125,
+    "last": 3786.199951171875,
     "date": "2026-12-03"
    },
    "price_source": "Yahoo Finance GC=F",
@@ -87,14 +87,14 @@
      "usd_score": null,
      "available": true,
      "value": "Kurs unter SMA200",
-     "detail": "Kurs 3.782,8 · SMA50 3.994,2 (fallend) · SMA200 4.389,9",
+     "detail": "Kurs 3.786,2 · SMA50 3.994,3 (fallend) · SMA200 4.389,9",
      "date": "2026-12-03",
      "period": "Stand 03.12.2026",
      "metrics": {
-      "close": 3782.800048828125,
-      "sma_fast": 3994.2419921875,
-      "sma_slow": 4389.908997802734,
-      "slope": -148.92598632812496
+      "close": 3786.199951171875,
+      "sma_fast": 3994.309990234375,
+      "sma_slow": 4389.9259973144535,
+      "slope": -148.85798828124962
      }
     },
     {
@@ -102,70 +102,90 @@
      "short": "BIP",
      "label": "BIP-Wachstum (real, annualisiert)",
      "kind": "growth",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": -2,
+     "usd_score": 2,
+     "available": true,
+     "value": "4,3 %",
+     "detail": "Ø der 2 Quartale davor: 2,3 %",
+     "date": "2026-07-01",
+     "period": "Q3 2026",
+     "metrics": {
+      "latest": 4.3,
+      "base": 2.3499999999999996,
+      "z": 0.974
+     }
     },
     {
      "key": "industry",
      "short": "Industrie",
      "label": "Industrieproduktion",
      "kind": "growth",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": 2,
+     "usd_score": -2,
+     "available": true,
+     "value": "−0,4 % ggü. Vormonat",
+     "detail": "Ø der 3 Monate davor: +0,2 %",
+     "date": "2026-10-01",
+     "period": "Okt 2026",
+     "metrics": {
+      "latest": -0.4250159478371818,
+      "base": 0.22736722061689565,
+      "z": -1.238
+     }
     },
     {
      "key": "retail",
      "short": "Konsum",
      "label": "Einzelhandelsumsatz",
      "kind": "growth",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": 1,
+     "usd_score": -1,
+     "available": true,
+     "value": "+0,2 % ggü. Vormonat",
+     "detail": "Ø der 3 Monate davor: +0,6 %",
+     "date": "2026-10-01",
+     "period": "Okt 2026",
+     "metrics": {
+      "latest": 0.21201735247515785,
+      "base": 0.6239735123250435,
+      "z": -0.442
+     }
     },
     {
      "key": "sentiment",
      "short": "Stimmung",
      "label": "Verbraucherstimmung (Uni Michigan)",
      "kind": "growth",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": 1,
+     "usd_score": -1,
+     "available": true,
+     "value": "48,0 Pkt.",
+     "detail": "Ø der 3 Monate davor: 51,7 Pkt.",
+     "date": "2026-10-01",
+     "period": "Okt 2026",
+     "metrics": {
+      "latest": 48.0,
+      "base": 51.666666666666664,
+      "z": -0.532
+     }
     },
     {
      "key": "jobs",
      "short": "Jobs",
      "label": "Neue Stellen (NFP)",
      "kind": "labor",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": -1,
+     "usd_score": 1,
+     "available": true,
+     "value": "+165 Tsd.",
+     "detail": "Ø der 3 Monate davor: +79 Tsd.",
+     "date": "2026-10-01",
+     "period": "Okt 2026",
+     "metrics": {
+      "latest": 165.0,
+      "base": 78.66666666666667,
+      "z": 0.771
+     }
     },
     {
      "key": "unemployment",
@@ -173,55 +193,69 @@
      "label": "Arbeitslosenquote",
      "kind": "labor",
      "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "usd_score": 0,
+     "available": true,
+     "value": "4,1 %",
+     "detail": "Ø der 3 Monate davor: 4,1 %",
+     "date": "2026-10-01",
+     "period": "Okt 2026",
+     "metrics": {
+      "latest": 4.1,
+      "base": 4.133333333333333,
+      "z": -0.27
+     }
     },
     {
      "key": "inflation",
      "short": "Inflation",
      "label": "Inflation (CPI ggü. Vorjahr)",
      "kind": "inflation",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": -2,
+     "usd_score": 2,
+     "available": true,
+     "value": "4,1 %",
+     "detail": "Ø der 3 Monate davor: 3,8 %",
+     "date": "2026-10-01",
+     "period": "Okt 2026",
+     "metrics": {
+      "latest": 4.080556369412025,
+      "base": 3.758673267163452,
+      "z": 0.72
+     }
     },
     {
      "key": "rates",
      "short": "Zinsen",
      "label": "Zinserwartung (2-jährige US-Rendite)",
      "kind": "rates",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": -1,
+     "usd_score": 1,
+     "available": true,
+     "value": "4,84 %",
+     "detail": "+0,23 Prozentpunkte in 1 Monat",
+     "date": "2026-12-01",
+     "period": "01.12.2026",
+     "metrics": {
+      "latest": 4.84,
+      "change_1m": 0.22999999999999954
+     }
     },
     {
      "key": "realrates",
      "short": "Realzins",
      "label": "Realzins (10-jährige TIPS-Rendite)",
      "kind": "rates",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": -2,
+     "usd_score": 2,
+     "available": true,
+     "value": "2,88 %",
+     "detail": "+0,25 Prozentpunkte in 1 Monat",
+     "date": "2026-12-01",
+     "period": "01.12.2026",
+     "metrics": {
+      "latest": 2.88,
+      "change_1m": 0.25
+     }
     }
    ]
   },
@@ -229,12 +263,12 @@
    "id": "XAGUSD",
    "name": "Silber",
    "ticker": "XAG/USD",
-   "total": -4,
-   "label": "Bearish",
-   "n_factors": 3,
-   "max_abs": 6,
+   "total": -8,
+   "label": "Very bearish",
+   "n_factors": 12,
+   "max_abs": 24,
    "price": {
-    "last": 46.51499938964844,
+    "last": 46.48500061035156,
     "date": "2026-12-03"
    },
    "price_source": "Yahoo Finance SI=F",
@@ -284,14 +318,14 @@
      "usd_score": null,
      "available": true,
      "value": "Kurs unter SMA200",
-     "detail": "Kurs 46,51 · SMA50 52,87 (fallend) · SMA200 66,09",
+     "detail": "Kurs 46,49 · SMA50 52,87 (fallend) · SMA200 66,09",
      "date": "2026-12-03",
      "period": "Stand 03.12.2026",
      "metrics": {
-      "close": 46.51499938964844,
-      "sma_fast": 52.86995994567871,
-      "sma_slow": 66.09218481063843,
-      "slope": -4.3818601226806635
+      "close": 46.48500061035156,
+      "sma_fast": 52.86935997009277,
+      "sma_slow": 66.09203481674194,
+      "slope": -4.382460098266598
      }
     },
     {
@@ -299,70 +333,90 @@
      "short": "BIP",
      "label": "BIP-Wachstum (real, annualisiert)",
      "kind": "growth",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": -2,
+     "usd_score": 2,
+     "available": true,
+     "value": "4,3 %",
+     "detail": "Ø der 2 Quartale davor: 2,3 %",
+     "date": "2026-07-01",
+     "period": "Q3 2026",
+     "metrics": {
+      "latest": 4.3,
+      "base": 2.3499999999999996,
+      "z": 0.974
+     }
     },
     {
      "key": "industry",
      "short": "Industrie",
      "label": "Industrieproduktion",
      "kind": "growth",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": 2,
+     "usd_score": -2,
+     "available": true,
+     "value": "−0,4 % ggü. Vormonat",
+     "detail": "Ø der 3 Monate davor: +0,2 %",
+     "date": "2026-10-01",
+     "period": "Okt 2026",
+     "metrics": {
+      "latest": -0.4250159478371818,
+      "base": 0.22736722061689565,
+      "z": -1.238
+     }
     },
     {
      "key": "retail",
      "short": "Konsum",
      "label": "Einzelhandelsumsatz",
      "kind": "growth",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": 1,
+     "usd_score": -1,
+     "available": true,
+     "value": "+0,2 % ggü. Vormonat",
+     "detail": "Ø der 3 Monate davor: +0,6 %",
+     "date": "2026-10-01",
+     "period": "Okt 2026",
+     "metrics": {
+      "latest": 0.21201735247515785,
+      "base": 0.6239735123250435,
+      "z": -0.442
+     }
     },
     {
      "key": "sentiment",
      "short": "Stimmung",
      "label": "Verbraucherstimmung (Uni Michigan)",
      "kind": "growth",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": 1,
+     "usd_score": -1,
+     "available": true,
+     "value": "48,0 Pkt.",
+     "detail": "Ø der 3 Monate davor: 51,7 Pkt.",
+     "date": "2026-10-01",
+     "period": "Okt 2026",
+     "metrics": {
+      "latest": 48.0,
+      "base": 51.666666666666664,
+      "z": -0.532
+     }
     },
     {
      "key": "jobs",
      "short": "Jobs",
      "label": "Neue Stellen (NFP)",
      "kind": "labor",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": -1,
+     "usd_score": 1,
+     "available": true,
+     "value": "+165 Tsd.",
+     "detail": "Ø der 3 Monate davor: +79 Tsd.",
+     "date": "2026-10-01",
+     "period": "Okt 2026",
+     "metrics": {
+      "latest": 165.0,
+      "base": 78.66666666666667,
+      "z": 0.771
+     }
     },
     {
      "key": "unemployment",
@@ -370,55 +424,69 @@
      "label": "Arbeitslosenquote",
      "kind": "labor",
      "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "usd_score": 0,
+     "available": true,
+     "value": "4,1 %",
+     "detail": "Ø der 3 Monate davor: 4,1 %",
+     "date": "2026-10-01",
+     "period": "Okt 2026",
+     "metrics": {
+      "latest": 4.1,
+      "base": 4.133333333333333,
+      "z": -0.27
+     }
     },
     {
      "key": "inflation",
      "short": "Inflation",
      "label": "Inflation (CPI ggü. Vorjahr)",
      "kind": "inflation",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": -2,
+     "usd_score": 2,
+     "available": true,
+     "value": "4,1 %",
+     "detail": "Ø der 3 Monate davor: 3,8 %",
+     "date": "2026-10-01",
+     "period": "Okt 2026",
+     "metrics": {
+      "latest": 4.080556369412025,
+      "base": 3.758673267163452,
+      "z": 0.72
+     }
     },
     {
      "key": "rates",
      "short": "Zinsen",
      "label": "Zinserwartung (2-jährige US-Rendite)",
      "kind": "rates",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": -1,
+     "usd_score": 1,
+     "available": true,
+     "value": "4,84 %",
+     "detail": "+0,23 Prozentpunkte in 1 Monat",
+     "date": "2026-12-01",
+     "period": "01.12.2026",
+     "metrics": {
+      "latest": 4.84,
+      "change_1m": 0.22999999999999954
+     }
     },
     {
      "key": "realrates",
      "short": "Realzins",
      "label": "Realzins (10-jährige TIPS-Rendite)",
      "kind": "rates",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": -2,
+     "usd_score": 2,
+     "available": true,
+     "value": "2,88 %",
+     "detail": "+0,25 Prozentpunkte in 1 Monat",
+     "date": "2026-12-01",
+     "period": "01.12.2026",
+     "metrics": {
+      "latest": 2.88,
+      "change_1m": 0.25
+     }
     }
    ]
   },
@@ -426,12 +494,12 @@
    "id": "DXY",
    "name": "Dollar-Index",
    "ticker": "DXY",
-   "total": 3,
+   "total": 7,
    "label": "Bullish",
-   "n_factors": 3,
-   "max_abs": 6,
+   "n_factors": 12,
+   "max_abs": 24,
    "price": {
-    "last": 104.86100006103516,
+    "last": 104.91100311279297,
     "date": "2026-12-03"
    },
    "price_source": "Yahoo Finance DX-Y.NYB",
@@ -481,14 +549,14 @@
      "usd_score": null,
      "available": true,
      "value": "Kurs über SMA200",
-     "detail": "Kurs 104,86 · SMA50 102,54 (steigend) · SMA200 100,30",
+     "detail": "Kurs 104,91 · SMA50 102,54 (steigend) · SMA200 100,30",
      "date": "2026-12-03",
      "period": "Stand 03.12.2026",
      "metrics": {
-      "close": 104.86100006103516,
-      "sma_fast": 102.53862030029296,
-      "sma_slow": 100.29795520782471,
-      "slope": 0.8426199340820233
+      "close": 104.91100311279297,
+      "sma_fast": 102.53962036132812,
+      "sma_slow": 100.2982052230835,
+      "slope": 0.8436199951171801
      }
     },
     {
@@ -496,70 +564,90 @@
      "short": "BIP",
      "label": "BIP-Wachstum (real, annualisiert)",
      "kind": "growth",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": 2,
+     "usd_score": 2,
+     "available": true,
+     "value": "4,3 %",
+     "detail": "Ø der 2 Quartale davor: 2,3 %",
+     "date": "2026-07-01",
+     "period": "Q3 2026",
+     "metrics": {
+      "latest": 4.3,
+      "base": 2.3499999999999996,
+      "z": 0.974
+     }
     },
     {
      "key": "industry",
      "short": "Industrie",
      "label": "Industrieproduktion",
      "kind": "growth",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": -2,
+     "usd_score": -2,
+     "available": true,
+     "value": "−0,4 % ggü. Vormonat",
+     "detail": "Ø der 3 Monate davor: +0,2 %",
+     "date": "2026-10-01",
+     "period": "Okt 2026",
+     "metrics": {
+      "latest": -0.4250159478371818,
+      "base": 0.22736722061689565,
+      "z": -1.238
+     }
     },
     {
      "key": "retail",
      "short": "Konsum",
      "label": "Einzelhandelsumsatz",
      "kind": "growth",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": -1,
+     "usd_score": -1,
+     "available": true,
+     "value": "+0,2 % ggü. Vormonat",
+     "detail": "Ø der 3 Monate davor: +0,6 %",
+     "date": "2026-10-01",
+     "period": "Okt 2026",
+     "metrics": {
+      "latest": 0.21201735247515785,
+      "base": 0.6239735123250435,
+      "z": -0.442
+     }
     },
     {
      "key": "sentiment",
      "short": "Stimmung",
      "label": "Verbraucherstimmung (Uni Michigan)",
      "kind": "growth",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": -1,
+     "usd_score": -1,
+     "available": true,
+     "value": "48,0 Pkt.",
+     "detail": "Ø der 3 Monate davor: 51,7 Pkt.",
+     "date": "2026-10-01",
+     "period": "Okt 2026",
+     "metrics": {
+      "latest": 48.0,
+      "base": 51.666666666666664,
+      "z": -0.532
+     }
     },
     {
      "key": "jobs",
      "short": "Jobs",
      "label": "Neue Stellen (NFP)",
      "kind": "labor",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": 1,
+     "usd_score": 1,
+     "available": true,
+     "value": "+165 Tsd.",
+     "detail": "Ø der 3 Monate davor: +79 Tsd.",
+     "date": "2026-10-01",
+     "period": "Okt 2026",
+     "metrics": {
+      "latest": 165.0,
+      "base": 78.66666666666667,
+      "z": 0.771
+     }
     },
     {
      "key": "unemployment",
@@ -567,55 +655,69 @@
      "label": "Arbeitslosenquote",
      "kind": "labor",
      "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "usd_score": 0,
+     "available": true,
+     "value": "4,1 %",
+     "detail": "Ø der 3 Monate davor: 4,1 %",
+     "date": "2026-10-01",
+     "period": "Okt 2026",
+     "metrics": {
+      "latest": 4.1,
+      "base": 4.133333333333333,
+      "z": -0.27
+     }
     },
     {
      "key": "inflation",
      "short": "Inflation",
      "label": "Inflation (CPI ggü. Vorjahr)",
      "kind": "inflation",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": 2,
+     "usd_score": 2,
+     "available": true,
+     "value": "4,1 %",
+     "detail": "Ø der 3 Monate davor: 3,8 %",
+     "date": "2026-10-01",
+     "period": "Okt 2026",
+     "metrics": {
+      "latest": 4.080556369412025,
+      "base": 3.758673267163452,
+      "z": 0.72
+     }
     },
     {
      "key": "rates",
      "short": "Zinsen",
      "label": "Zinserwartung (2-jährige US-Rendite)",
      "kind": "rates",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": 1,
+     "usd_score": 1,
+     "available": true,
+     "value": "4,84 %",
+     "detail": "+0,23 Prozentpunkte in 1 Monat",
+     "date": "2026-12-01",
+     "period": "01.12.2026",
+     "metrics": {
+      "latest": 4.84,
+      "change_1m": 0.22999999999999954
+     }
     },
     {
      "key": "realrates",
      "short": "Realzins",
      "label": "Realzins (10-jährige TIPS-Rendite)",
      "kind": "rates",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": 2,
+     "usd_score": 2,
+     "available": true,
+     "value": "2,88 %",
+     "detail": "+0,25 Prozentpunkte in 1 Monat",
+     "date": "2026-12-01",
+     "period": "01.12.2026",
+     "metrics": {
+      "latest": 2.88,
+      "change_1m": 0.25
+     }
     }
    ]
   },
@@ -623,10 +725,10 @@
    "id": "SPX500",
    "name": "S&P 500",
    "ticker": "SPX",
-   "total": 4,
-   "label": "Bullish",
-   "n_factors": 3,
-   "max_abs": 6,
+   "total": -2,
+   "label": "Neutral",
+   "n_factors": 12,
+   "max_abs": 24,
    "price": {
     "last": 7401.259765625,
     "date": "2026-12-02"
@@ -693,70 +795,90 @@
      "short": "BIP",
      "label": "BIP-Wachstum (real, annualisiert)",
      "kind": "growth",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": 2,
+     "usd_score": 2,
+     "available": true,
+     "value": "4,3 %",
+     "detail": "Ø der 2 Quartale davor: 2,3 %",
+     "date": "2026-07-01",
+     "period": "Q3 2026",
+     "metrics": {
+      "latest": 4.3,
+      "base": 2.3499999999999996,
+      "z": 0.974
+     }
     },
     {
      "key": "industry",
      "short": "Industrie",
      "label": "Industrieproduktion",
      "kind": "growth",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": -2,
+     "usd_score": -2,
+     "available": true,
+     "value": "−0,4 % ggü. Vormonat",
+     "detail": "Ø der 3 Monate davor: +0,2 %",
+     "date": "2026-10-01",
+     "period": "Okt 2026",
+     "metrics": {
+      "latest": -0.4250159478371818,
+      "base": 0.22736722061689565,
+      "z": -1.238
+     }
     },
     {
      "key": "retail",
      "short": "Konsum",
      "label": "Einzelhandelsumsatz",
      "kind": "growth",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": -1,
+     "usd_score": -1,
+     "available": true,
+     "value": "+0,2 % ggü. Vormonat",
+     "detail": "Ø der 3 Monate davor: +0,6 %",
+     "date": "2026-10-01",
+     "period": "Okt 2026",
+     "metrics": {
+      "latest": 0.21201735247515785,
+      "base": 0.6239735123250435,
+      "z": -0.442
+     }
     },
     {
      "key": "sentiment",
      "short": "Stimmung",
      "label": "Verbraucherstimmung (Uni Michigan)",
      "kind": "growth",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": -1,
+     "usd_score": -1,
+     "available": true,
+     "value": "48,0 Pkt.",
+     "detail": "Ø der 3 Monate davor: 51,7 Pkt.",
+     "date": "2026-10-01",
+     "period": "Okt 2026",
+     "metrics": {
+      "latest": 48.0,
+      "base": 51.666666666666664,
+      "z": -0.532
+     }
     },
     {
      "key": "jobs",
      "short": "Jobs",
      "label": "Neue Stellen (NFP)",
      "kind": "labor",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": 1,
+     "usd_score": 1,
+     "available": true,
+     "value": "+165 Tsd.",
+     "detail": "Ø der 3 Monate davor: +79 Tsd.",
+     "date": "2026-10-01",
+     "period": "Okt 2026",
+     "metrics": {
+      "latest": 165.0,
+      "base": 78.66666666666667,
+      "z": 0.771
+     }
     },
     {
      "key": "unemployment",
@@ -764,55 +886,69 @@
      "label": "Arbeitslosenquote",
      "kind": "labor",
      "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "usd_score": 0,
+     "available": true,
+     "value": "4,1 %",
+     "detail": "Ø der 3 Monate davor: 4,1 %",
+     "date": "2026-10-01",
+     "period": "Okt 2026",
+     "metrics": {
+      "latest": 4.1,
+      "base": 4.133333333333333,
+      "z": -0.27
+     }
     },
     {
      "key": "inflation",
      "short": "Inflation",
      "label": "Inflation (CPI ggü. Vorjahr)",
      "kind": "inflation",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": -2,
+     "usd_score": 2,
+     "available": true,
+     "value": "4,1 %",
+     "detail": "Ø der 3 Monate davor: 3,8 %",
+     "date": "2026-10-01",
+     "period": "Okt 2026",
+     "metrics": {
+      "latest": 4.080556369412025,
+      "base": 3.758673267163452,
+      "z": 0.72
+     }
     },
     {
      "key": "rates",
      "short": "Zinsen",
      "label": "Zinserwartung (2-jährige US-Rendite)",
      "kind": "rates",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": -1,
+     "usd_score": 1,
+     "available": true,
+     "value": "4,84 %",
+     "detail": "+0,23 Prozentpunkte in 1 Monat",
+     "date": "2026-12-01",
+     "period": "01.12.2026",
+     "metrics": {
+      "latest": 4.84,
+      "change_1m": 0.22999999999999954
+     }
     },
     {
      "key": "realrates",
      "short": "Realzins",
      "label": "Realzins (10-jährige TIPS-Rendite)",
      "kind": "rates",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": -2,
+     "usd_score": 2,
+     "available": true,
+     "value": "2,88 %",
+     "detail": "+0,25 Prozentpunkte in 1 Monat",
+     "date": "2026-12-01",
+     "period": "01.12.2026",
+     "metrics": {
+      "latest": 2.88,
+      "change_1m": 0.25
+     }
     }
    ]
   },
@@ -820,10 +956,10 @@
    "id": "NAS100",
    "name": "Nasdaq 100",
    "ticker": "NDX",
-   "total": -2,
-   "label": "Neutral",
-   "n_factors": 3,
-   "max_abs": 6,
+   "total": -8,
+   "label": "Very bearish",
+   "n_factors": 12,
+   "max_abs": 24,
    "price": {
     "last": 27367.560546875,
     "date": "2026-12-02"
@@ -890,70 +1026,90 @@
      "short": "BIP",
      "label": "BIP-Wachstum (real, annualisiert)",
      "kind": "growth",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": 2,
+     "usd_score": 2,
+     "available": true,
+     "value": "4,3 %",
+     "detail": "Ø der 2 Quartale davor: 2,3 %",
+     "date": "2026-07-01",
+     "period": "Q3 2026",
+     "metrics": {
+      "latest": 4.3,
+      "base": 2.3499999999999996,
+      "z": 0.974
+     }
     },
     {
      "key": "industry",
      "short": "Industrie",
      "label": "Industrieproduktion",
      "kind": "growth",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": -2,
+     "usd_score": -2,
+     "available": true,
+     "value": "−0,4 % ggü. Vormonat",
+     "detail": "Ø der 3 Monate davor: +0,2 %",
+     "date": "2026-10-01",
+     "period": "Okt 2026",
+     "metrics": {
+      "latest": -0.4250159478371818,
+      "base": 0.22736722061689565,
+      "z": -1.238
+     }
     },
     {
      "key": "retail",
      "short": "Konsum",
      "label": "Einzelhandelsumsatz",
      "kind": "growth",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": -1,
+     "usd_score": -1,
+     "available": true,
+     "value": "+0,2 % ggü. Vormonat",
+     "detail": "Ø der 3 Monate davor: +0,6 %",
+     "date": "2026-10-01",
+     "period": "Okt 2026",
+     "metrics": {
+      "latest": 0.21201735247515785,
+      "base": 0.6239735123250435,
+      "z": -0.442
+     }
     },
     {
      "key": "sentiment",
      "short": "Stimmung",
      "label": "Verbraucherstimmung (Uni Michigan)",
      "kind": "growth",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": -1,
+     "usd_score": -1,
+     "available": true,
+     "value": "48,0 Pkt.",
+     "detail": "Ø der 3 Monate davor: 51,7 Pkt.",
+     "date": "2026-10-01",
+     "period": "Okt 2026",
+     "metrics": {
+      "latest": 48.0,
+      "base": 51.666666666666664,
+      "z": -0.532
+     }
     },
     {
      "key": "jobs",
      "short": "Jobs",
      "label": "Neue Stellen (NFP)",
      "kind": "labor",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": 1,
+     "usd_score": 1,
+     "available": true,
+     "value": "+165 Tsd.",
+     "detail": "Ø der 3 Monate davor: +79 Tsd.",
+     "date": "2026-10-01",
+     "period": "Okt 2026",
+     "metrics": {
+      "latest": 165.0,
+      "base": 78.66666666666667,
+      "z": 0.771
+     }
     },
     {
      "key": "unemployment",
@@ -961,55 +1117,69 @@
      "label": "Arbeitslosenquote",
      "kind": "labor",
      "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "usd_score": 0,
+     "available": true,
+     "value": "4,1 %",
+     "detail": "Ø der 3 Monate davor: 4,1 %",
+     "date": "2026-10-01",
+     "period": "Okt 2026",
+     "metrics": {
+      "latest": 4.1,
+      "base": 4.133333333333333,
+      "z": -0.27
+     }
     },
     {
      "key": "inflation",
      "short": "Inflation",
      "label": "Inflation (CPI ggü. Vorjahr)",
      "kind": "inflation",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": -2,
+     "usd_score": 2,
+     "available": true,
+     "value": "4,1 %",
+     "detail": "Ø der 3 Monate davor: 3,8 %",
+     "date": "2026-10-01",
+     "period": "Okt 2026",
+     "metrics": {
+      "latest": 4.080556369412025,
+      "base": 3.758673267163452,
+      "z": 0.72
+     }
     },
     {
      "key": "rates",
      "short": "Zinsen",
      "label": "Zinserwartung (2-jährige US-Rendite)",
      "kind": "rates",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": -1,
+     "usd_score": 1,
+     "available": true,
+     "value": "4,84 %",
+     "detail": "+0,23 Prozentpunkte in 1 Monat",
+     "date": "2026-12-01",
+     "period": "01.12.2026",
+     "metrics": {
+      "latest": 4.84,
+      "change_1m": 0.22999999999999954
+     }
     },
     {
      "key": "realrates",
      "short": "Realzins",
      "label": "Realzins (10-jährige TIPS-Rendite)",
      "kind": "rates",
-     "score": 0,
-     "usd_score": null,
-     "available": false,
-     "value": "",
-     "detail": "Keine Daten",
-     "date": "",
-     "period": "",
-     "metrics": {}
+     "score": -2,
+     "usd_score": 2,
+     "available": true,
+     "value": "2,88 %",
+     "detail": "+0,25 Prozentpunkte in 1 Monat",
+     "date": "2026-12-01",
+     "period": "01.12.2026",
+     "metrics": {
+      "latest": 2.88,
+      "change_1m": 0.25
+     }
     }
    ]
   }
@@ -1020,70 +1190,90 @@
    "short": "BIP",
    "label": "BIP-Wachstum (real, annualisiert)",
    "kind": "growth",
-   "score": 0,
-   "usd_score": null,
-   "available": false,
-   "value": "",
-   "detail": "Keine Daten",
-   "date": "",
-   "period": "",
-   "metrics": {}
+   "score": 2,
+   "usd_score": 2,
+   "available": true,
+   "value": "4,3 %",
+   "detail": "Ø der 2 Quartale davor: 2,3 %",
+   "date": "2026-07-01",
+   "period": "Q3 2026",
+   "metrics": {
+    "latest": 4.3,
+    "base": 2.3499999999999996,
+    "z": 0.974
+   }
   },
   {
    "key": "industry",
    "short": "Industrie",
    "label": "Industrieproduktion",
    "kind": "growth",
-   "score": 0,
-   "usd_score": null,
-   "available": false,
-   "value": "",
-   "detail": "Keine Daten",
-   "date": "",
-   "period": "",
-   "metrics": {}
+   "score": -2,
+   "usd_score": -2,
+   "available": true,
+   "value": "−0,4 % ggü. Vormonat",
+   "detail": "Ø der 3 Monate davor: +0,2 %",
+   "date": "2026-10-01",
+   "period": "Okt 2026",
+   "metrics": {
+    "latest": -0.4250159478371818,
+    "base": 0.22736722061689565,
+    "z": -1.238
+   }
   },
   {
    "key": "retail",
    "short": "Konsum",
    "label": "Einzelhandelsumsatz",
    "kind": "growth",
-   "score": 0,
-   "usd_score": null,
-   "available": false,
-   "value": "",
-   "detail": "Keine Daten",
-   "date": "",
-   "period": "",
-   "metrics": {}
+   "score": -1,
+   "usd_score": -1,
+   "available": true,
+   "value": "+0,2 % ggü. Vormonat",
+   "detail": "Ø der 3 Monate davor: +0,6 %",
+   "date": "2026-10-01",
+   "period": "Okt 2026",
+   "metrics": {
+    "latest": 0.21201735247515785,
+    "base": 0.6239735123250435,
+    "z": -0.442
+   }
   },
   {
    "key": "sentiment",
    "short": "Stimmung",
    "label": "Verbraucherstimmung (Uni Michigan)",
    "kind": "growth",
-   "score": 0,
-   "usd_score": null,
-   "available": false,
-   "value": "",
-   "detail": "Keine Daten",
-   "date": "",
-   "period": "",
-   "metrics": {}
+   "score": -1,
+   "usd_score": -1,
+   "available": true,
+   "value": "48,0 Pkt.",
+   "detail": "Ø der 3 Monate davor: 51,7 Pkt.",
+   "date": "2026-10-01",
+   "period": "Okt 2026",
+   "metrics": {
+    "latest": 48.0,
+    "base": 51.666666666666664,
+    "z": -0.532
+   }
   },
   {
    "key": "jobs",
    "short": "Jobs",
    "label": "Neue Stellen (NFP)",
    "kind": "labor",
-   "score": 0,
-   "usd_score": null,
-   "available": false,
-   "value": "",
-   "detail": "Keine Daten",
-   "date": "",
-   "period": "",
-   "metrics": {}
+   "score": 1,
+   "usd_score": 1,
+   "available": true,
+   "value": "+165 Tsd.",
+   "detail": "Ø der 3 Monate davor: +79 Tsd.",
+   "date": "2026-10-01",
+   "period": "Okt 2026",
+   "metrics": {
+    "latest": 165.0,
+    "base": 78.66666666666667,
+    "z": 0.771
+   }
   },
   {
    "key": "unemployment",
@@ -1091,138 +1281,152 @@
    "label": "Arbeitslosenquote",
    "kind": "labor",
    "score": 0,
-   "usd_score": null,
-   "available": false,
-   "value": "",
-   "detail": "Keine Daten",
-   "date": "",
-   "period": "",
-   "metrics": {}
+   "usd_score": 0,
+   "available": true,
+   "value": "4,1 %",
+   "detail": "Ø der 3 Monate davor: 4,1 %",
+   "date": "2026-10-01",
+   "period": "Okt 2026",
+   "metrics": {
+    "latest": 4.1,
+    "base": 4.133333333333333,
+    "z": -0.27
+   }
   },
   {
    "key": "inflation",
    "short": "Inflation",
    "label": "Inflation (CPI ggü. Vorjahr)",
    "kind": "inflation",
-   "score": 0,
-   "usd_score": null,
-   "available": false,
-   "value": "",
-   "detail": "Keine Daten",
-   "date": "",
-   "period": "",
-   "metrics": {}
+   "score": 2,
+   "usd_score": 2,
+   "available": true,
+   "value": "4,1 %",
+   "detail": "Ø der 3 Monate davor: 3,8 %",
+   "date": "2026-10-01",
+   "period": "Okt 2026",
+   "metrics": {
+    "latest": 4.080556369412025,
+    "base": 3.758673267163452,
+    "z": 0.72
+   }
   },
   {
    "key": "rates",
    "short": "Zinsen",
    "label": "Zinserwartung (2-jährige US-Rendite)",
    "kind": "rates",
-   "score": 0,
-   "usd_score": null,
-   "available": false,
-   "value": "",
-   "detail": "Keine Daten",
-   "date": "",
-   "period": "",
-   "metrics": {}
+   "score": 1,
+   "usd_score": 1,
+   "available": true,
+   "value": "4,84 %",
+   "detail": "+0,23 Prozentpunkte in 1 Monat",
+   "date": "2026-12-01",
+   "period": "01.12.2026",
+   "metrics": {
+    "latest": 4.84,
+    "change_1m": 0.22999999999999954
+   }
   },
   {
    "key": "realrates",
    "short": "Realzins",
    "label": "Realzins (10-jährige TIPS-Rendite)",
    "kind": "rates",
-   "score": 0,
-   "usd_score": null,
-   "available": false,
-   "value": "",
-   "detail": "Keine Daten",
-   "date": "",
-   "period": "",
-   "metrics": {}
+   "score": 2,
+   "usd_score": 2,
+   "available": true,
+   "value": "2,88 %",
+   "detail": "+0,25 Prozentpunkte in 1 Monat",
+   "date": "2026-12-01",
+   "period": "01.12.2026",
+   "metrics": {
+    "latest": 2.88,
+    "change_1m": 0.25
+   }
   }
  ],
  "sources": [
   {
    "name": "FRED A191RL1Q225SBEA",
-   "ok": false,
-   "source": "",
-   "rows": 0,
-   "last": "",
+   "ok": true,
+   "source": "FRED",
+   "rows": 87,
+   "last": "2026-07-01",
    "stale": false,
-   "error": "FRED: ReadTimeout: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20)"
+   "error": ""
   },
   {
    "name": "FRED INDPRO",
-   "ok": false,
-   "source": "",
-   "rows": 0,
-   "last": "",
+   "ok": true,
+   "source": "FRED",
+   "rows": 262,
+   "last": "2026-10-01",
    "stale": false,
-   "error": "FRED: ReadTimeout: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20)"
+   "error": ""
   },
   {
    "name": "FRED RSAFS",
-   "ok": false,
-   "source": "",
-   "rows": 0,
-   "last": "",
+   "ok": true,
+   "source": "FRED",
+   "rows": 262,
+   "last": "2026-10-01",
    "stale": false,
-   "error": "FRED: fred.stlouisfed.org übersprungen (vorher nicht erreichbar)"
+   "error": ""
   },
   {
    "name": "FRED UMCSENT",
-   "ok": false,
-   "source": "",
-   "rows": 0,
-   "last": "",
+   "ok": true,
+   "source": "FRED",
+   "rows": 262,
+   "last": "2026-10-01",
    "stale": false,
-   "error": "FRED: fred.stlouisfed.org übersprungen (vorher nicht erreichbar)"
+   "error": ""
   },
   {
    "name": "FRED PAYEMS",
-   "ok": false,
-   "source": "",
-   "rows": 0,
-   "last": "",
+   "ok": true,
+   "source": "FRED",
+   "rows": 262,
+   "last": "2026-10-01",
    "stale": false,
-   "error": "FRED: fred.stlouisfed.org übersprungen (vorher nicht erreichbar)"
+   "error": ""
   },
   {
    "name": "FRED UNRATE",
-   "ok": false,
-   "source": "",
-   "rows": 0,
-   "last": "",
+   "ok": true,
+   "source": "FRED",
+   "rows": 261,
+   "last": "2026-10-01",
    "stale": false,
-   "error": "FRED: fred.stlouisfed.org übersprungen (vorher nicht erreichbar)"
+   "error": ""
   },
   {
    "name": "FRED CPIAUCSL",
-   "ok": false,
-   "source": "",
-   "rows": 0,
-   "last": "",
+   "ok": true,
+   "source": "FRED",
+   "rows": 261,
+   "last": "2026-10-01",
    "stale": false,
-   "error": "FRED: fred.stlouisfed.org übersprungen (vorher nicht erreichbar)"
+   "error": ""
   },
   {
    "name": "FRED DGS2",
-   "ok": false,
-   "source": "",
-   "rows": 0,
-   "last": "",
+   "ok": true,
+   "source": "FRED",
+   "rows": 5482,
+   "last": "2026-12-01",
    "stale": false,
-   "error": "FRED: fred.stlouisfed.org übersprungen (vorher nicht erreichbar)"
+   "error": ""
   },
   {
    "name": "FRED DFII10",
-   "ok": false,
-   "source": "",
-   "rows": 0,
-   "last": "",
+   "ok": true,
+   "source": "FRED",
+   "rows": 5482,
+   "last": "2026-12-01",
    "stale": false,
-   "error": "FRED: fred.stlouisfed.org übersprungen (vorher nicht erreichbar)"
+   "error": ""
   },
   {
    "name": "COT Gold (COMEX)",
