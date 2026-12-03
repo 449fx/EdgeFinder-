@@ -3,7 +3,8 @@ name: EdgeFinder Update
 on:
   schedule:
     - cron: "23 5 * * 1-6"    # ca. 06:23 Uhr (Winterzeit), Mo-Sa
-    - cron: "41 21 * * 1-5"   # ca. 22:41 Uhr, nach US-Daten und COT (freitags)
+    - cron: "19 15 * * 1-5"   # ca. 16:19 Uhr, nach den US-Daten um 14:30 und 16:00 Uhr
+    - cron: "41 21 * * 1-5"   # ca. 22:41 Uhr, nach Börsenschluss und COT (freitags)
   workflow_dispatch:
     inputs:
       backfill:
@@ -50,12 +51,15 @@ jobs:
         timeout-minutes: 3
         env:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+          MYFXBOOK_EMAIL: ${{ secrets.MYFXBOOK_EMAIL }}
         run: python -m edgefinder.check
 
       - name: Daten holen und Scores berechnen
         timeout-minutes: 14
         env:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+          MYFXBOOK_EMAIL: ${{ secrets.MYFXBOOK_EMAIL }}
+          MYFXBOOK_PASSWORD: ${{ secrets.MYFXBOOK_PASSWORD }}
           BACKFILL: ${{ inputs.backfill }}
         run: python -m edgefinder.run
 

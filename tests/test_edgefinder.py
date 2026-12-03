@@ -6,10 +6,15 @@ import json
 import numpy as np
 import pandas as pd
 
-from edgefinder import config, factors, run
+from edgefinder import config, factors, run, validate
 from tests.synthetic import make_bundle
 
 DAYS = pd.bdate_range("2010-01-04", "2026-11-30")
+NOW = pd.Timestamp("2026-12-03 07:15", tz="Europe/Berlin")
+
+
+def _f(key):
+    return next(f for f in config.MACRO_FACTORS if f["key"] == key)
 
 
 def test_trend_up_and_down():
@@ -20,7 +25,6 @@ def test_trend_up_and_down():
 
 
 def test_season_positive_every_year():
-    # Kurs steigt jedes Jahr ab Anfang Dezember deutlich
     base = pd.Series(100.0, index=DAYS)
     for y in range(2010, 2026):
         mask = (DAYS >= pd.Timestamp(f"{y}-12-03")) & (DAYS < pd.Timestamp(f"{y + 1}-01-15"))
@@ -36,112 +40,169 @@ def test_cot_long_and_rising():
                        "oi": np.full(len(weeks), 150_000.0)}, index=weeks)
     f = factors.cot_factor(df)
     assert f.score == 2 and f.metrics["cot_index"] == 100
-    f_short = factors.cot_factor(df.rename(columns={"long": "short", "short": "long"}))
-    assert f_short.score == -2
+    assert factors.cot_factor(df.rename(columns={"long": "short", "short": "long"})).score == -2
 
 
 def test_macro_jobs_surprise_and_unemployment_inverted():
     months = pd.date_range("2018-01-01", periods=96, freq="MS")
     rng = np.random.default_rng(1)
     changes = 150 + rng.normal(0, 40, len(months))
-    changes[-1] = 450  # sehr starker Bericht
+    changes[-1] = 450
     payems = pd.Series(140_000 + np.cumsum(changes), index=months)
-    jobs = next(f for f in config.MACRO_FACTORS if f["key"] == "jobs")
-    assert factors.macro_factor(jobs, payems).usd_score == 2
-
+    assert factors.macro_factor(_f("jobs"), payems).usd_score == 2
     un = pd.Series(4.0 + rng.normal(0, 0.05, len(months)), index=months)
-    un.iloc[-1] = 4.8  # Arbeitslosigkeit springt hoch -> schlecht für USD
-    unf = next(f for f in config.MACRO_FACTORS if f["key"] == "unemployment")
-    assert factors.macro_factor(unf, un).usd_score == -2
+    un.iloc[-1] = 4.8
+    assert factors.macro_factor(_f("unemployment"), un).usd_score == -2
 
 
 def test_inflation_level_component():
     months = pd.date_range("2015-01-01", periods=140, freq="MS")
-    cpi = pd.Series(200 * (1.035 ** (np.arange(len(months)) / 12)), index=months)  # stabil 3,5 %
-    infl = next(f for f in config.MACRO_FACTORS if f["key"] == "inflation")
-    res = factors.macro_factor(infl, cpi)
-    assert res.usd_score == 1, res  # kein Momentum, aber Niveau >= 3 %
+    cpi = pd.Series(200 * (1.035 ** (np.arange(len(months)) / 12)), index=months)
+    assert factors.macro_factor(_f("inflation"), cpi).usd_score == 1
 
 
 def test_release_lag_in_backfill():
     months = pd.date_range("2015-01-01", "2026-10-01", freq="MS")
     s = pd.Series(np.arange(len(months), dtype=float), index=months)
-    jobs = next(f for f in config.MACRO_FACTORS if f["key"] == "jobs")
-    # Oktober-Daten (01.10.) sind am 20.10. noch nicht veröffentlicht
-    res = factors.macro_factor(jobs, s, as_of=pd.Timestamp("2026-10-20"))
+    res = factors.macro_factor(_f("jobs"), s, as_of=pd.Timestamp("2026-10-20"))
     assert res.date == "2026-09-01"
 
 
-def test_asset_sign_mapping():
-    b = make_bundle()
-    assets, macro = factors.snapshot(b)
-    by_id = {a["id"]: a for a in assets}
-    for m in macro:
-        if not m.available:
-            continue
-        gold = next(f for f in by_id["XAUUSD"]["factors"] if f.key == m.key)
-        dxy = next(f for f in by_id["DXY"]["factors"] if f.key == m.key)
-        spx = next(f for f in by_id["SPX500"]["factors"] if f.key == m.key)
-        assert dxy.score == m.usd_score
-        assert gold.score == -m.usd_score
-        expected = -m.usd_score if m.kind in ("inflation", "rates") else m.usd_score
-        assert spx.score == expected
-    for a in assets:
-        assert a["total"] == sum(f.score for f in a["factors"] if f.available)
-        assert a["label"] == config.bias_label(a["total"])  # alle Faktoren vorhanden
-
-
-def test_bias_labels():
-    assert config.bias_label(8) == "Very bullish"
-    assert config.bias_label(3) == "Bullish"
-    assert config.bias_label(2) == "Neutral"
-    assert config.bias_label(-2) == "Neutral"
-    assert config.bias_label(-3) == "Bearish"
-    assert config.bias_label(-8) == "Very bearish"
-
-
-def test_full_build_with_backfill(tmp_path, monkeypatch):
-    monkeypatch.chdir(tmp_path)
-    b = make_bundle()
-    now = pd.Timestamp("2026-12-03 07:15", tz="Europe/Berlin")
-    result = run.build(b, now)
-    run.write_outputs(result)
-    hist = result["history"]
-    assert (hist["kind"] == run.BACKFILL_KIND).sum() == config.BACKFILL_WEEKS * len(config.ASSETS)
-    assert (hist["kind"] == "live").sum() == len(config.ASSETS)
-    latest = json.loads((tmp_path / "docs/data/latest.json").read_text(encoding="utf-8"))
-    assert set(latest["bias"]) == {a["id"] for a in config.ASSETS}
-    html = (tmp_path / "docs/index.html").read_text(encoding="utf-8")
-    assert "Gold" in html and "<html" in html
-    # zweiter Lauf am selben Tag ersetzt die Live-Zeilen statt sie zu verdoppeln
-    result2 = run.build(b, now)
-    assert (result2["history"]["kind"] == "live").sum() == len(config.ASSETS)
-
-
 def test_month_gap_is_not_shifted():
-    # CPI steigt gleichmäßig 3 % p. a.; Oktober 2025 fehlt (wie nach dem US-Shutdown)
     months = pd.date_range("2018-01-01", "2026-10-01", freq="MS")
     cpi = pd.Series(250 * (1.03 ** (np.arange(len(months)) / 12)), index=months)
     cpi = cpi.drop(pd.Timestamp("2025-10-01"))
-    infl = next(f for f in config.MACRO_FACTORS if f["key"] == "inflation")
-    res = factors.macro_factor(infl, cpi)
-    assert abs(res.metrics["latest"] - 3.0) < 0.02, res.metrics   # nicht 13-Monats-Rate (~3,25 %)
-    assert res.metrics["estimated"] is True
-    assert "geschätzt" in res.detail
-    # ohne Lücke im benutzten Zeitraum: kein Hinweis
-    res2 = factors.macro_factor(infl, cpi[cpi.index <= "2025-06-01"])
-    assert res2.metrics["estimated"] is False
+    res = factors.macro_factor(_f("inflation"), cpi)
+    assert abs(res.metrics["latest"] - 3.0) < 0.02, res.metrics
+    assert res.metrics["estimated"] is True and "geschätzt" in res.detail
+    assert factors.macro_factor(_f("inflation"), cpi[cpi.index <= "2025-06-01"]).metrics["estimated"] is False
+
+
+def _cal(rows):
+    df = pd.DataFrame(rows, columns=["id", "title", "date", "ref", "period", "actual", "forecast", "previous"])
+    df["date"] = pd.to_datetime(df["date"])
+    df["ref"] = pd.to_datetime(df["ref"])
+    return df
+
+
+def test_surprise_strong_beat_and_unemployment_inverted():
+    rows, rng = [], np.random.default_rng(3)
+    for i, m in enumerate(pd.date_range("2023-01-01", "2026-10-01", freq="MS")):
+        fc = 150000.0
+        act = fc + rng.normal(0, 40000) if m < pd.Timestamp("2026-10-01") else 400000.0
+        rows.append([str(i), "Non Farm Payrolls", m + pd.Timedelta(days=36), m, "", act, fc, np.nan])
+        un_act = 4.2 if m < pd.Timestamp("2026-10-01") else 4.6
+        rows.append([f"u{i}", "Unemployment Rate", m + pd.Timedelta(days=36), m, "", un_act, 4.2, np.nan])
+    cal = _cal(rows)
+    jobs = factors.macro_surprise(_f("jobs"), cal)
+    assert jobs.usd_score == 2 and "Tsd." in jobs.value
+    un = factors.macro_surprise(_f("unemployment"), cal)
+    assert un.usd_score == -2
+    # Rückrechnung: vor dem letzten Termin ist die große Überraschung noch nicht bekannt
+    early = factors.macro_surprise(_f("jobs"), cal, as_of=pd.Timestamp("2026-10-15"))
+    assert early.date < "2026-11-01"
+
+
+def test_calendar_series_prefers_final():
+    rows = []
+    for i, m in enumerate(pd.date_range("2024-01-01", periods=24, freq="MS")):
+        rows.append([f"p{i}", "Michigan Consumer Sentiment Prel", m + pd.Timedelta(days=12), m, "", 50.0, 51, np.nan])
+        rows.append([f"f{i}", "Michigan Consumer Sentiment Final", m + pd.Timedelta(days=26), m, "", 60.0, 50, np.nan])
+    s = factors.calendar_series(_cal(rows), "cal:umich")
+    assert (s == 60.0).all()
+    s_early = factors.calendar_series(_cal(rows), "cal:umich", as_of=pd.Timestamp("2025-12-20"))
+    assert s_early.iloc[-1] == 50.0   # im Dezember nur der vorläufige Wert bekannt
+
+
+def test_combine_logic():
+    m = factors.Factor("x", "x", "x", kind="growth", usd_score=1, score=1, available=True)
+    s = factors.Factor("x", "x", "x", kind="growth", usd_score=2, score=2, available=True)
+    assert factors.combine_factor(m, s).usd_score == 2
+    s.usd_score = s.score = -1
+    assert factors.combine_factor(m, s).usd_score == 0
+    s.available = False
+    assert factors.combine_factor(m, s).usd_score == 1
+
+
+def test_crowd_myfxbook_and_cot_fallback():
+    b = make_bundle(crowd=True)
+    gold = factors.crowd_factor(config.ASSETS[0], b)
+    assert gold.source == "Myfxbook" and gold.score == -2       # 78 % long -> kontra -2
+    dxy = factors.crowd_factor(config.ASSETS[2], b)
+    assert dxy.source == "Myfxbook" and "EURUSD" in dxy.detail
+    spx = factors.crowd_factor(config.ASSETS[3], b)              # keine Myfxbook-Daten für Indizes
+    assert spx.source == "CFTC" and spx.available
+    hist = factors.crowd_factor(config.ASSETS[0], b, as_of=pd.Timestamp("2026-06-05"))
+    assert hist.source == "CFTC"                                   # Rückrechnung immer CFTC
+
+
+def test_asset_sign_mapping_all_variants():
+    b = make_bundle()
+    snap = factors.snapshot(b)
+    for v, _ in config.VARIANTS:
+        by_id = {a["id"]: a for a in snap["assets"][v]}
+        for m in snap["macro"][v]:
+            if not m.available:
+                continue
+            gold = next(f for f in by_id["XAUUSD"]["factors"] if f.key == m.key)
+            dxy = next(f for f in by_id["DXY"]["factors"] if f.key == m.key)
+            spx = next(f for f in by_id["SPX500"]["factors"] if f.key == m.key)
+            assert dxy.score == m.usd_score and gold.score == -m.usd_score
+            assert spx.score == (-m.usd_score if m.kind in ("inflation", "rates") else m.usd_score)
+        for a in snap["assets"][v]:
+            assert a["total"] == sum(f.score for f in a["factors"] if f.available)
+            assert a["label"] == config.bias_label(a["total"])
+            assert a["n_factors"] == len(config.FACTOR_ORDER), (v, a["name"], a["n_factors"])
+
+
+def test_bias_labels():
+    v, m = config.VERY_THRESHOLD, config.MILD_THRESHOLD
+    assert config.bias_label(v) == "Very bullish"
+    assert config.bias_label(m) == "Bullish"
+    assert config.bias_label(m - 1) == "Neutral" and config.bias_label(-(m - 1)) == "Neutral"
+    assert config.bias_label(-m) == "Bearish"
+    assert config.bias_label(-v) == "Very bearish"
+
+
+def test_full_build_with_backfill_checks_and_app(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    b = make_bundle(crowd=True)
+    result = run.build(b, NOW)
+    run.write_outputs(result)
+    hist = result["history"]
+    nv, na = len(config.VARIANTS), len(config.ASSETS)
+    assert (hist["kind"] == run.BACKFILL_KIND).sum() == config.BACKFILL_WEEKS * na * nv
+    assert (hist["kind"] == "live").sum() == na * nv
+    latest = json.loads((tmp_path / "docs/data/latest.json").read_text(encoding="utf-8"))
+    assert set(latest["bias"]) == {a["id"] for a in config.ASSETS}
+    assert set(latest["variants"]) == {v for v, _ in config.VARIANTS}
+    assert latest["check_summary"]["error"] == 0, latest["checks"]
+    html = (tmp_path / "docs/index.html").read_text(encoding="utf-8")
+    assert 'data-v="combined"' in html and "Prognosen" in html and "Prüfbericht" in html
+    assert (tmp_path / "docs/manifest.webmanifest").exists() and (tmp_path / "docs/sw.js").exists()
+    r2 = run.build(b, NOW)
+    assert (r2["history"]["kind"] == "live").sum() == na * nv and not r2["backfilled"]
 
 
 def test_backfill_version_triggers_recompute(tmp_path, monkeypatch):
     monkeypatch.chdir(tmp_path)
     b = make_bundle()
-    now = pd.Timestamp("2026-12-03 07:15", tz="Europe/Berlin")
-    r1 = run.build(b, now)
+    r1 = run.build(b, NOW)
     run.write_outputs(r1)
     assert r1["backfilled"]
-    r2 = run.build(b, now)
-    assert not r2["backfilled"]
     (tmp_path / "docs/data/backfill_version.txt").write_text("1")
-    r3 = run.build(b, now)
-    assert r3["backfilled"]
+    assert run.build(b, NOW)["backfilled"]
+
+
+def test_validation_detects_problems():
+    b = make_bundle()
+    snap = factors.snapshot(b)
+    snap["assets"]["combined"][0]["total"] += 5          # Rechenfehler einbauen
+    b.prices["XAUUSD"].iloc[-1] *= 1.5                   # Kurssprung einbauen
+    hist = pd.DataFrame(factors.history_rows(snap, pd.Timestamp("2026-12-03"), "live"))
+    hist = pd.concat([hist, hist.iloc[:2]])               # Dubletten
+    checks, fixed = validate.run_checks(b, snap, hist, NOW)
+    by = {c.name: c for c in checks}
+    assert by["Rechenprüfung"].status == "error"
+    assert by["Plausibilität Kurse"].status == "warn"
+    assert by["Verlauf"].fixed and len(fixed) == len(hist) - 2
