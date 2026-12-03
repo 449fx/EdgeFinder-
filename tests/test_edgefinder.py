@@ -157,11 +157,11 @@ def test_asset_sign_mapping_all_variants():
 
 def test_bias_labels():
     v, m = config.VERY_THRESHOLD, config.MILD_THRESHOLD
-    assert config.bias_label(v) == "Very bullish"
-    assert config.bias_label(m) == "Bullish"
+    assert config.bias_label(v) == "Sehr bullisch"
+    assert config.bias_label(m) == "Bullisch"
     assert config.bias_label(m - 1) == "Neutral" and config.bias_label(-(m - 1)) == "Neutral"
-    assert config.bias_label(-m) == "Bearish"
-    assert config.bias_label(-v) == "Very bearish"
+    assert config.bias_label(-m) == "Bärisch"
+    assert config.bias_label(-v) == "Sehr bärisch"
 
 
 def test_full_build_with_backfill_checks_and_app(tmp_path, monkeypatch):
@@ -206,3 +206,78 @@ def test_validation_detects_problems():
     assert by["Rechenprüfung"].status == "error"
     assert by["Plausibilität Kurse"].status == "warn"
     assert by["Verlauf"].fixed and len(fixed) == len(hist) - 2
+
+
+def test_spot_parsing_trading_day_and_live_append():
+    from edgefinder import fetch
+    payload = {"barData": {"priceBars": [{"tradeTime": "20261201000000", "close": "3650.50"},
+                                         {"tradeTime": "20261202000000", "close": "3660.74"}]}}
+    s = fetch.parse_cnbc(payload, "XAU=")
+    assert list(s.index.strftime("%Y-%m-%d")) == ["2026-12-01", "2026-12-02"] and s.iloc[-1] == 3660.74
+    sq = [{"ts": 1796307840000, "spreadProfilePrices": [{"spreadProfile": "premium", "bid": 3740.006, "ask": 3740.664}]},
+          {"ts": 1796307841000, "spreadProfilePrices": [{"spreadProfile": "premium", "bid": 3740.10, "ask": 3740.70}]}]
+    q = fetch.parse_swissquote(sq)
+    assert abs(q["price"] - 3740.37) < 0.05
+    t = pd.Timestamp("2026-12-03 14:24", tz="UTC")                     # Donnerstag 15:24 Uhr Berlin
+    assert fetch.trading_day(t) == pd.Timestamp("2026-12-03")
+    assert fetch.trading_day(pd.Timestamp("2026-12-03 22:30", tz="UTC")) == pd.Timestamp("2026-12-04")  # nach 17:00 NY
+    assert fetch.trading_day(pd.Timestamp("2026-12-04 22:30", tz="UTC")) is None   # Freitagabend: Wochenende
+    assert fetch.trading_day(pd.Timestamp("2026-12-06 23:30", tz="UTC")) == pd.Timestamp("2026-12-07")  # Sonntagabend
+    out = fetch.append_live(s, {"price": 3740.37, "time": t}, now=t)
+    assert out.index[-1] == pd.Timestamp("2026-12-03") and out.iloc[-1] == 3740.37 and len(out) == 3
+    same = fetch.append_live(out, {"price": 3741.0, "time": t}, now=t)
+    assert len(same) == 3 and same.iloc[-1] == 3741.0                    # laufender Tag wird ersetzt
+    assert len(fetch.append_live(s, {"price": 1.0, "time": t - pd.Timedelta(days=10)}, now=t)) == 2
+
+
+def test_fetch_schedule(tmp_path, monkeypatch):
+    from edgefinder import fetch
+    monkeypatch.delenv("FORCE_REFRESH", raising=False)
+    log = fetch.FetchLog(tmp_path / "log.json")
+    now = pd.Timestamp("2026-12-03 14:17", tz="UTC")
+    assert log.due("myfxbook", 25, now)
+    log.mark("myfxbook", now)
+    log.mark("fred", now)
+    log.save()
+    log = fetch.FetchLog(tmp_path / "log.json")
+    assert not log.due("myfxbook", 25, now + pd.Timedelta(minutes=15))
+    assert log.due("myfxbook", 25, now + pd.Timedelta(minutes=30))
+    monkeypatch.setenv("FORCE_REFRESH", "true")
+    assert log.due("myfxbook", 25, now + pd.Timedelta(minutes=1))
+    monkeypatch.delenv("FORCE_REFRESH")
+    cal = pd.DataFrame({"date": [pd.Timestamp("2026-12-03 13:30")], "actual": [1.0]})
+    assert fetch.fred_due(log, cal, now + pd.Timedelta(minutes=15))           # kurz nach einer Veröffentlichung
+    assert not fetch.fred_due(log, cal.assign(date=pd.Timestamp("2026-12-02 13:30")), now + pd.Timedelta(minutes=15))
+    assert fetch.fred_due(log, None, now + pd.Timedelta(minutes=60))          # sonst stündlich
+    assert fetch.expected_cot_date(pd.Timestamp("2026-12-04 19:00", tz="UTC")) == pd.Timestamp("2026-11-24")
+    assert fetch.expected_cot_date(pd.Timestamp("2026-12-04 21:00", tz="UTC")) == pd.Timestamp("2026-12-01")
+    assert fetch.expected_cot_date(pd.Timestamp("2026-12-07 09:00", tz="UTC")) == pd.Timestamp("2026-12-01")
+
+
+def test_price_line_spot_and_future():
+    from edgefinder import render
+    b = make_bundle()
+    b.price_source["XAUUSD"] = "CNBC XAU= + Swissquote"
+    b.live["XAUUSD"] = {"price": float(b.prices["XAUUSD"].iloc[-1]), "time": "2026-12-03T14:24:00+00:00",
+                        "source": "Swissquote"}
+    p = factors._price(b, config.ASSETS[0], None)
+    line = render._price_line(p, 2)
+    assert p["kind"] == "Spot" and p["unit"] == "USD" and line.startswith("Spot ") and "15:24 Uhr" in line
+    b.price_source["XAUUSD"] = "Yahoo Finance GC=F"
+    assert factors._price(b, config.ASSETS[0], None)["kind"] == "Future"
+
+
+def test_tradingview_crosscheck():
+    b = make_bundle()
+    snap = factors.snapshot(b)
+    tr = next(f for f in snap["assets"]["combined"][0]["factors"] if f.key == "trend")
+    last = float(b.prices["XAUUSD"].iloc[-1])
+    b.screener = {"XAUUSD": {"symbol": "OANDA:XAUUSD", "close": last * 1.001,
+                             "sma50": tr.metrics["sma_fast"], "sma200": tr.metrics["sma_slow"]}}
+    hist = pd.DataFrame(factors.history_rows(snap, pd.Timestamp("2026-12-03"), "live"))
+    by = {c.name: c for c in validate.run_checks(b, snap, hist, NOW)[0]}
+    assert by["Gegenprobe TradingView"].status == "ok"
+    assert by["Kursquellen"].status == "warn"            # Beispieldaten statt Spot-Quelle
+    b.screener["XAUUSD"]["sma200"] = tr.metrics["sma_slow"] * 1.05
+    by = {c.name: c for c in validate.run_checks(b, snap, hist, NOW)[0]}
+    assert by["Gegenprobe TradingView"].status == "warn"

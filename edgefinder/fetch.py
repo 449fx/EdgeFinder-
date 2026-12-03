@@ -1,12 +1,17 @@
 """
-Datenabruf: US-Makrodaten (FRED), COT (CFTC) und Kurse (Yahoo / Stooq / FRED).
+Datenabruf: US-Makrodaten (FRED), Wirtschaftskalender (TradingView), COT (CFTC),
+Retail-Sentiment (Myfxbook) und Kurse (Gold/Silber als USD-Spot über CNBC + Swissquote,
+Indizes über Yahoo).
 
 Jede Quelle wird einzeln abgerufen. Schlägt ein Abruf fehl, wird die zuletzt
 gespeicherte Kopie aus data/cache verwendet und als "veraltet" markiert.
+Die Seite läuft alle 15 Minuten; Quellen, die sich selten ändern (FRED, COT,
+Myfxbook), werden nur in ihrem eigenen Takt neu geladen (siehe fetch_log.json).
 """
 from __future__ import annotations
 
 import io
+import json
 import os
 import re
 import time
@@ -48,6 +53,8 @@ class DataBundle:
     crowd: dict = field(default_factory=dict)    # Myfxbook: Symbol -> {"long": %, "short": %, ...}
     crowd_time: str = ""                         # Zeitpunkt des Myfxbook-Abrufs
     validation: dict = field(default_factory=dict)  # Zusatzreihen für den Prüflauf
+    live: dict = field(default_factory=dict)     # asset_id -> {"price", "time" (UTC, ISO), "source"}
+    screener: dict = field(default_factory=dict)  # asset_id -> TradingView-Gegenprobe (Kurs, SMA50, SMA200)
     status: list = field(default_factory=list)   # [SourceStatus]
 
 
@@ -164,8 +171,91 @@ def _load_cache(kind: str, name: str):
     return df.astype(float)
 
 
-def _with_cache(kind: str, name: str, label: str, fetchers, bundle: DataBundle):
-    """Probiert die Abruf-Funktionen der Reihe nach; sonst Cache."""
+# ---------------------------------------------------------------------------
+# Abruf-Takt: Die Seite läuft alle 15 Minuten. Quellen, die sich selten ändern,
+# werden nur in ihrem eigenen Takt geladen, sonst aus dem Zwischenspeicher.
+# ---------------------------------------------------------------------------
+FETCH_LOG = CACHE_DIR / "fetch_log.json"
+
+
+def _utcnow() -> pd.Timestamp:
+    return pd.Timestamp.now(tz="UTC")
+
+
+def force_refresh() -> bool:
+    """Manuelle Läufe und Code-Änderungen laden alles neu."""
+    return os.environ.get("FORCE_REFRESH", "").strip().lower() in ("1", "true", "yes")
+
+
+class FetchLog:
+    """Merkt sich, wann welche Quelle zuletzt geladen wurde (data/cache/fetch_log.json)."""
+
+    def __init__(self, path: Path = FETCH_LOG):
+        self.path = path
+        try:
+            self.d = json.loads(path.read_text())
+        except Exception:  # noqa: BLE001
+            self.d = {}
+        self.d.setdefault("groups", {})
+        self.d.setdefault("items", {})
+
+    def last(self, group: str) -> pd.Timestamp | None:
+        try:
+            return pd.Timestamp(self.d["groups"][group])
+        except Exception:  # noqa: BLE001
+            return None
+
+    def due(self, group: str, minutes: float, now: pd.Timestamp | None = None) -> bool:
+        if force_refresh():
+            return True
+        last = self.last(group)
+        now = now if now is not None else _utcnow()
+        return last is None or (now - last) >= pd.Timedelta(minutes=minutes) - pd.Timedelta(seconds=30)
+
+    def mark(self, group: str, now: pd.Timestamp | None = None) -> None:
+        self.d["groups"][group] = (now if now is not None else _utcnow()).isoformat(timespec="seconds")
+
+    def item(self, key: str) -> dict:
+        return self.d["items"].get(key, {})
+
+    def item_ok(self, key: str, source: str) -> None:
+        self.d["items"][key] = {"src": source, "ok": _utcnow().isoformat(timespec="seconds"), "err": ""}
+
+    def item_failed(self, key: str, error: str) -> None:
+        cur = dict(self.d["items"].get(key, {}))
+        cur["err"] = error[:300]
+        self.d["items"][key] = cur
+
+    def save(self) -> None:
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        self.path.write_text(json.dumps(self.d, ensure_ascii=False, indent=1, sort_keys=True))
+
+
+def berlin_hm(iso: str | None) -> str:
+    if not iso:
+        return ""
+    try:
+        return pd.Timestamp(iso).tz_convert("Europe/Berlin").strftime("%d.%m. %H:%M")
+    except Exception:  # noqa: BLE001
+        return ""
+
+
+def _with_cache(kind: str, name: str, label: str, fetchers, bundle: DataBundle,
+                log: FetchLog | None = None, due: bool = True):
+    """Probiert die Abruf-Funktionen der Reihe nach; sonst Cache.
+    due=False: planmäßig nicht neu laden, sondern den Zwischenspeicher nehmen."""
+    key = f"{kind}:{name}"
+    if not due:
+        cached = _load_cache(kind, name)
+        if cached is not None and len(cached):
+            info = log.item(key) if log else {}
+            src = info.get("src") or "Zwischenspeicher"
+            when = berlin_hm(info.get("ok"))
+            print(f"  {label:<34} {'planmäßig aus Speicher':<26} {len(cached)} Zeilen", flush=True)
+            bundle.status.append(SourceStatus(label, True, f"{src}, geladen {when}" if when else src,
+                                              len(cached), cached.index.max().strftime("%Y-%m-%d"),
+                                              stale=bool(info.get("err")), error=info.get("err", "")))
+            return cached, src
     errors = []
     for source_name, fn in fetchers:
         t0 = time.monotonic()
@@ -174,6 +264,8 @@ def _with_cache(kind: str, name: str, label: str, fetchers, bundle: DataBundle):
             print(f"  {label:<34} {source_name:<26} ok   {time.monotonic() - t0:5.1f}s "
                   f"{len(obj)} Zeilen", flush=True)
             _save_cache(kind, name, obj)
+            if log:
+                log.item_ok(key, source_name)
             idx = obj.index
             bundle.status.append(SourceStatus(label, True, source_name, len(obj),
                                               idx.max().strftime("%Y-%m-%d")))
@@ -183,13 +275,16 @@ def _with_cache(kind: str, name: str, label: str, fetchers, bundle: DataBundle):
             print(f"  {label:<34} {source_name:<26} FEHLER {time.monotonic() - t0:5.1f}s {msg}",
                   flush=True)
             errors.append(f"{source_name}: {msg}")
+    err = " | ".join(errors)[:400]
+    if log:
+        log.item_failed(key, err)
     cached = _load_cache(kind, name)
     if cached is not None and len(cached):
         bundle.status.append(SourceStatus(label, True, "Zwischenspeicher", len(cached),
                                           cached.index.max().strftime("%Y-%m-%d"),
-                                          stale=True, error=" | ".join(errors)[:400]))
+                                          stale=True, error=err))
         return cached, "Zwischenspeicher"
-    bundle.status.append(SourceStatus(label, False, "", 0, "", error=" | ".join(errors)[:400]))
+    bundle.status.append(SourceStatus(label, False, "", 0, "", error=err))
     return None, ""
 
 
@@ -335,7 +430,11 @@ def fetch_yahoo(symbol: str, years: int = 17) -> pd.Series:
                 idx = pd.to_datetime(ts + off, unit="s").normalize()
                 s = pd.Series(pd.to_numeric(pd.Series(close), errors="coerce").to_numpy(),
                               index=idx, name=symbol)
-                return _check_prices(s)
+                s = _check_prices(s)
+                qt = res.get("meta", {}).get("regularMarketTime")
+                if qt:
+                    s.attrs["quote_time"] = pd.Timestamp(int(qt), unit="s", tz="UTC").isoformat()
+                return s
             except Exception as exc:  # noqa: BLE001
                 errors.append(f"{host}{'/cffi' if imp else ''}: {exc}")
     raise RuntimeError("; ".join(errors)[:300])
@@ -355,11 +454,139 @@ def fetch_stooq(symbol: str) -> pd.Series:
 def fetch_price(kind: str, symbol: str) -> pd.Series:
     if kind == "yahoo":
         return fetch_yahoo(symbol)
+    if kind == "cnbc":
+        return fetch_cnbc(symbol)
     if kind == "stooq":
         return fetch_stooq(symbol)
     if kind == "fred":
         return _check_prices(fetch_fred(symbol, start="2009-01-01"))
     raise ValueError(kind)
+
+
+# ---------------------------------------------------------------------------
+# Spotkurse in USD (Gold XAU/USD, Silber XAG/USD):
+# Tagesschlusskurse von CNBC (XAU=, XAG=; Tageswechsel 17:00 New York wie beim Broker),
+# dazu der aktuelle Kurs (Mitte aus Geld/Brief) von Swissquote.
+# ---------------------------------------------------------------------------
+CNBC_BARS = "https://ts-api.cnbc.com/harmony/app/bars/{sym}/1D/{start}/{end}/adjusted/EST5EDT.json"
+SWISSQUOTE = "https://forex-data-feed.swissquote.com/public-quotes/bboquotes/instrument/{base}/{ccy}"
+
+
+def parse_cnbc(payload: dict, symbol: str = "") -> pd.Series:
+    bars = ((payload or {}).get("barData") or {}).get("priceBars") or []
+    if not bars:
+        raise RuntimeError("keine Kerzen")
+    idx = pd.to_datetime([str(b.get("tradeTime", ""))[:8] for b in bars], format="%Y%m%d", errors="coerce")
+    vals = pd.to_numeric(pd.Series([b.get("close") for b in bars]), errors="coerce").to_numpy()
+    s = pd.Series(vals, index=idx, name=symbol)
+    return s[s.index.notna()]
+
+
+def fetch_cnbc(symbol: str, start: str = "2000-01-01") -> pd.Series:
+    end = (_utcnow() + pd.Timedelta(days=1)).strftime("%Y%m%d000000")
+    url = CNBC_BARS.format(sym=quote(symbol, safe="."), start=pd.Timestamp(start).strftime("%Y%m%d000000"),
+                           end=end)
+    r = http_get(url, tries=2)
+    return _check_prices(parse_cnbc(r.json(), symbol))
+
+
+def parse_swissquote(payload) -> dict:
+    """Mitte aus Geld/Brief je Handelsplattform; Median über die Plattformen."""
+    mids, times = [], []
+    for plat in payload or []:
+        for p in plat.get("spreadProfilePrices") or []:
+            bid, ask = _num(p.get("bid")), _num(p.get("ask"))
+            if np.isfinite(bid) and np.isfinite(ask) and 0 < bid <= ask:
+                mids.append((bid + ask) / 2)
+                break
+        ts = _num(plat.get("ts"))
+        if np.isfinite(ts) and ts > 0:
+            times.append(ts / 1000 if ts > 1e11 else ts)
+    if not mids:
+        raise RuntimeError("keine Kurse")
+    lo, hi = min(mids), max(mids)
+    if hi / lo - 1 > 0.003:
+        raise RuntimeError(f"Plattformen uneinig ({lo:.4f} bis {hi:.4f})")
+    t = pd.Timestamp(max(times), unit="s", tz="UTC") if times else _utcnow()
+    return {"price": float(np.median(mids)), "time": t}
+
+
+def fetch_swissquote(base: str, ccy: str = "USD") -> dict:
+    r = http_get(SWISSQUOTE.format(base=base, ccy=ccy), tries=2, timeout=10, max_seconds=15)
+    return parse_swissquote(r.json())
+
+
+def trading_day(ts: pd.Timestamp) -> pd.Timestamp | None:
+    """Handelstag eines Zeitpunkts (Tageswechsel 17:00 New York, wie bei Brokern). None am Wochenende."""
+    ny = pd.Timestamp(ts).tz_convert("America/New_York")
+    d = (ny + pd.Timedelta(hours=7)).tz_localize(None).normalize()
+    return d if d.dayofweek < 5 else None
+
+
+def append_live(hist: pd.Series, q: dict, now: pd.Timestamp | None = None) -> pd.Series:
+    """Hängt den aktuellen Kurs als Wert des laufenden Handelstags an (ersetzt ihn, falls vorhanden)."""
+    now = now if now is not None else _utcnow()
+    if (now - q["time"]) > pd.Timedelta(days=4):
+        return hist
+    day = trading_day(q["time"])
+    if day is None or (len(hist) and day < hist.index.max()):
+        return hist
+    out = hist.copy()
+    out.loc[day] = float(q["price"])
+    return out.sort_index()
+
+
+def fetch_spot(metal: str, live_out: dict, use_cache: bool = False) -> pd.Series:
+    """Spotkurs XAU/USD bzw. XAG/USD: Verlauf (CNBC oder Zwischenspeicher) plus Live-Kurs (Swissquote)."""
+    if use_cache:
+        hist = _load_cache("spot", metal)
+        if hist is None or not len(hist):
+            raise RuntimeError("kein Spot-Zwischenspeicher")
+        hist = _check_prices(hist)
+    else:
+        hist = fetch_cnbc(f"{metal}=")
+        _save_cache("spot", metal, hist)
+    try:
+        q = fetch_swissquote(metal)
+    except Exception as exc:  # noqa: BLE001
+        print(f"    Live-Kurs {metal}/USD (Swissquote) nicht verfügbar: {scrub(str(exc))}", flush=True)
+        if use_cache:
+            raise
+        return hist
+    out = append_live(hist, q)
+    live_out.update(price=float(q["price"]), time=q["time"].isoformat(), source="Swissquote")
+    return out
+
+
+# ---------------------------------------------------------------------------
+# Gegenprobe: TradingView-Screener (Kurs, SMA50, SMA200) für den Prüflauf
+# ---------------------------------------------------------------------------
+TV_SCAN = "https://scanner.tradingview.com/global/scan"
+
+
+def fetch_tv_screener() -> dict:
+    tickers = [t for a in config.ASSETS for t in a.get("tv", [])]
+    if _elapsed() > RUN_BUDGET_SECONDS:
+        raise RuntimeError("Zeitbudget aufgebraucht")
+    payload = {"symbols": {"tickers": tickers, "query": {"types": []}},
+               "columns": ["close", "SMA50", "SMA200", "change"]}
+    r = requests.post(TV_SCAN, json=payload, timeout=(6, 15),
+                      headers={"User-Agent": UA, "Origin": "https://www.tradingview.com",
+                               "Referer": "https://www.tradingview.com/"})
+    if r.status_code != 200:
+        raise RuntimeError(f"HTTP {r.status_code}")
+    rows = {d.get("s"): d.get("d") for d in r.json().get("data", []) if d.get("s")}
+    out = {}
+    for a in config.ASSETS:
+        for t in a.get("tv", []):
+            d = rows.get(t)
+            if d and len(d) >= 3 and d[0]:
+                out[a["id"]] = {"symbol": t, "close": float(d[0]),
+                                "sma50": float(d[1]) if d[1] else None,
+                                "sma200": float(d[2]) if d[2] else None,
+                                "change": float(d[3]) if len(d) > 3 and d[3] is not None else None}
+                break
+    return out
 
 
 # ---------------------------------------------------------------------------
@@ -530,7 +757,7 @@ def _load_myfxbook() -> tuple[dict, str]:
 # ---------------------------------------------------------------------------
 # Alles abrufen
 # ---------------------------------------------------------------------------
-SOURCE_NAMES = {"yahoo": "Yahoo Finance", "stooq": "Stooq", "fred": "FRED"}
+SOURCE_NAMES = {"yahoo": "Yahoo Finance", "cnbc": "CNBC", "stooq": "Stooq", "fred": "FRED"}
 
 
 def fred_series_needed() -> list[str]:
@@ -543,15 +770,45 @@ def fred_series_needed() -> list[str]:
     return list(dict.fromkeys(ids))
 
 
+def expected_cot_date(now: pd.Timestamp) -> pd.Timestamp:
+    """Stichtag (Dienstag) des zuletzt fälligen COT-Berichts (erscheint freitags 15:30 New York)."""
+    ny = pd.Timestamp(now).tz_convert("America/New_York")
+    fri = (ny - pd.Timedelta(days=(ny.dayofweek - 4) % 7)).normalize() + pd.Timedelta(hours=15, minutes=30)
+    if fri > ny:
+        fri -= pd.Timedelta(days=7)
+    return (fri - pd.Timedelta(days=3)).tz_localize(None).normalize()
+
+
+def cot_due(log: FetchLog, now: pd.Timestamp | None = None) -> bool:
+    now = now if now is not None else _utcnow()
+    if log.due("cot", config.REFRESH_MINUTES["cot"], now):
+        return True
+    latest = []
+    for a in config.ASSETS:
+        c = _load_cache("cot", a["cot"])
+        if c is None or not len(c):
+            return True
+        latest.append(c.index.max())
+    # Neuer Bericht fällig, aber noch nicht da (z. B. Feiertag): alle 30 Minuten nachsehen
+    return min(latest) < expected_cot_date(now) and log.due("cot", 30, now)
+
+
+def fred_due(log: FetchLog, calendar: pd.DataFrame | None, now: pd.Timestamp | None = None) -> bool:
+    now = now if now is not None else _utcnow()
+    if log.due("fred", config.REFRESH_MINUTES["fred"], now):
+        return True
+    if calendar is not None and not calendar.empty:
+        t = now.tz_convert("UTC").tz_localize(None)
+        recent = calendar[(calendar["date"] <= t) & (calendar["date"] >= t - pd.Timedelta(hours=4))]
+        if len(recent):   # nach einer Veröffentlichung bei jedem Lauf nachsehen, bis FRED nachzieht
+            return log.due("fred", 10, now)
+    return False
+
+
 def fetch_all() -> DataBundle:
     b = DataBundle()
-
-    print("US-Makrodaten (FRED):", flush=True)
-    for sid in fred_series_needed():
-        s, _ = _with_cache("fred", sid, f"FRED {sid}",
-                           [("FRED", lambda sid=sid: fetch_fred(sid))], b)
-        if s is not None:
-            b.macro[sid] = s
+    log = FetchLog()
+    now = _utcnow()
 
     print("Wirtschaftskalender (TradingView):", flush=True)
     t0 = time.monotonic()
@@ -575,50 +832,95 @@ def fetch_all() -> DataBundle:
         else:
             b.status.append(SourceStatus("Wirtschaftskalender (Prognosen)", False, error=msg))
 
+    due = fred_due(log, b.calendar, now)
+    print(f"US-Makrodaten (FRED){'' if due else ' – planmäßig aus dem Speicher'}:", flush=True)
+    for sid in fred_series_needed():
+        s, _ = _with_cache("fred", sid, f"FRED {sid}",
+                           [("FRED", lambda sid=sid: fetch_fred(sid))], b, log, due)
+        if s is not None:
+            b.macro[sid] = s
     print("Prüfreihen (FRED):", flush=True)
     for aid, sid in config.VALIDATION_SERIES.items():
         s, _ = _with_cache("fred", sid, f"FRED {sid} (Prüfung)",
-                           [("FRED", lambda sid=sid: fetch_fred(sid, start="2024-01-01"))], b)
+                           [("FRED", lambda sid=sid: fetch_fred(sid, start="2024-01-01"))], b, log, due)
         if s is not None:
             b.validation[aid] = s
+    if due:
+        log.mark("fred", now)
 
     print("Retail-Sentiment (Myfxbook):", flush=True)
+    label = "Retail-Sentiment (Myfxbook)"
     if myfxbook_configured():
-        now = pd.Timestamp.now(tz="Europe/Berlin").strftime("%Y-%m-%d %H:%M")
-        try:
-            b.crowd = fetch_myfxbook()
-            b.crowd_time = now
-            _store_myfxbook(b.crowd, now)
-            print(f"  {'Myfxbook':<34} {'Community Outlook':<26} ok   {len(b.crowd)} Symbole", flush=True)
-            b.status.append(SourceStatus("Retail-Sentiment (Myfxbook)", True, "Myfxbook", len(b.crowd),
-                                         now[:10]))
-        except Exception as exc:  # noqa: BLE001
-            msg = scrub(str(exc))
-            print(f"  {'Myfxbook':<34} {'Community Outlook':<26} FEHLER {msg}", flush=True)
+        info = log.item("myfxbook")
+        if not log.due("myfxbook", config.REFRESH_MINUTES["myfxbook"], now) and MYFXBOOK_CACHE.exists():
             b.crowd, b.crowd_time = _load_myfxbook()
-            ok = bool(b.crowd)
-            b.status.append(SourceStatus("Retail-Sentiment (Myfxbook)", ok,
-                                         "Zwischenspeicher" if ok else "", len(b.crowd),
-                                         b.crowd_time[:10], stale=ok, error=msg))
+            print(f"  {'Myfxbook':<34} {'planmäßig aus Speicher':<26} {len(b.crowd)} Symbole "
+                  f"(Stand {b.crowd_time})", flush=True)
+            b.status.append(SourceStatus(label, bool(b.crowd), f"Myfxbook, geladen {b.crowd_time[-5:]}",
+                                         len(b.crowd), b.crowd_time[:10],
+                                         stale=bool(info.get("err")), error=info.get("err", "")))
+        else:
+            log.mark("myfxbook", now)
+            stamp = now.tz_convert("Europe/Berlin").strftime("%Y-%m-%d %H:%M")
+            try:
+                b.crowd = fetch_myfxbook()
+                b.crowd_time = stamp
+                _store_myfxbook(b.crowd, stamp)
+                log.item_ok("myfxbook", "Myfxbook")
+                print(f"  {'Myfxbook':<34} {'Community Outlook':<26} ok   {len(b.crowd)} Symbole", flush=True)
+                b.status.append(SourceStatus(label, True, "Myfxbook", len(b.crowd), stamp[:10]))
+            except Exception as exc:  # noqa: BLE001
+                msg = scrub(str(exc))
+                log.item_failed("myfxbook", msg)
+                print(f"  {'Myfxbook':<34} {'Community Outlook':<26} FEHLER {msg}", flush=True)
+                b.crowd, b.crowd_time = _load_myfxbook()
+                ok = bool(b.crowd)
+                b.status.append(SourceStatus(label, ok, "Zwischenspeicher" if ok else "", len(b.crowd),
+                                             b.crowd_time[:10], stale=ok, error=msg))
     else:
         print("  nicht eingerichtet (Ersatz: CFTC-Kleinspekulanten)", flush=True)
 
-    print("COT (CFTC):", flush=True)
+    due = cot_due(log, now)
+    print(f"COT (CFTC){'' if due else ' – planmäßig aus dem Speicher'}:", flush=True)
     for a in config.ASSETS:
         code = a["cot"]
         df, _ = _with_cache("cot", code, f"COT {a['cot_name']}",
                             [("CFTC API", lambda code=code: fetch_cot_socrata(code)),
-                             ("CFTC Jahresdateien", lambda code=code: fetch_cot_zip(code))], b)
+                             ("CFTC Jahresdateien", lambda code=code: fetch_cot_zip(code))], b, log, due)
         if df is not None:
             b.cot[a["id"]] = df
+    if due:
+        log.mark("cot", now)
 
     print("Kurse:", flush=True)
     for a in config.ASSETS:
-        fetchers = [(f"{SOURCE_NAMES[k]} {sym}", lambda k=k, sym=sym: fetch_price(k, sym))
-                    for k, sym in a["prices"]]
-        s, src = _with_cache("price", a["id"], f"Kurse {a['name']}", fetchers, b)
+        live: dict = {}
+        fetchers = []
+        for k, sym in a["prices"]:
+            if k == "spot":
+                fetchers.append((f"CNBC {sym}= + Swissquote", lambda sym=sym, live=live: fetch_spot(sym, live)))
+                fetchers.append((f"Spot-Speicher + Swissquote",
+                                 lambda sym=sym, live=live: fetch_spot(sym, live, use_cache=True)))
+            else:
+                fetchers.append((f"{SOURCE_NAMES[k]} {sym}", lambda k=k, sym=sym: fetch_price(k, sym)))
+        s, src = _with_cache("price", a["id"], f"Kurse {a['name']}", fetchers, b, log)
         if s is not None:
             b.prices[a["id"]] = s
             b.price_source[a["id"]] = src
+            if live and "Swissquote" in src:
+                b.live[a["id"]] = live
+            elif s.attrs.get("quote_time"):
+                b.live[a["id"]] = {"price": float(s.iloc[-1]), "time": s.attrs["quote_time"], "source": src}
 
+    print("Gegenprobe (TradingView-Screener):", flush=True)
+    try:
+        b.screener = fetch_tv_screener()
+        print(f"  {'Screener':<34} {'TradingView':<26} ok   {len(b.screener)} Märkte", flush=True)
+    except Exception as exc:  # noqa: BLE001
+        print(f"  {'Screener':<34} {'TradingView':<26} FEHLER {scrub(str(exc))}", flush=True)
+
+    try:
+        log.save()
+    except Exception as exc:  # noqa: BLE001
+        print(f"  Abruf-Protokoll nicht gespeichert: {exc}", flush=True)
     return b

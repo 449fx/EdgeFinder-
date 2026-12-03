@@ -134,6 +134,8 @@ def write_outputs(result: dict) -> None:
         VERSION_FILE.write_text(str(config.BACKFILL_VERSION))
     (DATA_OUT / "latest.json").write_text(
         json.dumps(result["latest"], ensure_ascii=False, indent=1), encoding="utf-8")
+    (DATA_OUT / "version.json").write_text(   # kleine Datei: die offene Seite fragt damit nach Updates
+        json.dumps({"generated_at": result["latest"]["generated_at"]}), encoding="utf-8")
     (DOCS / "index.html").write_text(render.render(result["latest"], result["history"]),
                                      encoding="utf-8")
     render.write_app_files(DOCS)

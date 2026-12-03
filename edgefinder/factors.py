@@ -471,7 +471,7 @@ def crowd_factor(asset: dict, data, as_of: pd.Timestamp | None = None) -> Factor
             res.score = _crowd_points(long_pct)
             res.available = True
             res.value = f"{fmt(long_pct, 0)} % long · {fmt(100 - long_pct, 0)} % short"
-            res.detail = f"{src} · kontra: viele Privattrader long = bearish"
+            res.detail = f"{src} · kontra: viele Privattrader long = bärisch"
             res.source = "Myfxbook"
             res.date = data.crowd_time[:10]
             res.period = f"Stand {data.crowd_time[8:10]}.{data.crowd_time[5:7]}. {data.crowd_time[11:16]}"
@@ -497,7 +497,7 @@ def crowd_factor(asset: dict, data, as_of: pd.Timestamp | None = None) -> Factor
     lage = ("so long wie selten" if idx >= 65 else "so wenig long wie selten" if idx <= 35 else "durchschnittlich")
     res.value = f"Kleinspekulanten {lage} (Index {fmt(idx, 0)}/100)"
     res.detail = (f"{fmt(long_share, 0)} % ihrer Positionen long; Index = Lage in der 52-Wochen-Spanne · "
-                  f"CFTC, nicht meldepflichtige Positionen · kontra: ungewöhnlich viele Longs = bearish")
+                  f"CFTC, nicht meldepflichtige Positionen · kontra: ungewöhnlich viele Longs = bärisch")
     res.source = "CFTC"
     res.date = df.index[-1].strftime("%Y-%m-%d")
     res.period = f"Stand {df.index[-1].strftime('%d.%m.%Y')}"
@@ -630,7 +630,17 @@ def _price(data, asset: dict, as_of) -> dict | None:
     c = close if as_of is None else close[close.index <= as_of]
     if not len(c):
         return None
-    return {"last": float(c.iloc[-1]), "date": c.index[-1].strftime("%Y-%m-%d")}
+    out = {"last": float(c.iloc[-1]), "date": c.index[-1].strftime("%Y-%m-%d")}
+    if as_of is None:
+        src = (getattr(data, "price_source", {}) or {}).get(asset["id"], "")
+        unit, kind = asset.get("quote", ("", ""))
+        if "=F" in src:
+            kind = "Future"
+        out.update(unit=unit, kind=kind, source=src)
+        live = (getattr(data, "live", {}) or {}).get(asset["id"])
+        if live and live.get("time"):
+            out["time"] = live["time"]
+    return out
 
 
 def snapshot(data, as_of: pd.Timestamp | None = None) -> dict:

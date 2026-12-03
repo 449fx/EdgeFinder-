@@ -16,7 +16,7 @@ from . import config
 
 ESC = html.escape
 COL_NAMES = {"XAUUSD": "Gold", "XAGUSD": "Silber", "DXY": "DXY", "SPX500": "S&P", "NAS100": "Nasdaq"}
-LABEL_CLASS = {"Very bullish": "p2", "Bullish": "p1", "Neutral": "z", "Bearish": "n1", "Very bearish": "n2",
+LABEL_CLASS = {"Sehr bullisch": "p2", "Bullisch": "p1", "Neutral": "z", "Bärisch": "n1", "Sehr bärisch": "n2",
                "Keine Daten": "z"}
 VIDS = [v for v, _ in config.VARIANTS]
 VLABEL = dict(config.VARIANTS)
@@ -40,6 +40,19 @@ def _score_class(v) -> str:
 def _fmt_price(v: float, dec: int) -> str:
     s = f"{v:,.{dec}f}"
     return s.replace(",", " ").replace(".", ",").replace(" ", ".")
+
+
+def _price_line(p: dict, dec: int) -> str:
+    """z. B. 'Spot 3.740,34 USD (03.12., 15:24 Uhr)'."""
+    when = _date_de(p.get("date", ""))
+    if p.get("time"):
+        try:
+            when = pd.Timestamp(p["time"]).tz_convert("Europe/Berlin").strftime("%d.%m., %H:%M Uhr")
+        except Exception:  # noqa: BLE001
+            pass
+    kind = f'{p["kind"]} ' if p.get("kind") else ""
+    unit = f' {p["unit"]}' if p.get("unit") else ""
+    return f'{kind}{_fmt_price(p["last"], dec)}{unit} ({when})'
 
 
 def _date_de(iso: str) -> str:
@@ -119,14 +132,14 @@ def _scale_legend() -> str:
     items = [("n2", "−2"), ("n1", "−1"), ("z", "0"), ("p1", "+1"), ("p2", "+2")]
     sw = "".join(f'<span class="lg"><span class="sw {c}"></span>{t}</span>' for c, t in items)
     return (f'<div class="legend" aria-label="Farbskala"><span class="lg-cap">Punkte:</span>{sw}'
-            f'<span class="lg-cap">bearish ← → bullish</span></div>')
+            f'<span class="lg-cap">bärisch ← → bullisch</span></div>')
 
 
 def _bias_legend() -> str:
     v, m = config.VERY_THRESHOLD, config.MILD_THRESHOLD
-    items = [("n2", f"Very bearish ≤ −{v}"), ("n1", f"Bearish −{v - 1} bis −{m}"),
-             ("z", f"Neutral −{m - 1} bis +{m - 1}"), ("p1", f"Bullish +{m} bis +{v - 1}"),
-             ("p2", f"Very bullish ≥ +{v}")]
+    items = [("n2", f"Sehr bärisch ≤ −{v}"), ("n1", f"Bärisch −{v - 1} bis −{m}"),
+             ("z", f"Neutral −{m - 1} bis +{m - 1}"), ("p1", f"Bullisch +{m} bis +{v - 1}"),
+             ("p2", f"Sehr bullisch ≥ +{v}")]
     sw = "".join(f'<span class="lg"><span class="sw bar-{c}"></span>{ESC(t)}</span>' for c, t in items)
     return f'<div class="legend">{sw}</div>'
 
@@ -153,8 +166,7 @@ def _asset_card(latest: dict, idx: int, hist: pd.DataFrame) -> str:
     cfg = next(x for x in config.ASSETS if x["id"] == base["id"])
     price = ""
     if base.get("price"):
-        price = (f' · Kurs {_fmt_price(base["price"]["last"], cfg.get("decimals", 2))} '
-                 f'({_date_de(base["price"]["date"])})')
+        price = " · " + _price_line(base["price"], cfg.get("decimals", 2))
     h = hist[(hist["asset"] == base["id"]) & (hist["variant"] == config.DEFAULT_VARIANT)]
     bf = h[h["kind"] == "rückgerechnet"]
     cap = "Verlauf der Summe."
@@ -246,9 +258,9 @@ def _method(latest: dict) -> str:
     crowd = ("Myfxbook (Anteil der Privattrader long/short, live)" if latest.get("crowd", {}).get("configured")
              else "CFTC-Kleinspekulanten (wöchentlich), bis ein Myfxbook-Zugang hinterlegt ist")
     return f"""
-<p>{n} Faktoren vergeben je −2 bis +2 Punkte. Die Summe ergibt den Bias: ab +{v} <em>Very bullish</em>,
-+{m} bis +{v - 1} <em>Bullish</em>, −{m - 1} bis +{m - 1} <em>Neutral</em>, −{m} bis −{v - 1} <em>Bearish</em>,
-ab −{v} <em>Very bearish</em>.</p>
+<p>{n} Faktoren vergeben je −2 bis +2 Punkte. Die Summe ergibt den Bias: ab +{v} <em>sehr bullisch</em>,
++{m} bis +{v - 1} <em>bullisch</em>, −{m - 1} bis +{m - 1} <em>neutral</em>, −{m} bis −{v - 1} <em>bärisch</em>,
+ab −{v} <em>sehr bärisch</em>.</p>
 <h4>Markt-Faktoren</h4>
 <ul>
 <li><strong>COT:</strong> Netto-Position der großen Spekulanten im wöchentlichen CFTC-Bericht. +1, wenn sie im
@@ -283,8 +295,17 @@ stärken den Dollar und belasten die Metalle.</li>
 </ul>
 <h4>Prüflauf</h4>
 <p>Bei jedem Update werden Aktualität, Plausibilität, Rechenwege und Quervergleiche zwischen unabhängigen Quellen
-geprüft (Kurse Yahoo vs. FRED, Makrowerte FRED vs. Wirtschaftskalender). Einfache Fehler werden automatisch
-behoben, alles andere steht im Prüfbericht.</p>
+geprüft (Kurse und 50/200-Tage-Linien gegen TradingView, Indizes Yahoo gegen FRED, Makrowerte FRED gegen
+Wirtschaftskalender). Einfache Fehler werden automatisch behoben, alles andere steht im Prüfbericht.</p>
+<h4>Kurse und Takt</h4>
+<ul>
+<li>Gold und Silber als USD-Spot (XAU/USD, XAG/USD) wie beim Broker: Tagesschlusskurse von CNBC
+(Tageswechsel 17:00 Uhr New York), dazu der aktuelle Kurs (Mitte aus Geld und Brief) von Swissquote.
+S&amp;P 500 und Nasdaq 100 als Kassa-Index in USD, Dollar-Index von ICE (beides Yahoo Finance).</li>
+<li>Die Seite rechnet alle 15 Minuten neu (Mo–Fr, jeweils kurz nach der Viertelstunde). Kurse und
+Wirtschaftskalender werden jedes Mal geladen, FRED stündlich und direkt nach Veröffentlichungen,
+Myfxbook etwa alle 30 Minuten, der COT-Bericht nach Erscheinen (freitags).</li>
+</ul>
 <h4>Grenzen</h4>
 <ul>
 <li>Der Verlauf vor dem Start ist rückwirkend berechnet (Kalender mit echten Terminen, FRED mit geschätzten
@@ -331,14 +352,14 @@ def render(latest: dict, history: pd.DataFrame) -> str:
     body = f"""
 <header class="top">
   <h1>EdgeFinder</h1>
-  <p class="sub">Makro-Bias je Markt · Stand <strong>{ESC(latest['generated_label'])}</strong> · aktualisiert sich automatisch</p>
+  <p class="sub">Makro-Bias je Markt · Stand <strong>{ESC(latest['generated_label'])}</strong> · aktualisiert sich alle 15 Minuten</p>
 </header>
 <div class="bar">{_seg()}</div>
 <div id="install" class="install" hidden></div>
 {_status_banner(latest)}
 <section class="card">
   <h2>Übersicht</h2>
-  <p class="note">Summe aller Faktoren je Markt, sortiert von bullish nach bearish.</p>
+  <p class="note">Summe aller Faktoren je Markt, sortiert von bullisch nach bärisch.</p>
   <div id="overview" class="chart" role="img" aria-label="Balkendiagramm der Gesamtpunkte je Markt"></div>
   {_bias_legend()}
 </section>
@@ -369,7 +390,8 @@ def render(latest: dict, history: pd.DataFrame) -> str:
 </section>
 <footer>
   <p>Daten: FRED (Federal Reserve Bank of St. Louis), Wirtschaftskalender TradingView, CFTC Commitments of
-  Traders, Myfxbook Community Outlook, Kurse über Yahoo Finance. Keine Anlageberatung, nur ein Analyse-Werkzeug.</p>
+  Traders, Myfxbook Community Outlook, Kurse von CNBC, Swissquote und Yahoo Finance, Gegenprobe TradingView.
+  Keine Anlageberatung, nur ein Analyse-Werkzeug.</p>
   <p><a href="data/latest.json">latest.json</a> · <a href="data/history.csv">history.csv</a></p>
 </footer>
 <div id="tip" class="tip" role="tooltip" hidden></div>
@@ -400,7 +422,7 @@ MANIFEST = {
 }
 
 SERVICE_WORKER = r"""// EdgeFinder Service Worker: immer zuerst frische Daten, offline der letzte Stand
-const CACHE = 'edgefinder-v2';
+const CACHE = 'edgefinder-v3';
 const CORE = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
@@ -412,7 +434,9 @@ self.addEventListener('activate', e => {
 });
 self.addEventListener('fetch', e => {
   const req = e.request;
-  if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
+  const url = new URL(req.url);
+  if (req.method !== 'GET' || url.origin !== location.origin) return;
+  if (url.pathname.endsWith('version.json')) return;   // Update-Abfrage nie zwischenspeichern
   e.respondWith(
     fetch(req).then(res => {
       if (res.ok) { const copy = res.clone(); caches.open(CACHE).then(c => c.put(req, copy)); }
@@ -819,12 +843,12 @@ JS = r"""
     showBox('Als App nutzen: in Safari auf „Teilen“ tippen, dann „Zum Home-Bildschirm“.', 'OK', hideBox);
   }
   function checkUpdate(){
-    if (location.protocol !== 'https:') return;
-    fetch('data/latest.json', {cache: 'no-store'}).then(function(r){ return r.json(); }).then(function(j){
+    if (location.protocol !== 'https:' || document.hidden) return;
+    fetch('data/version.json?t=' + Date.now(), {cache: 'no-store'}).then(function(r){ return r.json(); }).then(function(j){
       if (j && j.generated_at && j.generated_at !== D.generated_at) location.reload();
     }).catch(function(){});
   }
-  setInterval(checkUpdate, 10 * 60 * 1000);
+  setInterval(checkUpdate, 2 * 60 * 1000);
   document.addEventListener('visibilitychange', function(){ if (!document.hidden) checkUpdate(); });
 })();
 """

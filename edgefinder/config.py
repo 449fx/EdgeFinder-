@@ -8,20 +8,33 @@ Jeder Faktor vergibt -2 bis +2 Punkte. Die Summe ergibt den Bias.
 # ---------------------------------------------------------------------------
 # Bias-Stufen (Gesamtsumme aller Faktoren, 15 Faktoren -> maximal ±30)
 # ---------------------------------------------------------------------------
-VERY_THRESHOLD = 10   # ab +10 "Very bullish", ab -10 "Very bearish"
-MILD_THRESHOLD = 4    # ab +4 "Bullish", ab -4 "Bearish", dazwischen "Neutral"
+VERY_THRESHOLD = 10   # ab +10 "Sehr bullisch", ab -10 "Sehr bärisch"
+MILD_THRESHOLD = 4    # ab +4 "Bullisch", ab -4 "Bärisch", dazwischen "Neutral"
+
+
+LABELS = ["Sehr bärisch", "Bärisch", "Neutral", "Bullisch", "Sehr bullisch"]
 
 
 def bias_label(total: float) -> str:
     if total >= VERY_THRESHOLD:
-        return "Very bullish"
+        return "Sehr bullisch"
     if total >= MILD_THRESHOLD:
-        return "Bullish"
+        return "Bullisch"
     if total > -MILD_THRESHOLD:
         return "Neutral"
     if total > -VERY_THRESHOLD:
-        return "Bearish"
-    return "Very bearish"
+        return "Bärisch"
+    return "Sehr bärisch"
+
+
+# Abruf-Häufigkeit: Kurse und Wirtschaftskalender bei jedem Lauf (alle 15 Minuten),
+# langsamere Quellen seltener (schont die Anbieter, Myfxbook erlaubt 100 Abfragen pro Tag)
+# Abruf-Takt in Minuten. Die Seite läuft alle 15 Minuten; Kurse und Wirtschaftskalender
+# werden jedes Mal geladen, diese Quellen nur in ihrem eigenen Takt:
+#   FRED: stündlich (nach einer Veröffentlichung bei jedem Lauf, bis die Daten da sind)
+#   COT: alle 6 Stunden (freitags ab 21:30 Uhr alle 30 Minuten, bis der neue Bericht da ist)
+#   Myfxbook: alle 25 Minuten (kostenloses Konto: höchstens 100 Abrufe am Tag)
+REFRESH_MINUTES = {"fred": 55, "cot": 360, "myfxbook": 25}
 
 
 # Drei Sichtweisen auf die US-Makrodaten
@@ -108,28 +121,36 @@ SIGN_EQUITY = {"growth": 1, "labor": 1, "inflation": -1, "rates": -1}
 
 # ---------------------------------------------------------------------------
 # Märkte
-# prices:   Kursquellen in Reihenfolge (yahoo, stooq, fred)
+# prices:   Kursquellen in Reihenfolge: spot (USD-Spot: CNBC-Verlauf + Swissquote live),
+#           yahoo, cnbc, fred
+# quote:    (Einheit, Art) für die Anzeige des Kurses
+# tv:       TradingView-Symbole für die Gegenprobe im Prüflauf
 # cot:      CFTC-Kontraktcode (Legacy-Report)
 # myfxbook: mögliche Symbolnamen im Myfxbook Community Outlook
 # ---------------------------------------------------------------------------
 ASSETS = [
     dict(id="XAUUSD", name="Gold", ticker="XAU/USD", macro_sign=SIGN_METALS,
          cot="088691", cot_name="Gold (COMEX)", myfxbook=["XAUUSD", "GOLD"],
-         prices=[("yahoo", "GC=F"), ("stooq", "xauusd")], decimals=1),
+         prices=[("spot", "XAU"), ("yahoo", "GC=F")], quote=("USD", "Spot"),
+         tv=["OANDA:XAUUSD", "FX_IDC:XAUUSD"], decimals=2),
     dict(id="XAGUSD", name="Silber", ticker="XAG/USD", macro_sign=SIGN_METALS,
          cot="084691", cot_name="Silber (COMEX)", myfxbook=["XAGUSD", "SILVER"],
-         prices=[("yahoo", "SI=F"), ("stooq", "xagusd")], decimals=2),
+         prices=[("spot", "XAG"), ("yahoo", "SI=F")], quote=("USD", "Spot"),
+         tv=["OANDA:XAGUSD", "FX_IDC:XAGUSD", "TVC:SILVER", "FOREXCOM:XAGUSD"], decimals=3),
     dict(id="DXY", name="Dollar-Index", ticker="DXY", macro_sign=SIGN_USD,
          cot="098662", cot_name="US Dollar Index (ICE)", myfxbook="DXY_BASKET",
-         prices=[("yahoo", "DX-Y.NYB"), ("stooq", "dx.f"), ("fred", "DTWEXBGS")], decimals=2),
+         prices=[("yahoo", "DX-Y.NYB"), ("cnbc", ".DXY")], quote=("", ""),
+         tv=["TVC:DXY"], decimals=3),
     dict(id="SPX500", name="S&P 500", ticker="SPX", macro_sign=SIGN_EQUITY,
          cot="13874A", cot_name="E-mini S&P 500 (CME)",
          myfxbook=["US500", "SPX500", "SP500", "US500CASH", "USA500", "SPX"],
-         prices=[("yahoo", "^GSPC"), ("stooq", "^spx"), ("fred", "SP500")], decimals=0),
+         prices=[("yahoo", "^GSPC"), ("cnbc", ".SPX"), ("fred", "SP500")], quote=("USD", "Kassa"),
+         tv=["SP:SPX"], decimals=2),
     dict(id="NAS100", name="Nasdaq 100", ticker="NDX", macro_sign=SIGN_EQUITY,
          cot="209742", cot_name="E-mini Nasdaq-100 (CME)",
          myfxbook=["NAS100", "US100", "USTEC", "NDX100", "USTECH100", "NDX"],
-         prices=[("yahoo", "^NDX"), ("stooq", "^ndx"), ("fred", "NASDAQ100")], decimals=0),
+         prices=[("yahoo", "^NDX"), ("cnbc", ".NDX"), ("fred", "NASDAQ100")], quote=("USD", "Kassa"),
+         tv=["NASDAQ:NDX"], decimals=2),
 ]
 
 # Dollar-Index aus Währungspaaren: Gewicht im DXY, +1 wenn USD Basiswährung
@@ -145,7 +166,7 @@ COT_INDEX_LOW = 35          # <= 35 -> -1
 COT_MOMENTUM = 0.02         # Netto-Veränderung in 2 Wochen >= 2 % des Open Interest -> +/-1
 COT_RELEASE_LAG_DAYS = 3    # Daten vom Dienstag, veröffentlicht Freitag
 
-# Retail-Sentiment (kontra): viele Privattrader long = bearish
+# Retail-Sentiment (kontra): viele Privattrader long = bärisch
 CROWD_LONG_STRONG = 75      # >= 75 % long -> -2   (<= 25 % -> +2)
 CROWD_LONG_MILD = 60        # >= 60 % long -> -1   (<= 40 % -> +1)
 CROWD_COT_STRONG = 85       # Kleinspekulanten-Index >= 85 -> -2 (<= 15 -> +2)
@@ -163,4 +184,4 @@ FACTOR_ORDER = MARKET_FACTORS + [f["key"] for f in MACRO_FACTORS]
 
 # Rückrechnung der Historie (wöchentlich)
 BACKFILL_WEEKS = 156        # 3 Jahre
-BACKFILL_VERSION = 4        # erhöhen, wenn sich die Rechenlogik ändert -> Verlauf wird neu berechnet
+BACKFILL_VERSION = 5        # erhöhen, wenn sich die Rechenlogik ändert -> Verlauf wird neu berechnet

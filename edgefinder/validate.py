@@ -124,6 +124,67 @@ def _cross_prices(data) -> list[Check]:
     return [Check("Quervergleich Kurse", "ok", "Yahoo und FRED stimmen überein (" + ", ".join(res) + ")")]
 
 
+def _price_sources(data) -> list[Check]:
+    """Gold und Silber sollen als USD-Spot kommen (wie XAUUSD/XAGUSD beim Broker)."""
+    fallback, nolive = [], []
+    for a in config.ASSETS:
+        if a["prices"][0][0] != "spot":
+            continue
+        src = data.price_source.get(a["id"], "")
+        if "Swissquote" not in src:
+            fallback.append(f"{a['name']} ({src or 'keine Kurse'})")
+        elif a["id"] not in data.live:
+            nolive.append(a["name"])
+    if fallback:
+        return [Check("Kursquellen", "warn", "Spot-Quelle nicht erreichbar, ersatzweise: " + ", ".join(fallback))]
+    if nolive:
+        return [Check("Kursquellen", "info",
+                      "Kein Live-Kurs von Swissquote, Stand ist der letzte Tagesschluss: " + ", ".join(nolive))]
+    return [Check("Kursquellen", "ok", "Gold und Silber als USD-Spot (Tagesschluss CNBC, live Swissquote), "
+                                       "S&P 500 und Nasdaq 100 als Kassa-Index, Dollar-Index von ICE")]
+
+
+_TV_TOL = {"XAUUSD": 0.5, "XAGUSD": 0.8, "DXY": 0.3, "SPX500": 0.6, "NAS100": 0.7}   # Prozent
+_TV_SMA_TOL = 1.5
+
+
+def _tv_cross(data, snap) -> list[Check]:
+    """Gegenprobe mit TradingView: aktueller Kurs und gleitende Durchschnitte (Trend-Faktor)."""
+    scr = getattr(data, "screener", {}) or {}
+    if not scr:
+        return [Check("Gegenprobe TradingView", "info", "Vergleichskurse von TradingView gerade nicht verfügbar")]
+    trend = {a["id"]: next((f for f in a["factors"] if f.key == "trend"), None)
+             for a in snap["assets"][config.DEFAULT_VARIANT]}
+    parts, bad = [], []
+    for a in config.ASSETS:
+        ref, p = scr.get(a["id"]), data.prices.get(a["id"])
+        if not ref or p is None or not len(p) or not ref.get("close"):
+            continue
+        dec = a.get("decimals", 2)
+        ours = float(p.iloc[-1])
+        diff = abs(ours / ref["close"] - 1) * 100
+        part = f"{a['name']} {factors.fmt(diff, 2)} %"
+        if diff > _TV_TOL.get(a["id"], 0.5):
+            bad.append(f"{a['name']}: Kurs hier {factors.fmt(ours, dec)}, TradingView {factors.fmt(ref['close'], dec)}")
+        f = trend.get(a["id"])
+        if f is not None and f.available:
+            for key, label in (("sma_slow", "sma200"), ("sma_fast", "sma50")):
+                r = ref.get(label)
+                if r:
+                    d = abs(f.metrics[key] / r - 1) * 100
+                    if d > _TV_SMA_TOL:
+                        bad.append(f"{a['name']}: {label.upper()} hier {factors.fmt(f.metrics[key], dec)}, "
+                                   f"TradingView {factors.fmt(r, dec)}")
+        parts.append(part)
+    if not parts:
+        return [Check("Gegenprobe TradingView", "info", "Keine Vergleichswerte von TradingView")]
+    if bad:
+        return [Check("Gegenprobe TradingView", "warn", "Abweichung zu TradingView: " + "; ".join(bad))]
+    return [Check("Gegenprobe TradingView", "ok",
+                  "Kurse sowie 50- und 200-Tage-Linien stimmen mit TradingView überein (Kursabweichung: "
+                  + ", ".join(parts) + ")")]
+
+
 def _cal_value(cal, pattern: str, month: pd.Timestamp, div: float = 1.0):
     ev = factors._cal_events(cal, pattern)
     if ev.empty:
@@ -255,7 +316,11 @@ def _history(hist: pd.DataFrame) -> tuple[list[Check], pd.DataFrame]:
 
 def _crowd(data) -> list[Check]:
     if data.crowd:
-        return [Check("Retail-Sentiment", "ok", f"Myfxbook-Daten vom {data.crowd_time}")]
+        try:
+            when = pd.Timestamp(data.crowd_time).strftime("%d.%m.%Y, %H:%M Uhr")
+        except Exception:  # noqa: BLE001
+            when = data.crowd_time
+        return [Check("Retail-Sentiment", "ok", f"Myfxbook-Daten vom {when}")]
     return [Check("Retail-Sentiment", "info",
                   "Myfxbook nicht eingerichtet, Ersatz: CFTC-Kleinspekulanten (wöchentlich)")]
 
@@ -265,7 +330,9 @@ def run_checks(data, snap: dict, hist: pd.DataFrame, now: pd.Timestamp) -> tuple
     checks: list[Check] = []
     checks += _sources(data, today)
     checks += _plausibility(snap, data)
+    checks += _price_sources(data)
     checks += _cross_prices(data)
+    checks += _tv_cross(data, snap)
     checks += _cross_macro(data)
     checks += _calendar_mapping(data, today)
     checks += _gaps(snap)

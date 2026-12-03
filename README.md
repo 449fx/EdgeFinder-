@@ -2,7 +2,7 @@
 
 Eigener Makro-Bias-Scanner nach dem Vorbild des A1 Trading EdgeFinder.
 Bewertet Gold, Silber, Dollar-Index, S&P 500 und Nasdaq 100 automatisch
-von **Very bearish** bis **Very bullish**.
+von **sehr bärisch** bis **sehr bullisch**.
 
 **Dashboard / App:** https://449fx.github.io/EdgeFinder-/
 
@@ -11,8 +11,12 @@ Auf dem Handy als App installieren: Seite öffnen, dann im Browser-Menü
 
 ## So funktioniert es
 
-- GitHub Actions rechnet automatisch: Mo–Sa ca. 06:20 Uhr, Mo–Fr ca. 16:20 Uhr (nach den US-Daten)
-  und ca. 22:40 Uhr (nach Börsenschluss und COT am Freitag).
+- GitHub Actions rechnet alle 15 Minuten neu (Mo–Fr rund um die Uhr, Sonntagabend ab Markteröffnung,
+  Samstag früh einmal), jeweils 2 Minuten nach der Viertelstunde. GitHub startet geplante Läufe oft ein
+  paar Minuten später; neue Zahlen sind meist 5–10 Minuten nach der Viertelstunde auf der Seite.
+  Eine offene Seite lädt sich von selbst neu, sobald es ein Update gibt.
+- Takt je Quelle: Kurse und Wirtschaftskalender bei jedem Lauf, FRED stündlich (nach Veröffentlichungen
+  bei jedem Lauf), Myfxbook etwa alle 30 Minuten (kostenlos max. 100 Abrufe/Tag), COT nach Erscheinen.
 - 15 Faktoren vergeben je −2 bis +2 Punkte:
   - Markt: COT, Retail-Sentiment (kontra), Saisonalität, Trend
   - US-Makro: BIP, Industrieproduktion, ISM Industrie, ISM Dienstleistung, Einzelhandel,
@@ -20,12 +24,15 @@ Auf dem Handy als App installieren: Seite öffnen, dann im Browser-Menü
 - Makrodaten in drei Ansichten (Umschalter oben auf der Seite):
   **Vormonate** (Momentum), **Prognosen** (Ist vs. Analystenkonsens) und **Kombiniert** (Standard).
 - Prüflauf bei jedem Update: Aktualität, Plausibilität, Nachrechnen der Summen und Quervergleiche
-  zwischen unabhängigen Quellen. Ergebnis steht im Prüfbericht auf der Seite.
+  zwischen unabhängigen Quellen (Kurse und 50/200-Tage-Linien gegen TradingView, Indizes Yahoo gegen FRED,
+  Makro FRED gegen Kalender). Ergebnis steht im Prüfbericht auf der Seite.
 
 ## Datenquellen
 
 FRED (Fed St. Louis), Wirtschaftskalender von TradingView (Prognosen und ISM),
-CFTC Commitments of Traders, Myfxbook Community Outlook, Kurse von Yahoo Finance.
+CFTC Commitments of Traders, Myfxbook Community Outlook.
+Kurse: Gold und Silber als USD-Spot (XAU/USD, XAG/USD) mit Tagesschlusskursen von CNBC und
+Live-Kurs von Swissquote; S&P 500 und Nasdaq 100 als Kassa-Index und Dollar-Index über Yahoo Finance.
 
 ## Einrichtung (einmalig)
 
@@ -44,7 +51,8 @@ Manuell starten: Reiter **Actions** → **EdgeFinder Update** → **Run workflow
 ## Für Expert Advisors
 
 `https://449fx.github.io/EdgeFinder-/data/latest.json` enthält unter `bias` je Markt
-die Punktzahl und das Label der kombinierten Ansicht, z. B. `"XAUUSD": {"total": -7, "label": "Bearish"}`.
+die Punktzahl und das Label der kombinierten Ansicht, z. B. `"XAUUSD": {"total": -7, "label": "Bärisch"}`.
+Labels: `Sehr bullisch`, `Bullisch`, `Neutral`, `Bärisch`, `Sehr bärisch`.
 
 ## Hinweis
 

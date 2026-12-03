@@ -19,12 +19,10 @@ URLS = [
 ]
 
 SPOT_PROBES = [
-    ("LBMA Gold PM", "https://prices.lbma.org.uk/json/gold_pm.json"),
-    ("LBMA Silber", "https://prices.lbma.org.uk/json/silver.json"),
-    ("CNBC XAU=", "https://ts-api.cnbc.com/harmony/app/bars/XAU%3D/1D/20080101000000/{end}/adjusted/EST5EDT.json"),
-    ("CNBC XAG=", "https://ts-api.cnbc.com/harmony/app/bars/XAG%3D/1D/20080101000000/{end}/adjusted/EST5EDT.json"),
-    ("CNBC .SPX", "https://ts-api.cnbc.com/harmony/app/bars/.SPX/1D/20240101000000/{end}/adjusted/EST5EDT.json"),
-    ("jsDelivr XAU", "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/xau.json"),
+    ("CNBC XAU=", "https://ts-api.cnbc.com/harmony/app/bars/XAU%3D/1D/20000101000000/{end}/adjusted/EST5EDT.json"),
+    ("CNBC XAG=", "https://ts-api.cnbc.com/harmony/app/bars/XAG%3D/1D/20000101000000/{end}/adjusted/EST5EDT.json"),
+    ("CNBC .DXY", "https://ts-api.cnbc.com/harmony/app/bars/.DXY/1D/20240101000000/{end}/adjusted/EST5EDT.json"),
+    ("CNBC .NDX", "https://ts-api.cnbc.com/harmony/app/bars/.NDX/1D/20240101000000/{end}/adjusted/EST5EDT.json"),
 ]
 
 
@@ -38,16 +36,12 @@ def _get(url, imp=False, headers=None, params=None):
 def _summary(name: str, r) -> str:
     """Kurzbeschreibung eines Verlaufs: Anzahl, erster und letzter Wert."""
     d = r.json()
-    if name.startswith("LBMA"):
-        return f"{len(d)} Tage, erster {d[0].get('d')} {d[0].get('v')}, letzter {d[-1].get('d')} {d[-1].get('v')}"
     if name.startswith("CNBC"):
         bars = (d.get("barData") or {}).get("priceBars") or []
         if not bars:
             return "keine Kerzen: " + json.dumps(d)[:200]
         return (f"{len(bars)} Kerzen, erste {bars[0].get('tradeTime')} {bars[0].get('close')}, "
                 f"letzte {bars[-1].get('tradeTime')} {bars[-1].get('close')}; Felder {sorted(bars[-1].keys())}")
-    if name.startswith("jsDelivr"):
-        return f"Datum {d.get('date')}, 1 XAU = {d.get('xau', {}).get('usd')} USD"
     return json.dumps(d)[:200]
 
 
@@ -72,13 +66,14 @@ def probe_spot() -> None:
                       flush=True)
     # TradingView-Screener: Spotkurs und gleitende Durchschnitte als Gegenprobe
     try:
-        payload = {"symbols": {"tickers": ["OANDA:XAUUSD", "OANDA:XAGUSD", "TVC:DXY", "SP:SPX", "NASDAQ:NDX"],
-                               "query": {"types": []}},
+        from . import config
+        tickers = [t for a in config.ASSETS for t in a.get("tv", [])]
+        payload = {"symbols": {"tickers": tickers, "query": {"types": []}},
                    "columns": ["close", "SMA50", "SMA200", "change"]}
         r = requests.post("https://scanner.tradingview.com/global/scan", json=payload, timeout=(6, 20),
                           headers={"User-Agent": UA, "Origin": "https://www.tradingview.com",
                                    "Referer": "https://www.tradingview.com/"})
-        print(f"TV Screener    HTTP {r.status_code} · {r.text[:400]}", flush=True)
+        print(f"TV Screener    HTTP {r.status_code} · {r.text[:700]}", flush=True)
     except Exception as exc:  # noqa: BLE001
         print(f"TV Screener    FEHLER {type(exc).__name__}: {str(exc)[:140]}", flush=True)
     # Swissquote: Aufbau der Antwort

@@ -2,9 +2,11 @@ name: EdgeFinder Update
 
 on:
   schedule:
-    - cron: "23 5 * * 1-6"    # ca. 06:23 Uhr (Winterzeit), Mo-Sa
-    - cron: "19 15 * * 1-5"   # ca. 16:19 Uhr, nach den US-Daten um 14:30 und 16:00 Uhr
-    - cron: "41 21 * * 1-5"   # ca. 22:41 Uhr, nach Börsenschluss und COT (freitags)
+    # Alle 15 Minuten, jeweils 2 Minuten nach der Viertelstunde (Zeiten in UTC).
+    # GitHub startet geplante Läufe oft ein paar Minuten später; ein Lauf dauert ca. 1-2 Minuten.
+    - cron: "2,17,32,47 * * * 1-5"     # Montag bis Freitag rund um die Uhr
+    - cron: "2,17,32,47 22,23 * * 0"   # Sonntagabend: Wochenstart der Märkte
+    - cron: "23 5 * * 6"               # Samstag früh: Wochenabschluss
   workflow_dispatch:
     inputs:
       backfill:
@@ -29,7 +31,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v5
 
@@ -61,6 +63,7 @@ jobs:
           MYFXBOOK_EMAIL: ${{ secrets.MYFXBOOK_EMAIL }}
           MYFXBOOK_PASSWORD: ${{ secrets.MYFXBOOK_PASSWORD }}
           BACKFILL: ${{ inputs.backfill }}
+          FORCE_REFRESH: ${{ github.event_name != 'schedule' }}
         run: python -m edgefinder.run
 
       - name: Ergebnis speichern
