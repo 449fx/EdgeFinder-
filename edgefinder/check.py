@@ -1,8 +1,10 @@
 """Kurzer Verbindungstest zu allen Datenquellen (nur zur Fehlersuche).  python -m edgefinder.check"""
 from __future__ import annotations
 
+import json
 import os
 import time
+from collections import Counter
 
 import requests
 
@@ -12,33 +14,69 @@ URLS = [
     ("FRED CSV", "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&cosd=2025-01-01", False),
     ("FRED API", "https://api.stlouisfed.org/fred/series?series_id=UNRATE", False),
     ("CFTC API", "https://publicreporting.cftc.gov/resource/6dca-aqww.json?$limit=1", False),
-    ("CFTC Datei", "https://www.cftc.gov/dea/newcot/deafut.txt", False),
     ("Yahoo", "https://query1.finance.yahoo.com/v8/finance/chart/GC=F?range=5d&interval=1d", False),
-    ("Yahoo (Browser)", "https://query1.finance.yahoo.com/v8/finance/chart/GC=F?range=5d&interval=1d", True),
-    ("Stooq", "https://stooq.com/q/d/l/?s=xauusd&i=d", False),
+    ("Myfxbook", "https://www.myfxbook.com/api/get-community-outlook.json?session=test", False),
+    ("FF Woche", "https://nfs.faireconomy.media/ff_calendar_thisweek.json", False),
+    ("Nasdaq Kal.", "https://api.nasdaq.com/api/calendar/economicevents?date=2026-11-06", True),
 ]
+
+TV_URL = "https://economic-calendar.tradingview.com/events"
+TV_HEADERS = {"Origin": "https://www.tradingview.com", "Referer": "https://www.tradingview.com/",
+              "User-Agent": UA, "Accept": "application/json"}
+
+
+def _get(url, imp=False, headers=None, params=None):
+    if imp:
+        from curl_cffi import requests as creq
+        return creq.get(url, timeout=20, impersonate="chrome", headers=headers, params=params)
+    return requests.get(url, timeout=(6, 20), headers=headers or {"User-Agent": UA}, params=params)
+
+
+def probe_tradingview() -> None:
+    for label, frm, to in [("TV aktuell", "2026-10-01", "2026-12-04"), ("TV 2023", "2023-06-01", "2023-08-31")]:
+        params = {"from": f"{frm}T00:00:00.000Z", "to": f"{to}T23:59:59.000Z", "countries": "US"}
+        for imp in (False, True):
+            t0 = time.monotonic()
+            try:
+                r = _get(TV_URL, imp=imp, headers=TV_HEADERS, params=params)
+                print(f"{label:<12}{' cffi' if imp else '     '} HTTP {r.status_code} {time.monotonic() - t0:4.1f}s",
+                      flush=True)
+                if r.status_code != 200:
+                    print("   ", r.text[:200].replace("\n", " "))
+                    continue
+                d = r.json()
+                res = d.get("result", []) if isinstance(d, dict) else d
+                print(f"    {len(res)} Termine; Felder: {sorted(res[0].keys()) if res else '-'}")
+                if label == "TV aktuell":
+                    cnt = Counter(e.get("title") for e in res)
+                    for title in sorted(t for t in cnt if t):
+                        ex = [e for e in res if e.get("title") == title][-1]
+                        print(f"    · {title} | ind={ex.get('indicator')} | imp={ex.get('importance')} | "
+                              f"act={ex.get('actual')} fc={ex.get('forecast')} prev={ex.get('previous')} | "
+                              f"actRaw={ex.get('actualRaw')} fcRaw={ex.get('forecastRaw')} unit={ex.get('unit')} "
+                              f"scale={ex.get('scale')} period={ex.get('period')} date={ex.get('date')}")
+                break
+            except Exception as exc:  # noqa: BLE001
+                print(f"{label:<12} FEHLER {type(exc).__name__}: {str(exc)[:150]}", flush=True)
 
 
 def main() -> None:
-    urls = list(URLS)
     key = os.environ.get("FRED_API_KEY", "").strip()
     print(f"FRED-Schlüssel gesetzt: {'ja' if key else 'nein'}", flush=True)
-    if key:
-        urls.insert(2, ("FRED API + Key", "https://api.stlouisfed.org/fred/series/observations?"
-                        f"series_id=UNRATE&file_type=json&observation_start=2026-01-01&api_key={key}", False))
-    for name, url, imp in urls:
+    print(f"Myfxbook-Zugang gesetzt: {'ja' if os.environ.get('MYFXBOOK_EMAIL') else 'nein'}", flush=True)
+    for name, url, imp in URLS:
         t0 = time.monotonic()
         try:
-            if imp:
-                from curl_cffi import requests as creq
-                r = creq.get(url, timeout=15, impersonate="chrome")
-            else:
-                r = requests.get(url, timeout=(6, 15), headers={"User-Agent": UA})
-            head = scrub(r.text[:90].replace("\n", " "))
+            r = _get(url, imp=imp)
+            head = scrub(r.text[:160].replace("\n", " "))
             print(f"{name:<16} HTTP {r.status_code}  {time.monotonic() - t0:5.1f}s  {head}", flush=True)
+            if name == "FF Woche" and r.status_code == 200:
+                ev = [e for e in r.json() if e.get("country") == "USD"][:3]
+                print("    FF Beispiel:", json.dumps(ev, ensure_ascii=False)[:500])
         except Exception as exc:  # noqa: BLE001
-            print(f"{name:<16} FEHLER {time.monotonic() - t0:5.1f}s  {scrub(type(exc).__name__ + ': ' + str(exc))[:140]}",
-                  flush=True)
+            print(f"{name:<16} FEHLER {time.monotonic() - t0:5.1f}s  "
+                  f"{scrub(type(exc).__name__ + ': ' + str(exc))[:140]}", flush=True)
+    probe_tradingview()
 
 
 if __name__ == "__main__":
