@@ -1,8 +1,67 @@
 name: EdgeFinder Update
+
 on:
+  schedule:
+    - cron: "23 5 * * 1-6"    # ca. 06:23 Uhr (Winterzeit), Mo-Sa
+    - cron: "41 21 * * 1-5"   # ca. 22:41 Uhr, nach US-Daten und COT (freitags)
   workflow_dispatch:
+    inputs:
+      backfill:
+        description: "Verlauf komplett neu rückwärts berechnen?"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths:
+      - "edgefinder/**"
+      - "tests/**"
+      - "requirements.txt"
+      - ".github/workflows/update.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: edgefinder-update
+  cancel-in-progress: false
+
 jobs:
-  placeholder:
+  update:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
-      - run: echo "Platzhalter - wird gleich ersetzt"
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Pakete installieren
+        run: pip install -r requirements.txt pytest
+
+      - name: Tests
+        if: github.event_name == 'push'
+        run: python -m pytest -q
+
+      - name: Daten holen und Scores berechnen
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+          BACKFILL: ${{ inputs.backfill }}
+        run: python -m edgefinder.run
+
+      - name: Ergebnis speichern
+        run: |
+          git config user.name "edgefinder-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs data
+          if git diff --cached --quiet; then
+            echo "Keine Änderungen."
+            exit 0
+          fi
+          git commit -q -m "Daten-Update $(date -u +'%Y-%m-%d %H:%M') UTC"
+          for i in 1 2 3; do
+            git pull -q --rebase origin main && git push -q && exit 0
+            sleep 5
+          done
+          exit 1
