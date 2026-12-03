@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T14:54+01:00",
- "generated_label": "03.12.2026, 14:54 Uhr",
+ "generated_at": "2026-12-03T15:18+01:00",
+ "generated_label": "03.12.2026, 15:18 Uhr",
  "thresholds": {
   "very": 10,
   "mild": 4
@@ -22,15 +22,15 @@
  ],
  "bias": {
   "XAUUSD": {
-   "total": -11,
+   "total": -13,
    "label": "Very bearish"
   },
   "XAGUSD": {
-   "total": -12,
+   "total": -14,
    "label": "Very bearish"
   },
   "DXY": {
-   "total": 12,
+   "total": 15,
    "label": "Very bullish"
   },
   "SPX500": {
@@ -49,12 +49,12 @@
      "id": "XAUUSD",
      "name": "Gold",
      "ticker": "XAU/USD",
-     "total": -11,
+     "total": -13,
      "label": "Very bearish",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 3787.89990234375,
+      "last": 3773.89990234375,
       "date": "2026-12-03"
      },
      "price_source": "Yahoo Finance GC=F",
@@ -83,17 +83,16 @@
        "short": "Retail",
        "label": "Retail-Sentiment (kontra)",
        "kind": "market",
-       "score": 2,
+       "score": 0,
        "usd_score": null,
        "available": true,
-       "value": "Kleinspekulanten so wenig long wie selten (Index 0/100)",
-       "detail": "69 % ihrer Positionen long; Index = Lage in der 52-Wochen-Spanne · CFTC, nicht meldepflichtige Positionen · kontra: ungewöhnlich viele Longs = bearish",
-       "date": "2026-11-24",
-       "period": "Stand 24.11.2026",
-       "source": "CFTC",
+       "value": "47 % long · 53 % short",
+       "detail": "Myfxbook XAUUSD · kontra: viele Privattrader long = bearish",
+       "date": "2026-12-03",
+       "period": "Stand 03.12. 15:18",
+       "source": "Myfxbook",
        "metrics": {
-        "small_index": 0.0,
-        "long_share": 68.7
+        "long_pct": 47.0
        }
       },
       {
@@ -124,15 +123,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 3.787,9 · SMA50 3.994,3 (fallend) · SMA200 4.389,9",
+       "detail": "Kurs 3.773,9 · SMA50 3.994,1 (fallend) · SMA200 4.389,9",
        "date": "2026-12-03",
        "period": "Stand 03.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 3787.89990234375,
-        "sma_fast": 3994.3439892578126,
-        "sma_slow": 4389.934497070312,
-        "slope": -148.82398925781217
+        "close": 3773.89990234375,
+        "sma_fast": 3994.0639892578124,
+        "sma_slow": 4389.864497070313,
+        "slope": -149.10398925781237
        }
       },
       {
@@ -339,12 +338,12 @@
      "id": "XAGUSD",
      "name": "Silber",
      "ticker": "XAG/USD",
-     "total": -12,
+     "total": -14,
      "label": "Very bearish",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 46.314998626708984,
+      "last": 46.15999984741211,
       "date": "2026-12-03"
      },
      "price_source": "Yahoo Finance SI=F",
@@ -373,17 +372,16 @@
        "short": "Retail",
        "label": "Retail-Sentiment (kontra)",
        "kind": "market",
-       "score": 2,
+       "score": 0,
        "usd_score": null,
        "available": true,
-       "value": "Kleinspekulanten so wenig long wie selten (Index 0/100)",
-       "detail": "66 % ihrer Positionen long; Index = Lage in der 52-Wochen-Spanne · CFTC, nicht meldepflichtige Positionen · kontra: ungewöhnlich viele Longs = bearish",
-       "date": "2026-11-24",
-       "period": "Stand 24.11.2026",
-       "source": "CFTC",
+       "value": "58 % long · 42 % short",
+       "detail": "Myfxbook XAGUSD · kontra: viele Privattrader long = bearish",
+       "date": "2026-12-03",
+       "period": "Stand 03.12. 15:18",
+       "source": "Myfxbook",
        "metrics": {
-        "small_index": 0.0,
-        "long_share": 65.6
+        "long_pct": 58.0
        }
       },
       {
@@ -414,15 +412,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 46,31 · SMA50 52,87 (fallend) · SMA200 66,09",
+       "detail": "Kurs 46,16 · SMA50 52,86 (fallend) · SMA200 66,09",
        "date": "2026-12-03",
        "period": "Stand 03.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 46.314998626708984,
-        "sma_fast": 52.86595993041992,
-        "sma_slow": 66.09118480682373,
-        "slope": -4.385860137939453
+        "close": 46.15999984741211,
+        "sma_fast": 52.862859954833986,
+        "sma_slow": 66.09040981292725,
+        "slope": -4.3889601135253855
        }
       },
       {
@@ -629,12 +627,12 @@
      "id": "DXY",
      "name": "Dollar-Index",
      "ticker": "DXY",
-     "total": 12,
+     "total": 15,
      "label": "Very bullish",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 104.99099731445312,
+      "last": 105.052001953125,
       "date": "2026-12-03"
      },
      "price_source": "Yahoo Finance DX-Y.NYB",
@@ -663,17 +661,16 @@
        "short": "Retail",
        "label": "Retail-Sentiment (kontra)",
        "kind": "market",
-       "score": -1,
+       "score": 2,
        "usd_score": null,
        "available": true,
-       "value": "Kleinspekulanten so long wie selten (Index 75/100)",
-       "detail": "70 % ihrer Positionen long; Index = Lage in der 52-Wochen-Spanne · CFTC, nicht meldepflichtige Positionen · kontra: ungewöhnlich viele Longs = bearish",
-       "date": "2026-11-24",
-       "period": "Stand 24.11.2026",
-       "source": "CFTC",
+       "value": "22 % long · 78 % short",
+       "detail": "USD-Positionierung aus EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF (gewichtet wie der DXY) · kontra: viele Privattrader long = bearish",
+       "date": "2026-12-03",
+       "period": "Stand 03.12. 15:18",
+       "source": "Myfxbook",
        "metrics": {
-        "small_index": 75.4,
-        "long_share": 69.9
+        "long_pct": 21.9
        }
       },
       {
@@ -704,15 +701,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs über SMA200",
-       "detail": "Kurs 104,99 · SMA50 102,54 (steigend) · SMA200 100,30",
+       "detail": "Kurs 105,05 · SMA50 102,54 (steigend) · SMA200 100,30",
        "date": "2026-12-03",
        "period": "Stand 03.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 104.99099731445312,
-        "sma_fast": 102.54122024536133,
-        "sma_slow": 100.29860519409179,
-        "slope": 0.8452198791503918
+        "close": 105.052001953125,
+        "sma_fast": 102.54244033813477,
+        "sma_slow": 100.29891021728515,
+        "slope": 0.8464399719238287
        }
       },
       {
@@ -1703,12 +1700,12 @@
      "id": "XAUUSD",
      "name": "Gold",
      "ticker": "XAU/USD",
-     "total": -9,
-     "label": "Bearish",
+     "total": -11,
+     "label": "Very bearish",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 3787.89990234375,
+      "last": 3773.89990234375,
       "date": "2026-12-03"
      },
      "price_source": "Yahoo Finance GC=F",
@@ -1737,17 +1734,16 @@
        "short": "Retail",
        "label": "Retail-Sentiment (kontra)",
        "kind": "market",
-       "score": 2,
+       "score": 0,
        "usd_score": null,
        "available": true,
-       "value": "Kleinspekulanten so wenig long wie selten (Index 0/100)",
-       "detail": "69 % ihrer Positionen long; Index = Lage in der 52-Wochen-Spanne · CFTC, nicht meldepflichtige Positionen · kontra: ungewöhnlich viele Longs = bearish",
-       "date": "2026-11-24",
-       "period": "Stand 24.11.2026",
-       "source": "CFTC",
+       "value": "47 % long · 53 % short",
+       "detail": "Myfxbook XAUUSD · kontra: viele Privattrader long = bearish",
+       "date": "2026-12-03",
+       "period": "Stand 03.12. 15:18",
+       "source": "Myfxbook",
        "metrics": {
-        "small_index": 0.0,
-        "long_share": 68.7
+        "long_pct": 47.0
        }
       },
       {
@@ -1778,15 +1774,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 3.787,9 · SMA50 3.994,3 (fallend) · SMA200 4.389,9",
+       "detail": "Kurs 3.773,9 · SMA50 3.994,1 (fallend) · SMA200 4.389,9",
        "date": "2026-12-03",
        "period": "Stand 03.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 3787.89990234375,
-        "sma_fast": 3994.3439892578126,
-        "sma_slow": 4389.934497070312,
-        "slope": -148.82398925781217
+        "close": 3773.89990234375,
+        "sma_fast": 3994.0639892578124,
+        "sma_slow": 4389.864497070313,
+        "slope": -149.10398925781237
        }
       },
       {
@@ -2011,12 +2007,12 @@
      "id": "XAGUSD",
      "name": "Silber",
      "ticker": "XAG/USD",
-     "total": -10,
+     "total": -12,
      "label": "Very bearish",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 46.314998626708984,
+      "last": 46.15999984741211,
       "date": "2026-12-03"
      },
      "price_source": "Yahoo Finance SI=F",
@@ -2045,17 +2041,16 @@
        "short": "Retail",
        "label": "Retail-Sentiment (kontra)",
        "kind": "market",
-       "score": 2,
+       "score": 0,
        "usd_score": null,
        "available": true,
-       "value": "Kleinspekulanten so wenig long wie selten (Index 0/100)",
-       "detail": "66 % ihrer Positionen long; Index = Lage in der 52-Wochen-Spanne · CFTC, nicht meldepflichtige Positionen · kontra: ungewöhnlich viele Longs = bearish",
-       "date": "2026-11-24",
-       "period": "Stand 24.11.2026",
-       "source": "CFTC",
+       "value": "58 % long · 42 % short",
+       "detail": "Myfxbook XAGUSD · kontra: viele Privattrader long = bearish",
+       "date": "2026-12-03",
+       "period": "Stand 03.12. 15:18",
+       "source": "Myfxbook",
        "metrics": {
-        "small_index": 0.0,
-        "long_share": 65.6
+        "long_pct": 58.0
        }
       },
       {
@@ -2086,15 +2081,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 46,31 · SMA50 52,87 (fallend) · SMA200 66,09",
+       "detail": "Kurs 46,16 · SMA50 52,86 (fallend) · SMA200 66,09",
        "date": "2026-12-03",
        "period": "Stand 03.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 46.314998626708984,
-        "sma_fast": 52.86595993041992,
-        "sma_slow": 66.09118480682373,
-        "slope": -4.385860137939453
+        "close": 46.15999984741211,
+        "sma_fast": 52.862859954833986,
+        "sma_slow": 66.09040981292725,
+        "slope": -4.3889601135253855
        }
       },
       {
@@ -2319,12 +2314,12 @@
      "id": "DXY",
      "name": "Dollar-Index",
      "ticker": "DXY",
-     "total": 10,
+     "total": 13,
      "label": "Very bullish",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 104.99099731445312,
+      "last": 105.052001953125,
       "date": "2026-12-03"
      },
      "price_source": "Yahoo Finance DX-Y.NYB",
@@ -2353,17 +2348,16 @@
        "short": "Retail",
        "label": "Retail-Sentiment (kontra)",
        "kind": "market",
-       "score": -1,
+       "score": 2,
        "usd_score": null,
        "available": true,
-       "value": "Kleinspekulanten so long wie selten (Index 75/100)",
-       "detail": "70 % ihrer Positionen long; Index = Lage in der 52-Wochen-Spanne · CFTC, nicht meldepflichtige Positionen · kontra: ungewöhnlich viele Longs = bearish",
-       "date": "2026-11-24",
-       "period": "Stand 24.11.2026",
-       "source": "CFTC",
+       "value": "22 % long · 78 % short",
+       "detail": "USD-Positionierung aus EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF (gewichtet wie der DXY) · kontra: viele Privattrader long = bearish",
+       "date": "2026-12-03",
+       "period": "Stand 03.12. 15:18",
+       "source": "Myfxbook",
        "metrics": {
-        "small_index": 75.4,
-        "long_share": 69.9
+        "long_pct": 21.9
        }
       },
       {
@@ -2394,15 +2388,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs über SMA200",
-       "detail": "Kurs 104,99 · SMA50 102,54 (steigend) · SMA200 100,30",
+       "detail": "Kurs 105,05 · SMA50 102,54 (steigend) · SMA200 100,30",
        "date": "2026-12-03",
        "period": "Stand 03.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 104.99099731445312,
-        "sma_fast": 102.54122024536133,
-        "sma_slow": 100.29860519409179,
-        "slope": 0.8452198791503918
+        "close": 105.052001953125,
+        "sma_fast": 102.54244033813477,
+        "sma_slow": 100.29891021728515,
+        "slope": 0.8464399719238287
        }
       },
       {
@@ -3465,12 +3459,12 @@
      "id": "XAUUSD",
      "name": "Gold",
      "ticker": "XAU/USD",
-     "total": -10,
+     "total": -12,
      "label": "Very bearish",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 3787.89990234375,
+      "last": 3773.89990234375,
       "date": "2026-12-03"
      },
      "price_source": "Yahoo Finance GC=F",
@@ -3499,17 +3493,16 @@
        "short": "Retail",
        "label": "Retail-Sentiment (kontra)",
        "kind": "market",
-       "score": 2,
+       "score": 0,
        "usd_score": null,
        "available": true,
-       "value": "Kleinspekulanten so wenig long wie selten (Index 0/100)",
-       "detail": "69 % ihrer Positionen long; Index = Lage in der 52-Wochen-Spanne · CFTC, nicht meldepflichtige Positionen · kontra: ungewöhnlich viele Longs = bearish",
-       "date": "2026-11-24",
-       "period": "Stand 24.11.2026",
-       "source": "CFTC",
+       "value": "47 % long · 53 % short",
+       "detail": "Myfxbook XAUUSD · kontra: viele Privattrader long = bearish",
+       "date": "2026-12-03",
+       "period": "Stand 03.12. 15:18",
+       "source": "Myfxbook",
        "metrics": {
-        "small_index": 0.0,
-        "long_share": 68.7
+        "long_pct": 47.0
        }
       },
       {
@@ -3540,15 +3533,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 3.787,9 · SMA50 3.994,3 (fallend) · SMA200 4.389,9",
+       "detail": "Kurs 3.773,9 · SMA50 3.994,1 (fallend) · SMA200 4.389,9",
        "date": "2026-12-03",
        "period": "Stand 03.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 3787.89990234375,
-        "sma_fast": 3994.3439892578126,
-        "sma_slow": 4389.934497070312,
-        "slope": -148.82398925781217
+        "close": 3773.89990234375,
+        "sma_fast": 3994.0639892578124,
+        "sma_slow": 4389.864497070313,
+        "slope": -149.10398925781237
        }
       },
       {
@@ -3827,12 +3820,12 @@
      "id": "XAGUSD",
      "name": "Silber",
      "ticker": "XAG/USD",
-     "total": -11,
+     "total": -13,
      "label": "Very bearish",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 46.314998626708984,
+      "last": 46.15999984741211,
       "date": "2026-12-03"
      },
      "price_source": "Yahoo Finance SI=F",
@@ -3861,17 +3854,16 @@
        "short": "Retail",
        "label": "Retail-Sentiment (kontra)",
        "kind": "market",
-       "score": 2,
+       "score": 0,
        "usd_score": null,
        "available": true,
-       "value": "Kleinspekulanten so wenig long wie selten (Index 0/100)",
-       "detail": "66 % ihrer Positionen long; Index = Lage in der 52-Wochen-Spanne · CFTC, nicht meldepflichtige Positionen · kontra: ungewöhnlich viele Longs = bearish",
-       "date": "2026-11-24",
-       "period": "Stand 24.11.2026",
-       "source": "CFTC",
+       "value": "58 % long · 42 % short",
+       "detail": "Myfxbook XAGUSD · kontra: viele Privattrader long = bearish",
+       "date": "2026-12-03",
+       "period": "Stand 03.12. 15:18",
+       "source": "Myfxbook",
        "metrics": {
-        "small_index": 0.0,
-        "long_share": 65.6
+        "long_pct": 58.0
        }
       },
       {
@@ -3902,15 +3894,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 46,31 · SMA50 52,87 (fallend) · SMA200 66,09",
+       "detail": "Kurs 46,16 · SMA50 52,86 (fallend) · SMA200 66,09",
        "date": "2026-12-03",
        "period": "Stand 03.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 46.314998626708984,
-        "sma_fast": 52.86595993041992,
-        "sma_slow": 66.09118480682373,
-        "slope": -4.385860137939453
+        "close": 46.15999984741211,
+        "sma_fast": 52.862859954833986,
+        "sma_slow": 66.09040981292725,
+        "slope": -4.3889601135253855
        }
       },
       {
@@ -4189,12 +4181,12 @@
      "id": "DXY",
      "name": "Dollar-Index",
      "ticker": "DXY",
-     "total": 11,
+     "total": 14,
      "label": "Very bullish",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 104.99099731445312,
+      "last": 105.052001953125,
       "date": "2026-12-03"
      },
      "price_source": "Yahoo Finance DX-Y.NYB",
@@ -4223,17 +4215,16 @@
        "short": "Retail",
        "label": "Retail-Sentiment (kontra)",
        "kind": "market",
-       "score": -1,
+       "score": 2,
        "usd_score": null,
        "available": true,
-       "value": "Kleinspekulanten so long wie selten (Index 75/100)",
-       "detail": "70 % ihrer Positionen long; Index = Lage in der 52-Wochen-Spanne · CFTC, nicht meldepflichtige Positionen · kontra: ungewöhnlich viele Longs = bearish",
-       "date": "2026-11-24",
-       "period": "Stand 24.11.2026",
-       "source": "CFTC",
+       "value": "22 % long · 78 % short",
+       "detail": "USD-Positionierung aus EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF (gewichtet wie der DXY) · kontra: viele Privattrader long = bearish",
+       "date": "2026-12-03",
+       "period": "Stand 03.12. 15:18",
+       "source": "Myfxbook",
        "metrics": {
-        "small_index": 75.4,
-        "long_share": 69.9
+        "long_pct": 21.9
        }
       },
       {
@@ -4264,15 +4255,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs über SMA200",
-       "detail": "Kurs 104,99 · SMA50 102,54 (steigend) · SMA200 100,30",
+       "detail": "Kurs 105,05 · SMA50 102,54 (steigend) · SMA200 100,30",
        "date": "2026-12-03",
        "period": "Stand 03.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 104.99099731445312,
-        "sma_fast": 102.54122024536133,
-        "sma_slow": 100.29860519409179,
-        "slope": 0.8452198791503918
+        "close": 105.052001953125,
+        "sma_fast": 102.54244033813477,
+        "sma_slow": 100.29891021728515,
+        "slope": 0.8464399719238287
        }
       },
       {
@@ -5603,8 +5594,8 @@
   }
  ],
  "crowd": {
-  "configured": false,
-  "time": ""
+  "configured": true,
+  "time": "2026-12-03 15:18"
  },
  "sources": [
   {
@@ -5716,6 +5707,15 @@
    "error": ""
   },
   {
+   "name": "Retail-Sentiment (Myfxbook)",
+   "ok": true,
+   "source": "Myfxbook",
+   "rows": 89,
+   "last": "2026-12-03",
+   "stale": false,
+   "error": ""
+  },
+  {
    "name": "COT Gold (COMEX)",
    "ok": true,
    "source": "CFTC API",
@@ -5810,7 +5810,7 @@
   {
    "name": "Quellen erreichbar",
    "status": "ok",
-   "message": "Alle 22 Datenquellen geantwortet",
+   "message": "Alle 23 Datenquellen geantwortet",
    "fixed": false
   },
   {
@@ -5875,14 +5875,14 @@
   },
   {
    "name": "Retail-Sentiment",
-   "status": "info",
-   "message": "Myfxbook nicht eingerichtet, Ersatz: CFTC-Kleinspekulanten (wöchentlich)",
+   "status": "ok",
+   "message": "Myfxbook-Daten vom 2026-12-03 15:18",
    "fixed": false
   }
  ],
  "check_summary": {
-  "ok": 10,
-  "info": 2,
+  "ok": 11,
+  "info": 1,
   "warn": 0,
   "error": 0,
   "total": 12,
