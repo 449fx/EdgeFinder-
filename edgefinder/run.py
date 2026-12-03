@@ -19,7 +19,15 @@ from . import config, factors, fetch, render
 DOCS = Path("docs")
 DATA_OUT = DOCS / "data"
 HISTORY_CSV = DATA_OUT / "history.csv"
+VERSION_FILE = DATA_OUT / "backfill_version.txt"
 BACKFILL_KIND = "rückgerechnet"
+
+
+def _backfill_version() -> int:
+    try:
+        return int(VERSION_FILE.read_text().strip())
+    except Exception:  # noqa: BLE001
+        return 0
 
 
 def _load_history() -> pd.DataFrame:
@@ -36,12 +44,15 @@ def build(data: fetch.DataBundle, now: pd.Timestamp, force_backfill: bool = Fals
     assets, macro = factors.snapshot(data, as_of=None)
 
     hist = _load_history()
-    has_backfill = (not hist.empty) and (hist["kind"] == BACKFILL_KIND).any()
+    has_backfill = ((not hist.empty) and (hist["kind"] == BACKFILL_KIND).any()
+                    and _backfill_version() == config.BACKFILL_VERSION)
     sources_ok = all(s.ok and not s.stale for s in data.status)
+    backfilled = False
     if force_backfill or (not has_backfill and sources_ok):
         print("Berechne Historie rückwirkend ...", flush=True)
         bf = factors.backfill(data, today)
         hist = pd.concat([bf, hist[hist["kind"] != BACKFILL_KIND]], ignore_index=True)
+        backfilled = True
     elif not has_backfill:
         print("Rückrechnung übersprungen (nicht alle Quellen verfügbar).", flush=True)
 
@@ -63,13 +74,15 @@ def build(data: fetch.DataBundle, now: pd.Timestamp, force_backfill: bool = Fals
         "macro": [m.to_dict() for m in macro],
         "sources": [asdict(s) for s in data.status],
     }
-    return {"latest": latest, "history": hist}
+    return {"latest": latest, "history": hist, "backfilled": backfilled}
 
 
 def write_outputs(result: dict) -> None:
     DATA_OUT.mkdir(parents=True, exist_ok=True)
     (DOCS / ".nojekyll").write_text("")
     result["history"].to_csv(HISTORY_CSV, index=False)
+    if result.get("backfilled"):
+        VERSION_FILE.write_text(str(config.BACKFILL_VERSION))
     (DATA_OUT / "latest.json").write_text(
         json.dumps(result["latest"], ensure_ascii=False, indent=1), encoding="utf-8")
     (DOCS / "index.html").write_text(render.render(result["latest"], result["history"]),

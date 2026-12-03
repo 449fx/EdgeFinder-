@@ -116,3 +116,32 @@ def test_full_build_with_backfill(tmp_path, monkeypatch):
     # zweiter Lauf am selben Tag ersetzt die Live-Zeilen statt sie zu verdoppeln
     result2 = run.build(b, now)
     assert (result2["history"]["kind"] == "live").sum() == len(config.ASSETS)
+
+
+def test_month_gap_is_not_shifted():
+    # CPI steigt gleichmäßig 3 % p. a.; Oktober 2025 fehlt (wie nach dem US-Shutdown)
+    months = pd.date_range("2018-01-01", "2026-10-01", freq="MS")
+    cpi = pd.Series(250 * (1.03 ** (np.arange(len(months)) / 12)), index=months)
+    cpi = cpi.drop(pd.Timestamp("2025-10-01"))
+    infl = next(f for f in config.MACRO_FACTORS if f["key"] == "inflation")
+    res = factors.macro_factor(infl, cpi)
+    assert abs(res.metrics["latest"] - 3.0) < 0.02, res.metrics   # nicht 13-Monats-Rate (~3,25 %)
+    assert res.metrics["estimated"] is True
+    assert "geschätzt" in res.detail
+    # ohne Lücke im benutzten Zeitraum: kein Hinweis
+    res2 = factors.macro_factor(infl, cpi[cpi.index <= "2025-06-01"])
+    assert res2.metrics["estimated"] is False
+
+
+def test_backfill_version_triggers_recompute(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    b = make_bundle()
+    now = pd.Timestamp("2026-12-03 07:15", tz="Europe/Berlin")
+    r1 = run.build(b, now)
+    run.write_outputs(r1)
+    assert r1["backfilled"]
+    r2 = run.build(b, now)
+    assert not r2["backfilled"]
+    (tmp_path / "docs/data/backfill_version.txt").write_text("1")
+    r3 = run.build(b, now)
+    assert r3["backfilled"]

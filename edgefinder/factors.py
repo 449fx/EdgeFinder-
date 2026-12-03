@@ -158,11 +158,19 @@ def macro_factor(f: dict, s: pd.Series | None, as_of: pd.Timestamp | None = None
         res.detail = f"{fmt(d, 2, True)} Prozentpunkte in 1 Monat"
         res.metrics = {"latest": now, "change_1m": d}
     else:
-        x = _transform(s, f["transform"])
+        # Nach Kalender ausrichten: fehlende Monate/Quartale werden zu Lücken statt
+        # verschoben zu werden. Einzelne Lücken (z. B. Okt 2025, US-Shutdown) werden
+        # linear geschätzt und gekennzeichnet.
+        raw = s.asfreq("QS" if f["freq"] == "Q" else "MS")
+        filled = raw.interpolate(limit=1, limit_area="inside")
+        x = _transform(filled, f["transform"])
         z, latest, base = momentum_z(x, f["k"], f["window"])
         if z is None:
             res.detail = "Zu wenige Daten"
             return res
+        x_raw = _transform(raw, f["transform"]).dropna()
+        used = x.dropna().index[-(f["k"] + 1):]
+        estimated = bool(raw.isna().any()) and not used.isin(x_raw.index).all()
         pts = z_points(z)
         if "level" in f:
             hi_lvl, lo_lvl = f["level"]
@@ -172,7 +180,9 @@ def macro_factor(f: dict, s: pd.Series | None, as_of: pd.Timestamp | None = None
                 pts -= 1
         pts = clamp(pts)
         res.value, res.detail = _describe(f, latest, base)
-        res.metrics = {"latest": latest, "base": base, "z": round(z, 3)}
+        if estimated:
+            res.detail += " · enthält einen geschätzten Monatswert (Datenlücke)"
+        res.metrics = {"latest": latest, "base": base, "z": round(z, 3), "estimated": estimated}
 
     if f.get("invert"):
         pts = -pts
