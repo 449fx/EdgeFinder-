@@ -48,27 +48,73 @@ class DataBundle:
 
 
 # ---------------------------------------------------------------------------
-# HTTP
+# HTTP (mit harten Zeitlimits, damit ein hängender Server nicht alles blockiert)
 # ---------------------------------------------------------------------------
-def http_get(url: str, params: dict | None = None, timeout: int = 40, tries: int = 3,
-             impersonate: bool = False):
+_HOST_FAILS: dict[str, int] = {}
+_DEAD_HOSTS: set[str] = set()
+RUN_START = time.monotonic()
+RUN_BUDGET_SECONDS = 9 * 60   # danach nur noch Zwischenspeicher
+
+
+class _Resp:
+    def __init__(self, status_code: int, content: bytes):
+        self.status_code = status_code
+        self.content = content
+
+    @property
+    def text(self) -> str:
+        return self.content.decode("utf-8", errors="replace")
+
+    def json(self):
+        import json as _json
+        return _json.loads(self.text)
+
+
+def _elapsed() -> float:
+    return time.monotonic() - RUN_START
+
+
+def http_get(url: str, params: dict | None = None, timeout: int = 20, tries: int = 2,
+             impersonate: bool = False, max_seconds: int = 45) -> _Resp:
+    from urllib.parse import urlparse
+    host = urlparse(url).netloc
+    if host in _DEAD_HOSTS:
+        raise RuntimeError(f"{host} übersprungen (vorher nicht erreichbar)")
+    if _elapsed() > RUN_BUDGET_SECONDS:
+        raise RuntimeError("Zeitbudget aufgebraucht")
     last_err = "unbekannter Fehler"
     for attempt in range(tries):
+        t0 = time.monotonic()
         try:
             if impersonate:
                 from curl_cffi import requests as creq  # Browser-ähnlicher Abruf (Yahoo)
                 r = creq.get(url, params=params, timeout=timeout, impersonate="chrome")
+                status, content = r.status_code, r.content
             else:
-                r = requests.get(url, params=params, timeout=timeout,
-                                 headers={"User-Agent": UA, "Accept": "*/*"})
-            if r.status_code == 200:
-                return r
-            last_err = f"HTTP {r.status_code}"
-            if r.status_code in (400, 401, 404):
+                with requests.get(url, params=params, timeout=(8, timeout), stream=True,
+                                  headers={"User-Agent": UA, "Accept": "*/*"}) as r:
+                    status = r.status_code
+                    chunks = []
+                    for chunk in r.iter_content(65536):
+                        chunks.append(chunk)
+                        if time.monotonic() - t0 > max_seconds:
+                            raise TimeoutError(f"Download dauert über {max_seconds}s")
+                    content = b"".join(chunks)
+            if status == 200:
+                _HOST_FAILS[host] = 0
+                return _Resp(status, content)
+            last_err = f"HTTP {status}"
+            if status in (400, 401, 403, 404):
                 break
         except Exception as exc:  # noqa: BLE001
             last_err = f"{type(exc).__name__}: {str(exc)[:160]}"
-        time.sleep(2 * (attempt + 1))
+            low = last_err.lower()
+            if any(w in low for w in ("timeout", "timed out", "connection", "resolve", "dauert")):
+                _HOST_FAILS[host] = _HOST_FAILS.get(host, 0) + 1
+                if _HOST_FAILS[host] >= 3:
+                    _DEAD_HOSTS.add(host)
+                    break
+        time.sleep(1.5)
     raise RuntimeError(last_err)
 
 
@@ -103,14 +149,19 @@ def _with_cache(kind: str, name: str, label: str, fetchers, bundle: DataBundle):
     """Probiert die Abruf-Funktionen der Reihe nach; sonst Cache."""
     errors = []
     for source_name, fn in fetchers:
+        t0 = time.monotonic()
         try:
             obj = fn()
+            print(f"  {label:<34} {source_name:<26} ok   {time.monotonic() - t0:5.1f}s "
+                  f"{len(obj)} Zeilen", flush=True)
             _save_cache(kind, name, obj)
             idx = obj.index
             bundle.status.append(SourceStatus(label, True, source_name, len(obj),
                                               idx.max().strftime("%Y-%m-%d")))
             return obj, source_name
         except Exception as exc:  # noqa: BLE001
+            print(f"  {label:<34} {source_name:<26} FEHLER {time.monotonic() - t0:5.1f}s {exc}",
+                  flush=True)
             errors.append(f"{source_name}: {exc}")
     cached = _load_cache(kind, name)
     if cached is not None and len(cached):
@@ -295,6 +346,7 @@ SOURCE_NAMES = {"yahoo": "Yahoo Finance", "stooq": "Stooq", "fred": "FRED"}
 def fetch_all() -> DataBundle:
     b = DataBundle()
 
+    print("US-Makrodaten (FRED):", flush=True)
     for f in config.MACRO_FACTORS:
         sid = f["series"]
         s, _ = _with_cache("fred", sid, f"FRED {sid}",
@@ -302,6 +354,7 @@ def fetch_all() -> DataBundle:
         if s is not None:
             b.macro[sid] = s
 
+    print("COT (CFTC):", flush=True)
     for a in config.ASSETS:
         code = a["cot"]
         df, _ = _with_cache("cot", code, f"COT {a['cot_name']}",
@@ -310,6 +363,7 @@ def fetch_all() -> DataBundle:
         if df is not None:
             b.cot[a["id"]] = df
 
+    print("Kurse:", flush=True)
     for a in config.ASSETS:
         fetchers = [(f"{SOURCE_NAMES[k]} {sym}", lambda k=k, sym=sym: fetch_price(k, sym))
                     for k, sym in a["prices"]]

@@ -15,7 +15,8 @@ from . import config
 
 ESC = html.escape
 COL_NAMES = {"XAUUSD": "Gold", "XAGUSD": "Silber", "DXY": "DXY", "SPX500": "S&P", "NAS100": "Nasdaq"}
-LABEL_CLASS = {"Very bullish": "p2", "Bullish": "p1", "Neutral": "z", "Bearish": "n1", "Very bearish": "n2"}
+LABEL_CLASS = {"Very bullish": "p2", "Bullish": "p1", "Neutral": "z", "Bearish": "n1", "Very bearish": "n2",
+               "Keine Daten": "z"}
 GROUP_MARKET = {"cot", "season", "trend"}
 
 

@@ -337,7 +337,7 @@ def score_asset(asset: dict, data, macro: list[Factor], as_of: pd.Timestamp | No
             price = {"last": float(c.iloc[-1]), "date": c.index[-1].strftime("%Y-%m-%d")}
     return {
         "id": asset["id"], "name": asset["name"], "ticker": asset["ticker"],
-        "total": total, "label": config.bias_label(total),
+        "total": total, "label": config.bias_label(total) if n else "Keine Daten",
         "n_factors": n, "max_abs": 2 * n,
         "factors": ordered, "price": price,
     }

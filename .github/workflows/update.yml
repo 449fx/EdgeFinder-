@@ -44,7 +44,14 @@ jobs:
         if: github.event_name == 'push'
         run: python -m pytest -q
 
+      - name: Verbindungstest
+        if: github.event_name != 'schedule'
+        continue-on-error: true
+        timeout-minutes: 3
+        run: python -m edgefinder.check
+
       - name: Daten holen und Scores berechnen
+        timeout-minutes: 14
         env:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
           BACKFILL: ${{ inputs.backfill }}

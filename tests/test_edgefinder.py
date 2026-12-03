@@ -88,7 +88,7 @@ def test_asset_sign_mapping():
         assert spx.score == expected
     for a in assets:
         assert a["total"] == sum(f.score for f in a["factors"] if f.available)
-        assert a["label"] == config.bias_label(a["total"])
+        assert a["label"] == config.bias_label(a["total"])  # alle Faktoren vorhanden
 
 
 def test_bias_labels():
