@@ -1,11 +1,12 @@
 """Kurzer Verbindungstest zu allen Datenquellen (nur zur Fehlersuche).  python -m edgefinder.check"""
 from __future__ import annotations
 
+import os
 import time
 
 import requests
 
-from .fetch import UA
+from .fetch import UA, scrub
 
 URLS = [
     ("FRED CSV", "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&cosd=2025-01-01", False),
@@ -19,7 +20,13 @@ URLS = [
 
 
 def main() -> None:
-    for name, url, imp in URLS:
+    urls = list(URLS)
+    key = os.environ.get("FRED_API_KEY", "").strip()
+    print(f"FRED-Schlüssel gesetzt: {'ja' if key else 'nein'}", flush=True)
+    if key:
+        urls.insert(2, ("FRED API + Key", "https://api.stlouisfed.org/fred/series/observations?"
+                        f"series_id=UNRATE&file_type=json&observation_start=2026-01-01&api_key={key}", False))
+    for name, url, imp in urls:
         t0 = time.monotonic()
         try:
             if imp:
@@ -27,10 +34,10 @@ def main() -> None:
                 r = creq.get(url, timeout=15, impersonate="chrome")
             else:
                 r = requests.get(url, timeout=(6, 15), headers={"User-Agent": UA})
-            head = r.text[:90].replace("\n", " ")
+            head = scrub(r.text[:90].replace("\n", " "))
             print(f"{name:<16} HTTP {r.status_code}  {time.monotonic() - t0:5.1f}s  {head}", flush=True)
         except Exception as exc:  # noqa: BLE001
-            print(f"{name:<16} FEHLER {time.monotonic() - t0:5.1f}s  {type(exc).__name__}: {str(exc)[:120]}",
+            print(f"{name:<16} FEHLER {time.monotonic() - t0:5.1f}s  {scrub(type(exc).__name__ + ': ' + str(exc))[:140]}",
                   flush=True)
 
 

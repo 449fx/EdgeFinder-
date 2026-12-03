@@ -74,6 +74,14 @@ def _elapsed() -> float:
     return time.monotonic() - RUN_START
 
 
+def scrub(msg: str) -> str:
+    """Entfernt den API-Schlüssel aus Fehlermeldungen (die landen öffentlich auf der Seite)."""
+    key = os.environ.get("FRED_API_KEY", "").strip()
+    if key:
+        msg = msg.replace(key, "***")
+    return re.sub(r"(api_key=)[^&\s'\"]+", r"\1***", msg)
+
+
 def http_get(url: str, params: dict | None = None, timeout: int = 20, tries: int = 2,
              impersonate: bool = False, max_seconds: int = 45) -> _Resp:
     from urllib.parse import urlparse
@@ -107,7 +115,7 @@ def http_get(url: str, params: dict | None = None, timeout: int = 20, tries: int
             if status in (400, 401, 403, 404):
                 break
         except Exception as exc:  # noqa: BLE001
-            last_err = f"{type(exc).__name__}: {str(exc)[:160]}"
+            last_err = scrub(f"{type(exc).__name__}: {exc}")[:200]
             low = last_err.lower()
             if any(w in low for w in ("timeout", "timed out", "connection", "resolve", "dauert")):
                 _HOST_FAILS[host] = _HOST_FAILS.get(host, 0) + 1
@@ -160,9 +168,10 @@ def _with_cache(kind: str, name: str, label: str, fetchers, bundle: DataBundle):
                                               idx.max().strftime("%Y-%m-%d")))
             return obj, source_name
         except Exception as exc:  # noqa: BLE001
-            print(f"  {label:<34} {source_name:<26} FEHLER {time.monotonic() - t0:5.1f}s {exc}",
+            msg = scrub(str(exc))
+            print(f"  {label:<34} {source_name:<26} FEHLER {time.monotonic() - t0:5.1f}s {msg}",
                   flush=True)
-            errors.append(f"{source_name}: {exc}")
+            errors.append(f"{source_name}: {msg}")
     cached = _load_cache(kind, name)
     if cached is not None and len(cached):
         bundle.status.append(SourceStatus(label, True, "Zwischenspeicher", len(cached),
