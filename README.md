@@ -46,7 +46,26 @@ Live-Kurs von Swissquote; S&P 500 und Nasdaq 100 als Kassa-Index und Dollar-Inde
 ## Anpassen
 
 Märkte, Faktoren und Schwellenwerte stehen in `edgefinder/config.py`.
-Manuell starten: Reiter **Actions** → **EdgeFinder Update** → **Run workflow**.
+Manuell starten: Reiter **Actions** → **EdgeFinder Update** → **Run workflow**
+(Häkchen „Alle Quellen sofort neu laden“ für einen kompletten Neuabruf, sonst gilt der Takt je Quelle).
+
+## Zuverlässiger 15-Minuten-Takt (optional)
+
+GitHub startet geplante Läufe ohne Garantie: oft ein paar Minuten zu spät, bei neuen Konten
+manchmal stundenlang gar nicht. Ein kostenloser externer Wecker stößt den Lauf pünktlich an:
+
+1. GitHub → Profilbild → **Settings** → **Developer settings** → **Personal access tokens** →
+   **Fine-grained tokens** → **Generate new token**. Name z. B. `EdgeFinder Takt`,
+   Ablauf 1 Jahr, *Repository access*: **Only select repositories** → `EdgeFinder-`,
+   *Permissions* → *Repository permissions* → **Actions: Read and write**. Token kopieren.
+2. Auf https://cron-job.org ein kostenloses Konto anlegen → **Create cronjob**:
+   - URL: `https://api.github.com/repos/449fx/EdgeFinder-/actions/workflows/update.yml/dispatches`
+   - Zeitplan: benutzerdefiniert, Minuten `2,17,32,47`, Stunden alle, Wochentage Mo–Fr
+   - Erweitert: Methode **POST**, Header `Authorization: Bearer <Token>`,
+     `Accept: application/vnd.github+json`, Body `{"ref":"main"}`
+   - Testlauf: Antwort **204** heißt, es klappt.
+
+Laufen beide Zeitgeber kurz hintereinander, wird der zweite Lauf automatisch übersprungen.
 
 ## Für Expert Advisors
 

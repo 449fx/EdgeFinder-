@@ -35,6 +35,7 @@ def bias_label(total: float) -> str:
 #   COT: alle 6 Stunden (freitags ab 21:30 Uhr alle 30 Minuten, bis der neue Bericht da ist)
 #   Myfxbook: alle 25 Minuten (kostenloses Konto: höchstens 100 Abrufe am Tag)
 REFRESH_MINUTES = {"fred": 55, "cot": 360, "myfxbook": 25}
+MIN_RUN_GAP_MINUTES = 8   # startet ein Lauf weniger als 8 Minuten nach dem letzten, wird er übersprungen
 
 
 # Drei Sichtweisen auf die US-Makrodaten

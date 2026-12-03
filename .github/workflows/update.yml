@@ -13,6 +13,10 @@ on:
         description: "Verlauf komplett neu rückwärts berechnen?"
         type: boolean
         default: false
+      alles_neu:
+        description: "Alle Quellen sofort neu laden (sonst gilt der normale Takt je Quelle)?"
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths:
@@ -48,7 +52,7 @@ jobs:
         run: python -m pytest -q
 
       - name: Verbindungstest
-        if: github.event_name != 'schedule'
+        if: github.event_name == 'push' || inputs.alles_neu == true
         continue-on-error: true
         timeout-minutes: 3
         env:
@@ -63,7 +67,7 @@ jobs:
           MYFXBOOK_EMAIL: ${{ secrets.MYFXBOOK_EMAIL }}
           MYFXBOOK_PASSWORD: ${{ secrets.MYFXBOOK_PASSWORD }}
           BACKFILL: ${{ inputs.backfill }}
-          FORCE_REFRESH: ${{ github.event_name != 'schedule' }}
+          FORCE_REFRESH: ${{ github.event_name == 'push' || inputs.alles_neu == true || inputs.backfill == true }}
         run: python -m edgefinder.run
 
       - name: Ergebnis speichern

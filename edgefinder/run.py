@@ -141,10 +141,24 @@ def write_outputs(result: dict) -> None:
     render.write_app_files(DOCS)
 
 
+def minutes_since_last_run(now: pd.Timestamp) -> float | None:
+    """Minuten seit der letzten Berechnung (docs/data/version.json)."""
+    try:
+        last = pd.Timestamp(json.loads((DATA_OUT / "version.json").read_text())["generated_at"])
+        return (now - last).total_seconds() / 60
+    except Exception:  # noqa: BLE001
+        return None
+
+
 def main() -> int:
     now = pd.Timestamp.now(tz=BERLIN)
     force = os.environ.get("BACKFILL", "").strip().lower() in ("1", "true", "yes", "ja")
     print(f"EdgeFinder-Lauf {now:%d.%m.%Y %H:%M}", flush=True)
+    age = minutes_since_last_run(now)
+    if not force and not fetch.force_refresh() and age is not None and 0 <= age < config.MIN_RUN_GAP_MINUTES:
+        # Zwei Zeitgeber (GitHub und ggf. externer Takt) können kurz hintereinander starten.
+        print(f"Letzte Berechnung vor {age:.0f} Minuten, dieser Lauf wird übersprungen.", flush=True)
+        return 0
     data = fetch.fetch_all()
     for s in data.status:
         flag = "OK " if s.ok and not s.stale else ("ALT" if s.ok else "FEHLER")

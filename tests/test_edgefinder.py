@@ -300,3 +300,18 @@ def test_cnbc_drops_weekend_copies_and_tv_delay_tolerated():
     b.screener["SPX500"]["close"] = prev * 1.03                     # echter Fehler wird erkannt
     by = {c.name: c for c in validate.run_checks(b, snap, hist, NOW)[0]}
     assert by["Gegenprobe TradingView"].status == "warn"
+
+
+def test_run_skipped_when_last_run_is_recent(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.delenv("FORCE_REFRESH", raising=False)
+    monkeypatch.delenv("BACKFILL", raising=False)
+    (tmp_path / "docs/data").mkdir(parents=True)
+    now = pd.Timestamp.now(tz="Europe/Berlin")
+    (tmp_path / "docs/data/version.json").write_text(json.dumps({"generated_at": now.isoformat(timespec="minutes")}))
+    called = []
+    monkeypatch.setattr(run.fetch, "fetch_all", lambda: called.append(1))
+    assert run.main() == 0 and not called                      # kurz hintereinander: übersprungen
+    old = (now - pd.Timedelta(minutes=14)).isoformat(timespec="minutes")
+    (tmp_path / "docs/data/version.json").write_text(json.dumps({"generated_at": old}))
+    assert 13 < run.minutes_since_last_run(now) < 15
