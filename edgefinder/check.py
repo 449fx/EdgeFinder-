@@ -65,6 +65,26 @@ def probe_tradingview() -> None:
                 print(f"{label:<12} FEHLER {type(exc).__name__}: {str(exc)[:150]}", flush=True)
 
 
+def probe_dukascopy() -> None:
+    import lzma
+    import struct
+    for sym in ("XAUUSD", "XAGUSD"):
+        for path in ("2025/BID_candles_day_1.bi5", "2026/10/BID_candles_hour_1.bi5", "2026/11/02/BID_candles_min_1.bi5"):
+            url = f"https://datafeed.dukascopy.com/datafeed/{sym}/{path}"
+            t0 = time.monotonic()
+            try:
+                r = _get(url)
+                info = f"HTTP {r.status_code} {len(r.content)} Bytes"
+                if r.status_code == 200 and r.content:
+                    raw = lzma.decompress(r.content)
+                    n = len(raw) // 24
+                    recs = [struct.unpack(">5if", raw[i * 24:(i + 1) * 24]) for i in (0, n - 1)]
+                    info += f" -> {n} Kerzen, erste {recs[0]}, letzte {recs[-1]}"
+                print(f"Dukascopy {sym} {path}: {info} ({time.monotonic() - t0:.1f}s)", flush=True)
+            except Exception as exc:  # noqa: BLE001
+                print(f"Dukascopy {sym} {path}: FEHLER {type(exc).__name__}: {str(exc)[:120]}", flush=True)
+
+
 def main() -> None:
     key = os.environ.get("FRED_API_KEY", "").strip()
     print(f"FRED-Schlüssel gesetzt: {'ja' if key else 'nein'}", flush=True)
@@ -89,6 +109,7 @@ def main() -> None:
         except Exception as exc:  # noqa: BLE001
             print(f"{name:<16} FEHLER {time.monotonic() - t0:5.1f}s  "
                   f"{scrub(type(exc).__name__ + ': ' + str(exc))[:140]}", flush=True)
+    probe_dukascopy()
 
 
 if __name__ == "__main__":
