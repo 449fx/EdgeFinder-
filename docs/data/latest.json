@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T14:16+01:00",
- "generated_label": "03.12.2026, 14:16 Uhr",
+ "generated_at": "2026-12-03T14:19+01:00",
+ "generated_label": "03.12.2026, 14:19 Uhr",
  "thresholds": {
   "very": 8,
   "mild": 3
@@ -37,7 +37,7 @@
    "n_factors": 12,
    "max_abs": 24,
    "price": {
-    "last": 3786.199951171875,
+    "last": 3791.300048828125,
     "date": "2026-12-03"
    },
    "price_source": "Yahoo Finance GC=F",
@@ -87,14 +87,14 @@
      "usd_score": null,
      "available": true,
      "value": "Kurs unter SMA200",
-     "detail": "Kurs 3.786,2 · SMA50 3.994,3 (fallend) · SMA200 4.389,9",
+     "detail": "Kurs 3.791,3 · SMA50 3.994,4 (fallend) · SMA200 4.390,0",
      "date": "2026-12-03",
      "period": "Stand 03.12.2026",
      "metrics": {
-      "close": 3786.199951171875,
-      "sma_fast": 3994.309990234375,
-      "sma_slow": 4389.9259973144535,
-      "slope": -148.85798828124962
+      "close": 3791.300048828125,
+      "sma_fast": 3994.4119921875,
+      "sma_slow": 4389.951497802735,
+      "slope": -148.7559863281249
      }
     },
     {
@@ -112,7 +112,8 @@
      "metrics": {
       "latest": 4.3,
       "base": 2.3499999999999996,
-      "z": 0.974
+      "z": 0.974,
+      "estimated": false
      }
     },
     {
@@ -130,7 +131,8 @@
      "metrics": {
       "latest": -0.4250159478371818,
       "base": 0.22736722061689565,
-      "z": -1.238
+      "z": -1.238,
+      "estimated": false
      }
     },
     {
@@ -148,7 +150,8 @@
      "metrics": {
       "latest": 0.21201735247515785,
       "base": 0.6239735123250435,
-      "z": -0.442
+      "z": -0.442,
+      "estimated": false
      }
     },
     {
@@ -166,7 +169,8 @@
      "metrics": {
       "latest": 48.0,
       "base": 51.666666666666664,
-      "z": -0.532
+      "z": -0.532,
+      "estimated": false
      }
     },
     {
@@ -184,7 +188,8 @@
      "metrics": {
       "latest": 165.0,
       "base": 78.66666666666667,
-      "z": 0.771
+      "z": 0.771,
+      "estimated": false
      }
     },
     {
@@ -202,7 +207,8 @@
      "metrics": {
       "latest": 4.1,
       "base": 4.133333333333333,
-      "z": -0.27
+      "z": -0.27,
+      "estimated": false
      }
     },
     {
@@ -213,14 +219,15 @@
      "score": -2,
      "usd_score": 2,
      "available": true,
-     "value": "4,1 %",
-     "detail": "Ø der 3 Monate davor: 3,8 %",
+     "value": "3,9 %",
+     "detail": "Ø der 3 Monate davor: 3,5 % · enthält einen geschätzten Monatswert (Datenlücke)",
      "date": "2026-10-01",
      "period": "Okt 2026",
      "metrics": {
-      "latest": 4.080556369412025,
-      "base": 3.758673267163452,
-      "z": 0.72
+      "latest": 3.9494353989170117,
+      "base": 3.4580410725769823,
+      "z": 1.151,
+      "estimated": true
      }
     },
     {
@@ -268,7 +275,7 @@
    "n_factors": 12,
    "max_abs": 24,
    "price": {
-    "last": 46.48500061035156,
+    "last": 46.61000061035156,
     "date": "2026-12-03"
    },
    "price_source": "Yahoo Finance SI=F",
@@ -318,14 +325,14 @@
      "usd_score": null,
      "available": true,
      "value": "Kurs unter SMA200",
-     "detail": "Kurs 46,49 · SMA50 52,87 (fallend) · SMA200 66,09",
+     "detail": "Kurs 46,61 · SMA50 52,87 (fallend) · SMA200 66,09",
      "date": "2026-12-03",
      "period": "Stand 03.12.2026",
      "metrics": {
-      "close": 46.48500061035156,
-      "sma_fast": 52.86935997009277,
-      "sma_slow": 66.09203481674194,
-      "slope": -4.382460098266598
+      "close": 46.61000061035156,
+      "sma_fast": 52.87185997009277,
+      "sma_slow": 66.09265981674194,
+      "slope": -4.379960098266601
      }
     },
     {
@@ -343,7 +350,8 @@
      "metrics": {
       "latest": 4.3,
       "base": 2.3499999999999996,
-      "z": 0.974
+      "z": 0.974,
+      "estimated": false
      }
     },
     {
@@ -361,7 +369,8 @@
      "metrics": {
       "latest": -0.4250159478371818,
       "base": 0.22736722061689565,
-      "z": -1.238
+      "z": -1.238,
+      "estimated": false
      }
     },
     {
@@ -379,7 +388,8 @@
      "metrics": {
       "latest": 0.21201735247515785,
       "base": 0.6239735123250435,
-      "z": -0.442
+      "z": -0.442,
+      "estimated": false
      }
     },
     {
@@ -397,7 +407,8 @@
      "metrics": {
       "latest": 48.0,
       "base": 51.666666666666664,
-      "z": -0.532
+      "z": -0.532,
+      "estimated": false
      }
     },
     {
@@ -415,7 +426,8 @@
      "metrics": {
       "latest": 165.0,
       "base": 78.66666666666667,
-      "z": 0.771
+      "z": 0.771,
+      "estimated": false
      }
     },
     {
@@ -433,7 +445,8 @@
      "metrics": {
       "latest": 4.1,
       "base": 4.133333333333333,
-      "z": -0.27
+      "z": -0.27,
+      "estimated": false
      }
     },
     {
@@ -444,14 +457,15 @@
      "score": -2,
      "usd_score": 2,
      "available": true,
-     "value": "4,1 %",
-     "detail": "Ø der 3 Monate davor: 3,8 %",
+     "value": "3,9 %",
+     "detail": "Ø der 3 Monate davor: 3,5 % · enthält einen geschätzten Monatswert (Datenlücke)",
      "date": "2026-10-01",
      "period": "Okt 2026",
      "metrics": {
-      "latest": 4.080556369412025,
-      "base": 3.758673267163452,
-      "z": 0.72
+      "latest": 3.9494353989170117,
+      "base": 3.4580410725769823,
+      "z": 1.151,
+      "estimated": true
      }
     },
     {
@@ -499,7 +513,7 @@
    "n_factors": 12,
    "max_abs": 24,
    "price": {
-    "last": 104.91100311279297,
+    "last": 104.90399932861328,
     "date": "2026-12-03"
    },
    "price_source": "Yahoo Finance DX-Y.NYB",
@@ -549,14 +563,14 @@
      "usd_score": null,
      "available": true,
      "value": "Kurs über SMA200",
-     "detail": "Kurs 104,91 · SMA50 102,54 (steigend) · SMA200 100,30",
+     "detail": "Kurs 104,90 · SMA50 102,54 (steigend) · SMA200 100,30",
      "date": "2026-12-03",
      "period": "Stand 03.12.2026",
      "metrics": {
-      "close": 104.91100311279297,
-      "sma_fast": 102.53962036132812,
-      "sma_slow": 100.2982052230835,
-      "slope": 0.8436199951171801
+      "close": 104.90399932861328,
+      "sma_fast": 102.53948028564453,
+      "sma_slow": 100.2981702041626,
+      "slope": 0.8434799194335909
      }
     },
     {
@@ -574,7 +588,8 @@
      "metrics": {
       "latest": 4.3,
       "base": 2.3499999999999996,
-      "z": 0.974
+      "z": 0.974,
+      "estimated": false
      }
     },
     {
@@ -592,7 +607,8 @@
      "metrics": {
       "latest": -0.4250159478371818,
       "base": 0.22736722061689565,
-      "z": -1.238
+      "z": -1.238,
+      "estimated": false
      }
     },
     {
@@ -610,7 +626,8 @@
      "metrics": {
       "latest": 0.21201735247515785,
       "base": 0.6239735123250435,
-      "z": -0.442
+      "z": -0.442,
+      "estimated": false
      }
     },
     {
@@ -628,7 +645,8 @@
      "metrics": {
       "latest": 48.0,
       "base": 51.666666666666664,
-      "z": -0.532
+      "z": -0.532,
+      "estimated": false
      }
     },
     {
@@ -646,7 +664,8 @@
      "metrics": {
       "latest": 165.0,
       "base": 78.66666666666667,
-      "z": 0.771
+      "z": 0.771,
+      "estimated": false
      }
     },
     {
@@ -664,7 +683,8 @@
      "metrics": {
       "latest": 4.1,
       "base": 4.133333333333333,
-      "z": -0.27
+      "z": -0.27,
+      "estimated": false
      }
     },
     {
@@ -675,14 +695,15 @@
      "score": 2,
      "usd_score": 2,
      "available": true,
-     "value": "4,1 %",
-     "detail": "Ø der 3 Monate davor: 3,8 %",
+     "value": "3,9 %",
+     "detail": "Ø der 3 Monate davor: 3,5 % · enthält einen geschätzten Monatswert (Datenlücke)",
      "date": "2026-10-01",
      "period": "Okt 2026",
      "metrics": {
-      "latest": 4.080556369412025,
-      "base": 3.758673267163452,
-      "z": 0.72
+      "latest": 3.9494353989170117,
+      "base": 3.4580410725769823,
+      "z": 1.151,
+      "estimated": true
      }
     },
     {
@@ -805,7 +826,8 @@
      "metrics": {
       "latest": 4.3,
       "base": 2.3499999999999996,
-      "z": 0.974
+      "z": 0.974,
+      "estimated": false
      }
     },
     {
@@ -823,7 +845,8 @@
      "metrics": {
       "latest": -0.4250159478371818,
       "base": 0.22736722061689565,
-      "z": -1.238
+      "z": -1.238,
+      "estimated": false
      }
     },
     {
@@ -841,7 +864,8 @@
      "metrics": {
       "latest": 0.21201735247515785,
       "base": 0.6239735123250435,
-      "z": -0.442
+      "z": -0.442,
+      "estimated": false
      }
     },
     {
@@ -859,7 +883,8 @@
      "metrics": {
       "latest": 48.0,
       "base": 51.666666666666664,
-      "z": -0.532
+      "z": -0.532,
+      "estimated": false
      }
     },
     {
@@ -877,7 +902,8 @@
      "metrics": {
       "latest": 165.0,
       "base": 78.66666666666667,
-      "z": 0.771
+      "z": 0.771,
+      "estimated": false
      }
     },
     {
@@ -895,7 +921,8 @@
      "metrics": {
       "latest": 4.1,
       "base": 4.133333333333333,
-      "z": -0.27
+      "z": -0.27,
+      "estimated": false
      }
     },
     {
@@ -906,14 +933,15 @@
      "score": -2,
      "usd_score": 2,
      "available": true,
-     "value": "4,1 %",
-     "detail": "Ø der 3 Monate davor: 3,8 %",
+     "value": "3,9 %",
+     "detail": "Ø der 3 Monate davor: 3,5 % · enthält einen geschätzten Monatswert (Datenlücke)",
      "date": "2026-10-01",
      "period": "Okt 2026",
      "metrics": {
-      "latest": 4.080556369412025,
-      "base": 3.758673267163452,
-      "z": 0.72
+      "latest": 3.9494353989170117,
+      "base": 3.4580410725769823,
+      "z": 1.151,
+      "estimated": true
      }
     },
     {
@@ -1036,7 +1064,8 @@
      "metrics": {
       "latest": 4.3,
       "base": 2.3499999999999996,
-      "z": 0.974
+      "z": 0.974,
+      "estimated": false
      }
     },
     {
@@ -1054,7 +1083,8 @@
      "metrics": {
       "latest": -0.4250159478371818,
       "base": 0.22736722061689565,
-      "z": -1.238
+      "z": -1.238,
+      "estimated": false
      }
     },
     {
@@ -1072,7 +1102,8 @@
      "metrics": {
       "latest": 0.21201735247515785,
       "base": 0.6239735123250435,
-      "z": -0.442
+      "z": -0.442,
+      "estimated": false
      }
     },
     {
@@ -1090,7 +1121,8 @@
      "metrics": {
       "latest": 48.0,
       "base": 51.666666666666664,
-      "z": -0.532
+      "z": -0.532,
+      "estimated": false
      }
     },
     {
@@ -1108,7 +1140,8 @@
      "metrics": {
       "latest": 165.0,
       "base": 78.66666666666667,
-      "z": 0.771
+      "z": 0.771,
+      "estimated": false
      }
     },
     {
@@ -1126,7 +1159,8 @@
      "metrics": {
       "latest": 4.1,
       "base": 4.133333333333333,
-      "z": -0.27
+      "z": -0.27,
+      "estimated": false
      }
     },
     {
@@ -1137,14 +1171,15 @@
      "score": -2,
      "usd_score": 2,
      "available": true,
-     "value": "4,1 %",
-     "detail": "Ø der 3 Monate davor: 3,8 %",
+     "value": "3,9 %",
+     "detail": "Ø der 3 Monate davor: 3,5 % · enthält einen geschätzten Monatswert (Datenlücke)",
      "date": "2026-10-01",
      "period": "Okt 2026",
      "metrics": {
-      "latest": 4.080556369412025,
-      "base": 3.758673267163452,
-      "z": 0.72
+      "latest": 3.9494353989170117,
+      "base": 3.4580410725769823,
+      "z": 1.151,
+      "estimated": true
      }
     },
     {
@@ -1200,7 +1235,8 @@
    "metrics": {
     "latest": 4.3,
     "base": 2.3499999999999996,
-    "z": 0.974
+    "z": 0.974,
+    "estimated": false
    }
   },
   {
@@ -1218,7 +1254,8 @@
    "metrics": {
     "latest": -0.4250159478371818,
     "base": 0.22736722061689565,
-    "z": -1.238
+    "z": -1.238,
+    "estimated": false
    }
   },
   {
@@ -1236,7 +1273,8 @@
    "metrics": {
     "latest": 0.21201735247515785,
     "base": 0.6239735123250435,
-    "z": -0.442
+    "z": -0.442,
+    "estimated": false
    }
   },
   {
@@ -1254,7 +1292,8 @@
    "metrics": {
     "latest": 48.0,
     "base": 51.666666666666664,
-    "z": -0.532
+    "z": -0.532,
+    "estimated": false
    }
   },
   {
@@ -1272,7 +1311,8 @@
    "metrics": {
     "latest": 165.0,
     "base": 78.66666666666667,
-    "z": 0.771
+    "z": 0.771,
+    "estimated": false
    }
   },
   {
@@ -1290,7 +1330,8 @@
    "metrics": {
     "latest": 4.1,
     "base": 4.133333333333333,
-    "z": -0.27
+    "z": -0.27,
+    "estimated": false
    }
   },
   {
@@ -1301,14 +1342,15 @@
    "score": 2,
    "usd_score": 2,
    "available": true,
-   "value": "4,1 %",
-   "detail": "Ø der 3 Monate davor: 3,8 %",
+   "value": "3,9 %",
+   "detail": "Ø der 3 Monate davor: 3,5 % · enthält einen geschätzten Monatswert (Datenlücke)",
    "date": "2026-10-01",
    "period": "Okt 2026",
    "metrics": {
-    "latest": 4.080556369412025,
-    "base": 3.758673267163452,
-    "z": 0.72
+    "latest": 3.9494353989170117,
+    "base": 3.4580410725769823,
+    "z": 1.151,
+    "estimated": true
    }
   },
   {
