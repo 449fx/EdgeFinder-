@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T15:39+01:00",
- "generated_label": "03.12.2026, 15:39 Uhr",
+ "generated_at": "2026-12-03T16:19+01:00",
+ "generated_label": "03.12.2026, 16:19 Uhr",
  "thresholds": {
   "very": 10,
   "mild": 4
@@ -22,24 +22,24 @@
  ],
  "bias": {
   "XAUUSD": {
-   "total": -13,
-   "label": "Sehr bärisch"
-  },
-  "XAGUSD": {
    "total": -14,
    "label": "Sehr bärisch"
   },
+  "XAGUSD": {
+   "total": -15,
+   "label": "Sehr bärisch"
+  },
   "DXY": {
-   "total": 15,
+   "total": 16,
    "label": "Sehr bullisch"
   },
   "SPX500": {
-   "total": 1,
-   "label": "Neutral"
+   "total": 4,
+   "label": "Bullisch"
   },
   "NAS100": {
-   "total": -4,
-   "label": "Bärisch"
+   "total": -3,
+   "label": "Neutral"
   }
  },
  "variants": {
@@ -49,17 +49,17 @@
      "id": "XAUUSD",
      "name": "Gold",
      "ticker": "XAU/USD",
-     "total": -13,
+     "total": -14,
      "label": "Sehr bärisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 3768.98,
+      "last": 3770.215,
       "date": "2026-12-03",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAU= + Swissquote",
-      "time": "2026-12-03T14:40:07.730999947+00:00"
+      "time": "2026-12-03T15:19:41.930999994+00:00"
      },
      "price_source": "CNBC XAU= + Swissquote",
      "factors": [
@@ -90,13 +90,13 @@
        "score": 0,
        "usd_score": null,
        "available": true,
-       "value": "47 % long · 53 % short",
+       "value": "46 % long · 54 % short",
        "detail": "Myfxbook XAUUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-03",
-       "period": "Stand 03.12. 15:39",
+       "period": "Stand 03.12. 16:19",
        "source": "Myfxbook",
        "metrics": {
-        "long_pct": 47.0
+        "long_pct": 46.0
        }
       },
       {
@@ -127,15 +127,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 3.768,98 · SMA50 3.965,59 (fallend) · SMA200 4.340,46",
+       "detail": "Kurs 3.770,22 · SMA50 3.965,62 (fallend) · SMA200 4.340,46",
        "date": "2026-12-03",
        "period": "Stand 03.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 3768.98,
-        "sma_fast": 3965.592942,
-        "sma_slow": 4340.456466,
-        "slope": -139.86219600000004
+        "close": 3770.215,
+        "sma_fast": 3965.6176419999997,
+        "sma_slow": 4340.462641,
+        "slope": -139.83749600000056
        }
       },
       {
@@ -197,17 +197,17 @@
        "short": "ISM Dienstl.",
        "label": "Einkaufsmanager Dienstleistung (ISM)",
        "kind": "growth",
-       "score": -1,
-       "usd_score": 1,
+       "score": -2,
+       "usd_score": 2,
        "available": true,
-       "value": "Vormonate +1 · Prognose 0",
-       "detail": "54,5 Pkt. (Ø der 3 Monate davor: 54,8 Pkt.) · Ist 54,5 · Prognose 54,8",
-       "date": "2026-11-04",
-       "period": "Okt 2026",
+       "value": "Vormonate +2 · Prognose +1",
+       "detail": "55,8 Pkt. (Ø der 3 Monate davor: 54,9 Pkt.) · Ist 55,8 · Prognose 54,5",
+       "date": "2026-12-03",
+       "period": "Nov 2026",
        "source": "Kombiniert",
        "metrics": {
-        "momentum": 1,
-        "surprise": 0
+        "momentum": 2,
+        "surprise": 1
        }
       },
       {
@@ -342,17 +342,17 @@
      "id": "XAGUSD",
      "name": "Silber",
      "ticker": "XAG/USD",
-     "total": -14,
+     "total": -15,
      "label": "Sehr bärisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 46.442,
+      "last": 46.4525,
       "date": "2026-12-03",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAG= + Swissquote",
-      "time": "2026-12-03T14:40:08.691999912+00:00"
+      "time": "2026-12-03T15:19:43.122999907+00:00"
      },
      "price_source": "CNBC XAG= + Swissquote",
      "factors": [
@@ -386,7 +386,7 @@
        "value": "58 % long · 42 % short",
        "detail": "Myfxbook XAGUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-03",
-       "period": "Stand 03.12. 15:39",
+       "period": "Stand 03.12. 16:19",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 58.0
@@ -420,15 +420,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 46,442 · SMA50 52,574 (fallend) · SMA200 65,473",
+       "detail": "Kurs 46,453 · SMA50 52,574 (fallend) · SMA200 65,473",
        "date": "2026-12-03",
        "period": "Stand 03.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 46.442,
-        "sma_fast": 52.57396000000001,
-        "sma_slow": 65.472843,
-        "slope": -4.319755999999998
+        "close": 46.4525,
+        "sma_fast": 52.57417,
+        "sma_slow": 65.47289549999999,
+        "slope": -4.3195460000000026
        }
       },
       {
@@ -490,17 +490,17 @@
        "short": "ISM Dienstl.",
        "label": "Einkaufsmanager Dienstleistung (ISM)",
        "kind": "growth",
-       "score": -1,
-       "usd_score": 1,
+       "score": -2,
+       "usd_score": 2,
        "available": true,
-       "value": "Vormonate +1 · Prognose 0",
-       "detail": "54,5 Pkt. (Ø der 3 Monate davor: 54,8 Pkt.) · Ist 54,5 · Prognose 54,8",
-       "date": "2026-11-04",
-       "period": "Okt 2026",
+       "value": "Vormonate +2 · Prognose +1",
+       "detail": "55,8 Pkt. (Ø der 3 Monate davor: 54,9 Pkt.) · Ist 55,8 · Prognose 54,5",
+       "date": "2026-12-03",
+       "period": "Nov 2026",
        "source": "Kombiniert",
        "metrics": {
-        "momentum": 1,
-        "surprise": 0
+        "momentum": 2,
+        "surprise": 1
        }
       },
       {
@@ -635,17 +635,17 @@
      "id": "DXY",
      "name": "Dollar-Index",
      "ticker": "DXY",
-     "total": 15,
+     "total": 16,
      "label": "Sehr bullisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 105.05699920654297,
+      "last": 105.0270004272461,
       "date": "2026-12-03",
       "unit": "",
       "kind": "",
       "source": "Yahoo Finance DX-Y.NYB",
-      "time": "2026-12-03T14:30:07+00:00"
+      "time": "2026-12-03T15:09:42+00:00"
      },
      "price_source": "Yahoo Finance DX-Y.NYB",
      "factors": [
@@ -679,7 +679,7 @@
        "value": "22 % long · 78 % short",
        "detail": "USD-Positionierung aus EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF (gewichtet wie der DXY) · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-03",
-       "period": "Stand 03.12. 15:39",
+       "period": "Stand 03.12. 16:19",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 22.0
@@ -713,15 +713,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs über SMA200",
-       "detail": "Kurs 105,057 · SMA50 102,543 (steigend) · SMA200 100,299",
+       "detail": "Kurs 105,027 · SMA50 102,542 (steigend) · SMA200 100,299",
        "date": "2026-12-03",
        "period": "Stand 03.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 105.05699920654297,
-        "sma_fast": 102.54254028320312,
-        "sma_slow": 100.29893520355225,
-        "slope": 0.8465399169921852
+        "close": 105.0270004272461,
+        "sma_fast": 102.54194030761718,
+        "sma_slow": 100.29878520965576,
+        "slope": 0.8459399414062432
        }
       },
       {
@@ -783,17 +783,17 @@
        "short": "ISM Dienstl.",
        "label": "Einkaufsmanager Dienstleistung (ISM)",
        "kind": "growth",
-       "score": 1,
-       "usd_score": 1,
+       "score": 2,
+       "usd_score": 2,
        "available": true,
-       "value": "Vormonate +1 · Prognose 0",
-       "detail": "54,5 Pkt. (Ø der 3 Monate davor: 54,8 Pkt.) · Ist 54,5 · Prognose 54,8",
-       "date": "2026-11-04",
-       "period": "Okt 2026",
+       "value": "Vormonate +2 · Prognose +1",
+       "detail": "55,8 Pkt. (Ø der 3 Monate davor: 54,9 Pkt.) · Ist 55,8 · Prognose 54,5",
+       "date": "2026-12-03",
+       "period": "Nov 2026",
        "source": "Kombiniert",
        "metrics": {
-        "momentum": 1,
-        "surprise": 0
+        "momentum": 2,
+        "surprise": 1
        }
       },
       {
@@ -928,17 +928,17 @@
      "id": "SPX500",
      "name": "S&P 500",
      "ticker": "SPX",
-     "total": 1,
-     "label": "Neutral",
+     "total": 4,
+     "label": "Bullisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 7360.10009765625,
+      "last": 7377.08984375,
       "date": "2026-12-03",
       "unit": "USD",
       "kind": "Kassa",
       "source": "Yahoo Finance ^GSPC",
-      "time": "2026-12-03T14:40:08+00:00"
+      "time": "2026-12-03T15:19:42+00:00"
      },
      "price_source": "Yahoo Finance ^GSPC",
      "factors": [
@@ -1003,19 +1003,19 @@
        "short": "Trend",
        "label": "Trend (gleitende Durchschnitte 50/200)",
        "kind": "market",
-       "score": -1,
+       "score": 1,
        "usd_score": null,
        "available": true,
-       "value": "Kurs unter SMA200",
-       "detail": "Kurs 7.360,10 · SMA50 7.568,21 (fallend) · SMA200 7.364,86",
+       "value": "Kurs über SMA200",
+       "detail": "Kurs 7.377,09 · SMA50 7.568,55 (fallend) · SMA200 7.364,94",
        "date": "2026-12-03",
        "period": "Stand 03.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 7360.10009765625,
-        "sma_fast": 7568.2098046875,
-        "sma_slow": 7364.855112304687,
-        "slope": -80.29580078125036
+        "close": 7377.08984375,
+        "sma_fast": 7568.549599609375,
+        "sma_slow": 7364.940061035156,
+        "slope": -79.95600585937518
        }
       },
       {
@@ -1077,17 +1077,17 @@
        "short": "ISM Dienstl.",
        "label": "Einkaufsmanager Dienstleistung (ISM)",
        "kind": "growth",
-       "score": 1,
-       "usd_score": 1,
+       "score": 2,
+       "usd_score": 2,
        "available": true,
-       "value": "Vormonate +1 · Prognose 0",
-       "detail": "54,5 Pkt. (Ø der 3 Monate davor: 54,8 Pkt.) · Ist 54,5 · Prognose 54,8",
-       "date": "2026-11-04",
-       "period": "Okt 2026",
+       "value": "Vormonate +2 · Prognose +1",
+       "detail": "55,8 Pkt. (Ø der 3 Monate davor: 54,9 Pkt.) · Ist 55,8 · Prognose 54,5",
+       "date": "2026-12-03",
+       "period": "Nov 2026",
        "source": "Kombiniert",
        "metrics": {
-        "momentum": 1,
-        "surprise": 0
+        "momentum": 2,
+        "surprise": 1
        }
       },
       {
@@ -1222,17 +1222,17 @@
      "id": "NAS100",
      "name": "Nasdaq 100",
      "ticker": "NDX",
-     "total": -4,
-     "label": "Bärisch",
+     "total": -3,
+     "label": "Neutral",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 27396.54296875,
+      "last": 27492.544921875,
       "date": "2026-12-03",
       "unit": "USD",
       "kind": "Kassa",
       "source": "Yahoo Finance ^NDX",
-      "time": "2026-12-03T14:40:06+00:00"
+      "time": "2026-12-03T15:19:43+00:00"
      },
      "price_source": "Yahoo Finance ^NDX",
      "factors": [
@@ -1301,15 +1301,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 27.396,54 · SMA50 28.770,27 (fallend) · SMA200 28.150,27",
+       "detail": "Kurs 27.492,54 · SMA50 28.772,19 (fallend) · SMA200 28.150,75",
        "date": "2026-12-03",
        "period": "Stand 03.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 27396.54296875,
-        "sma_fast": 28770.273671875,
-        "sma_slow": 28150.2666796875,
-        "slope": -592.506093750002
+        "close": 27492.544921875,
+        "sma_fast": 28772.1937109375,
+        "sma_slow": 28150.746689453124,
+        "slope": -590.586054687501
        }
       },
       {
@@ -1371,17 +1371,17 @@
        "short": "ISM Dienstl.",
        "label": "Einkaufsmanager Dienstleistung (ISM)",
        "kind": "growth",
-       "score": 1,
-       "usd_score": 1,
+       "score": 2,
+       "usd_score": 2,
        "available": true,
-       "value": "Vormonate +1 · Prognose 0",
-       "detail": "54,5 Pkt. (Ø der 3 Monate davor: 54,8 Pkt.) · Ist 54,5 · Prognose 54,8",
-       "date": "2026-11-04",
-       "period": "Okt 2026",
+       "value": "Vormonate +2 · Prognose +1",
+       "detail": "55,8 Pkt. (Ø der 3 Monate davor: 54,9 Pkt.) · Ist 55,8 · Prognose 54,5",
+       "date": "2026-12-03",
+       "period": "Nov 2026",
        "source": "Kombiniert",
        "metrics": {
-        "momentum": 1,
-        "surprise": 0
+        "momentum": 2,
+        "surprise": 1
        }
       },
       {
@@ -1573,17 +1573,17 @@
      "short": "ISM Dienstl.",
      "label": "Einkaufsmanager Dienstleistung (ISM)",
      "kind": "growth",
-     "score": 1,
-     "usd_score": 1,
+     "score": 2,
+     "usd_score": 2,
      "available": true,
-     "value": "Vormonate +1 · Prognose 0",
-     "detail": "54,5 Pkt. (Ø der 3 Monate davor: 54,8 Pkt.) · Ist 54,5 · Prognose 54,8",
-     "date": "2026-11-04",
-     "period": "Okt 2026",
+     "value": "Vormonate +2 · Prognose +1",
+     "detail": "55,8 Pkt. (Ø der 3 Monate davor: 54,9 Pkt.) · Ist 55,8 · Prognose 54,5",
+     "date": "2026-12-03",
+     "period": "Nov 2026",
      "source": "Kombiniert",
      "metrics": {
-      "momentum": 1,
-      "surprise": 0
+      "momentum": 2,
+      "surprise": 1
      }
     },
     {
@@ -1720,17 +1720,17 @@
      "id": "XAUUSD",
      "name": "Gold",
      "ticker": "XAU/USD",
-     "total": -11,
+     "total": -12,
      "label": "Sehr bärisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 3768.98,
+      "last": 3770.215,
       "date": "2026-12-03",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAU= + Swissquote",
-      "time": "2026-12-03T14:40:07.730999947+00:00"
+      "time": "2026-12-03T15:19:41.930999994+00:00"
      },
      "price_source": "CNBC XAU= + Swissquote",
      "factors": [
@@ -1761,13 +1761,13 @@
        "score": 0,
        "usd_score": null,
        "available": true,
-       "value": "47 % long · 53 % short",
+       "value": "46 % long · 54 % short",
        "detail": "Myfxbook XAUUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-03",
-       "period": "Stand 03.12. 15:39",
+       "period": "Stand 03.12. 16:19",
        "source": "Myfxbook",
        "metrics": {
-        "long_pct": 47.0
+        "long_pct": 46.0
        }
       },
       {
@@ -1798,15 +1798,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 3.768,98 · SMA50 3.965,59 (fallend) · SMA200 4.340,46",
+       "detail": "Kurs 3.770,22 · SMA50 3.965,62 (fallend) · SMA200 4.340,46",
        "date": "2026-12-03",
        "period": "Stand 03.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 3768.98,
-        "sma_fast": 3965.592942,
-        "sma_slow": 4340.456466,
-        "slope": -139.86219600000004
+        "close": 3770.215,
+        "sma_fast": 3965.6176419999997,
+        "sma_slow": 4340.462641,
+        "slope": -139.83749600000056
        }
       },
       {
@@ -1874,18 +1874,18 @@
        "short": "ISM Dienstl.",
        "label": "Einkaufsmanager Dienstleistung (ISM)",
        "kind": "growth",
-       "score": -1,
-       "usd_score": 1,
+       "score": -2,
+       "usd_score": 2,
        "available": true,
-       "value": "54,5 Pkt.",
-       "detail": "Ø der 3 Monate davor: 54,8 Pkt.",
-       "date": "2026-10-01",
-       "period": "Okt 2026",
+       "value": "55,8 Pkt.",
+       "detail": "Ø der 3 Monate davor: 54,9 Pkt.",
+       "date": "2026-11-01",
+       "period": "Nov 2026",
        "source": "Kalender (TradingView)",
        "metrics": {
-        "latest": 54.5,
-        "base": 54.800000000000004,
-        "z": -0.187,
+        "latest": 55.8,
+        "base": 54.93333333333334,
+        "z": 0.575,
         "estimated": false
        }
       },
@@ -2031,17 +2031,17 @@
      "id": "XAGUSD",
      "name": "Silber",
      "ticker": "XAG/USD",
-     "total": -12,
+     "total": -13,
      "label": "Sehr bärisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 46.442,
+      "last": 46.4525,
       "date": "2026-12-03",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAG= + Swissquote",
-      "time": "2026-12-03T14:40:08.691999912+00:00"
+      "time": "2026-12-03T15:19:43.122999907+00:00"
      },
      "price_source": "CNBC XAG= + Swissquote",
      "factors": [
@@ -2075,7 +2075,7 @@
        "value": "58 % long · 42 % short",
        "detail": "Myfxbook XAGUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-03",
-       "period": "Stand 03.12. 15:39",
+       "period": "Stand 03.12. 16:19",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 58.0
@@ -2109,15 +2109,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 46,442 · SMA50 52,574 (fallend) · SMA200 65,473",
+       "detail": "Kurs 46,453 · SMA50 52,574 (fallend) · SMA200 65,473",
        "date": "2026-12-03",
        "period": "Stand 03.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 46.442,
-        "sma_fast": 52.57396000000001,
-        "sma_slow": 65.472843,
-        "slope": -4.319755999999998
+        "close": 46.4525,
+        "sma_fast": 52.57417,
+        "sma_slow": 65.47289549999999,
+        "slope": -4.3195460000000026
        }
       },
       {
@@ -2185,18 +2185,18 @@
        "short": "ISM Dienstl.",
        "label": "Einkaufsmanager Dienstleistung (ISM)",
        "kind": "growth",
-       "score": -1,
-       "usd_score": 1,
+       "score": -2,
+       "usd_score": 2,
        "available": true,
-       "value": "54,5 Pkt.",
-       "detail": "Ø der 3 Monate davor: 54,8 Pkt.",
-       "date": "2026-10-01",
-       "period": "Okt 2026",
+       "value": "55,8 Pkt.",
+       "detail": "Ø der 3 Monate davor: 54,9 Pkt.",
+       "date": "2026-11-01",
+       "period": "Nov 2026",
        "source": "Kalender (TradingView)",
        "metrics": {
-        "latest": 54.5,
-        "base": 54.800000000000004,
-        "z": -0.187,
+        "latest": 55.8,
+        "base": 54.93333333333334,
+        "z": 0.575,
         "estimated": false
        }
       },
@@ -2342,17 +2342,17 @@
      "id": "DXY",
      "name": "Dollar-Index",
      "ticker": "DXY",
-     "total": 13,
+     "total": 14,
      "label": "Sehr bullisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 105.05699920654297,
+      "last": 105.0270004272461,
       "date": "2026-12-03",
       "unit": "",
       "kind": "",
       "source": "Yahoo Finance DX-Y.NYB",
-      "time": "2026-12-03T14:30:07+00:00"
+      "time": "2026-12-03T15:09:42+00:00"
      },
      "price_source": "Yahoo Finance DX-Y.NYB",
      "factors": [
@@ -2386,7 +2386,7 @@
        "value": "22 % long · 78 % short",
        "detail": "USD-Positionierung aus EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF (gewichtet wie der DXY) · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-03",
-       "period": "Stand 03.12. 15:39",
+       "period": "Stand 03.12. 16:19",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 22.0
@@ -2420,15 +2420,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs über SMA200",
-       "detail": "Kurs 105,057 · SMA50 102,543 (steigend) · SMA200 100,299",
+       "detail": "Kurs 105,027 · SMA50 102,542 (steigend) · SMA200 100,299",
        "date": "2026-12-03",
        "period": "Stand 03.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 105.05699920654297,
-        "sma_fast": 102.54254028320312,
-        "sma_slow": 100.29893520355225,
-        "slope": 0.8465399169921852
+        "close": 105.0270004272461,
+        "sma_fast": 102.54194030761718,
+        "sma_slow": 100.29878520965576,
+        "slope": 0.8459399414062432
        }
       },
       {
@@ -2496,18 +2496,18 @@
        "short": "ISM Dienstl.",
        "label": "Einkaufsmanager Dienstleistung (ISM)",
        "kind": "growth",
-       "score": 1,
-       "usd_score": 1,
+       "score": 2,
+       "usd_score": 2,
        "available": true,
-       "value": "54,5 Pkt.",
-       "detail": "Ø der 3 Monate davor: 54,8 Pkt.",
-       "date": "2026-10-01",
-       "period": "Okt 2026",
+       "value": "55,8 Pkt.",
+       "detail": "Ø der 3 Monate davor: 54,9 Pkt.",
+       "date": "2026-11-01",
+       "period": "Nov 2026",
        "source": "Kalender (TradingView)",
        "metrics": {
-        "latest": 54.5,
-        "base": 54.800000000000004,
-        "z": -0.187,
+        "latest": 55.8,
+        "base": 54.93333333333334,
+        "z": 0.575,
         "estimated": false
        }
       },
@@ -2653,17 +2653,17 @@
      "id": "SPX500",
      "name": "S&P 500",
      "ticker": "SPX",
-     "total": -1,
+     "total": 2,
      "label": "Neutral",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 7360.10009765625,
+      "last": 7377.08984375,
       "date": "2026-12-03",
       "unit": "USD",
       "kind": "Kassa",
       "source": "Yahoo Finance ^GSPC",
-      "time": "2026-12-03T14:40:08+00:00"
+      "time": "2026-12-03T15:19:42+00:00"
      },
      "price_source": "Yahoo Finance ^GSPC",
      "factors": [
@@ -2728,19 +2728,19 @@
        "short": "Trend",
        "label": "Trend (gleitende Durchschnitte 50/200)",
        "kind": "market",
-       "score": -1,
+       "score": 1,
        "usd_score": null,
        "available": true,
-       "value": "Kurs unter SMA200",
-       "detail": "Kurs 7.360,10 · SMA50 7.568,21 (fallend) · SMA200 7.364,86",
+       "value": "Kurs über SMA200",
+       "detail": "Kurs 7.377,09 · SMA50 7.568,55 (fallend) · SMA200 7.364,94",
        "date": "2026-12-03",
        "period": "Stand 03.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 7360.10009765625,
-        "sma_fast": 7568.2098046875,
-        "sma_slow": 7364.855112304687,
-        "slope": -80.29580078125036
+        "close": 7377.08984375,
+        "sma_fast": 7568.549599609375,
+        "sma_slow": 7364.940061035156,
+        "slope": -79.95600585937518
        }
       },
       {
@@ -2808,18 +2808,18 @@
        "short": "ISM Dienstl.",
        "label": "Einkaufsmanager Dienstleistung (ISM)",
        "kind": "growth",
-       "score": 1,
-       "usd_score": 1,
+       "score": 2,
+       "usd_score": 2,
        "available": true,
-       "value": "54,5 Pkt.",
-       "detail": "Ø der 3 Monate davor: 54,8 Pkt.",
-       "date": "2026-10-01",
-       "period": "Okt 2026",
+       "value": "55,8 Pkt.",
+       "detail": "Ø der 3 Monate davor: 54,9 Pkt.",
+       "date": "2026-11-01",
+       "period": "Nov 2026",
        "source": "Kalender (TradingView)",
        "metrics": {
-        "latest": 54.5,
-        "base": 54.800000000000004,
-        "z": -0.187,
+        "latest": 55.8,
+        "base": 54.93333333333334,
+        "z": 0.575,
         "estimated": false
        }
       },
@@ -2965,17 +2965,17 @@
      "id": "NAS100",
      "name": "Nasdaq 100",
      "ticker": "NDX",
-     "total": -6,
+     "total": -5,
      "label": "Bärisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 27396.54296875,
+      "last": 27492.544921875,
       "date": "2026-12-03",
       "unit": "USD",
       "kind": "Kassa",
       "source": "Yahoo Finance ^NDX",
-      "time": "2026-12-03T14:40:06+00:00"
+      "time": "2026-12-03T15:19:43+00:00"
      },
      "price_source": "Yahoo Finance ^NDX",
      "factors": [
@@ -3044,15 +3044,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 27.396,54 · SMA50 28.770,27 (fallend) · SMA200 28.150,27",
+       "detail": "Kurs 27.492,54 · SMA50 28.772,19 (fallend) · SMA200 28.150,75",
        "date": "2026-12-03",
        "period": "Stand 03.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 27396.54296875,
-        "sma_fast": 28770.273671875,
-        "sma_slow": 28150.2666796875,
-        "slope": -592.506093750002
+        "close": 27492.544921875,
+        "sma_fast": 28772.1937109375,
+        "sma_slow": 28150.746689453124,
+        "slope": -590.586054687501
        }
       },
       {
@@ -3120,18 +3120,18 @@
        "short": "ISM Dienstl.",
        "label": "Einkaufsmanager Dienstleistung (ISM)",
        "kind": "growth",
-       "score": 1,
-       "usd_score": 1,
+       "score": 2,
+       "usd_score": 2,
        "available": true,
-       "value": "54,5 Pkt.",
-       "detail": "Ø der 3 Monate davor: 54,8 Pkt.",
-       "date": "2026-10-01",
-       "period": "Okt 2026",
+       "value": "55,8 Pkt.",
+       "detail": "Ø der 3 Monate davor: 54,9 Pkt.",
+       "date": "2026-11-01",
+       "period": "Nov 2026",
        "source": "Kalender (TradingView)",
        "metrics": {
-        "latest": 54.5,
-        "base": 54.800000000000004,
-        "z": -0.187,
+        "latest": 55.8,
+        "base": 54.93333333333334,
+        "z": 0.575,
         "estimated": false
        }
       },
@@ -3340,18 +3340,18 @@
      "short": "ISM Dienstl.",
      "label": "Einkaufsmanager Dienstleistung (ISM)",
      "kind": "growth",
-     "score": 1,
-     "usd_score": 1,
+     "score": 2,
+     "usd_score": 2,
      "available": true,
-     "value": "54,5 Pkt.",
-     "detail": "Ø der 3 Monate davor: 54,8 Pkt.",
-     "date": "2026-10-01",
-     "period": "Okt 2026",
+     "value": "55,8 Pkt.",
+     "detail": "Ø der 3 Monate davor: 54,9 Pkt.",
+     "date": "2026-11-01",
+     "period": "Nov 2026",
      "source": "Kalender (TradingView)",
      "metrics": {
-      "latest": 54.5,
-      "base": 54.800000000000004,
-      "z": -0.187,
+      "latest": 55.8,
+      "base": 54.93333333333334,
+      "z": 0.575,
       "estimated": false
      }
     },
@@ -3499,17 +3499,17 @@
      "id": "XAUUSD",
      "name": "Gold",
      "ticker": "XAU/USD",
-     "total": -12,
+     "total": -13,
      "label": "Sehr bärisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 3768.98,
+      "last": 3770.215,
       "date": "2026-12-03",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAU= + Swissquote",
-      "time": "2026-12-03T14:40:07.730999947+00:00"
+      "time": "2026-12-03T15:19:41.930999994+00:00"
      },
      "price_source": "CNBC XAU= + Swissquote",
      "factors": [
@@ -3540,13 +3540,13 @@
        "score": 0,
        "usd_score": null,
        "available": true,
-       "value": "47 % long · 53 % short",
+       "value": "46 % long · 54 % short",
        "detail": "Myfxbook XAUUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-03",
-       "period": "Stand 03.12. 15:39",
+       "period": "Stand 03.12. 16:19",
        "source": "Myfxbook",
        "metrics": {
-        "long_pct": 47.0
+        "long_pct": 46.0
        }
       },
       {
@@ -3577,15 +3577,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 3.768,98 · SMA50 3.965,59 (fallend) · SMA200 4.340,46",
+       "detail": "Kurs 3.770,22 · SMA50 3.965,62 (fallend) · SMA200 4.340,46",
        "date": "2026-12-03",
        "period": "Stand 03.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 3768.98,
-        "sma_fast": 3965.592942,
-        "sma_slow": 4340.456466,
-        "slope": -139.86219600000004
+        "close": 3770.215,
+        "sma_fast": 3965.6176419999997,
+        "sma_slow": 4340.462641,
+        "slope": -139.83749600000056
        }
       },
       {
@@ -3671,24 +3671,24 @@
        "short": "ISM Dienstl.",
        "label": "Einkaufsmanager Dienstleistung (ISM)",
        "kind": "growth",
-       "score": 0,
-       "usd_score": 0,
+       "score": -1,
+       "usd_score": 1,
        "available": true,
-       "value": "Ist 54,5 · Prognose 54,8",
-       "detail": "Abweichung −0,3 · ISM Services PMI vom 04.11.2026",
-       "date": "2026-11-04",
-       "period": "Okt 2026",
+       "value": "Ist 55,8 · Prognose 54,5",
+       "detail": "Abweichung +1,3 · ISM Services PMI vom 03.12.2026",
+       "date": "2026-12-03",
+       "period": "Nov 2026",
        "source": "Prognosen",
        "metrics": {
-        "z": -0.225,
+        "z": 0.974,
         "surprise": [
-         -0.3
+         1.3
         ],
         "actual": [
-         54.5
+         55.8
         ],
         "forecast": [
-         54.8
+         54.5
         ]
        }
       },
@@ -3864,17 +3864,17 @@
      "id": "XAGUSD",
      "name": "Silber",
      "ticker": "XAG/USD",
-     "total": -13,
+     "total": -14,
      "label": "Sehr bärisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 46.442,
+      "last": 46.4525,
       "date": "2026-12-03",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAG= + Swissquote",
-      "time": "2026-12-03T14:40:08.691999912+00:00"
+      "time": "2026-12-03T15:19:43.122999907+00:00"
      },
      "price_source": "CNBC XAG= + Swissquote",
      "factors": [
@@ -3908,7 +3908,7 @@
        "value": "58 % long · 42 % short",
        "detail": "Myfxbook XAGUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-03",
-       "period": "Stand 03.12. 15:39",
+       "period": "Stand 03.12. 16:19",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 58.0
@@ -3942,15 +3942,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 46,442 · SMA50 52,574 (fallend) · SMA200 65,473",
+       "detail": "Kurs 46,453 · SMA50 52,574 (fallend) · SMA200 65,473",
        "date": "2026-12-03",
        "period": "Stand 03.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 46.442,
-        "sma_fast": 52.57396000000001,
-        "sma_slow": 65.472843,
-        "slope": -4.319755999999998
+        "close": 46.4525,
+        "sma_fast": 52.57417,
+        "sma_slow": 65.47289549999999,
+        "slope": -4.3195460000000026
        }
       },
       {
@@ -4036,24 +4036,24 @@
        "short": "ISM Dienstl.",
        "label": "Einkaufsmanager Dienstleistung (ISM)",
        "kind": "growth",
-       "score": 0,
-       "usd_score": 0,
+       "score": -1,
+       "usd_score": 1,
        "available": true,
-       "value": "Ist 54,5 · Prognose 54,8",
-       "detail": "Abweichung −0,3 · ISM Services PMI vom 04.11.2026",
-       "date": "2026-11-04",
-       "period": "Okt 2026",
+       "value": "Ist 55,8 · Prognose 54,5",
+       "detail": "Abweichung +1,3 · ISM Services PMI vom 03.12.2026",
+       "date": "2026-12-03",
+       "period": "Nov 2026",
        "source": "Prognosen",
        "metrics": {
-        "z": -0.225,
+        "z": 0.974,
         "surprise": [
-         -0.3
+         1.3
         ],
         "actual": [
-         54.5
+         55.8
         ],
         "forecast": [
-         54.8
+         54.5
         ]
        }
       },
@@ -4229,17 +4229,17 @@
      "id": "DXY",
      "name": "Dollar-Index",
      "ticker": "DXY",
-     "total": 14,
+     "total": 15,
      "label": "Sehr bullisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 105.05699920654297,
+      "last": 105.0270004272461,
       "date": "2026-12-03",
       "unit": "",
       "kind": "",
       "source": "Yahoo Finance DX-Y.NYB",
-      "time": "2026-12-03T14:30:07+00:00"
+      "time": "2026-12-03T15:09:42+00:00"
      },
      "price_source": "Yahoo Finance DX-Y.NYB",
      "factors": [
@@ -4273,7 +4273,7 @@
        "value": "22 % long · 78 % short",
        "detail": "USD-Positionierung aus EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF (gewichtet wie der DXY) · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-03",
-       "period": "Stand 03.12. 15:39",
+       "period": "Stand 03.12. 16:19",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 22.0
@@ -4307,15 +4307,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs über SMA200",
-       "detail": "Kurs 105,057 · SMA50 102,543 (steigend) · SMA200 100,299",
+       "detail": "Kurs 105,027 · SMA50 102,542 (steigend) · SMA200 100,299",
        "date": "2026-12-03",
        "period": "Stand 03.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 105.05699920654297,
-        "sma_fast": 102.54254028320312,
-        "sma_slow": 100.29893520355225,
-        "slope": 0.8465399169921852
+        "close": 105.0270004272461,
+        "sma_fast": 102.54194030761718,
+        "sma_slow": 100.29878520965576,
+        "slope": 0.8459399414062432
        }
       },
       {
@@ -4401,24 +4401,24 @@
        "short": "ISM Dienstl.",
        "label": "Einkaufsmanager Dienstleistung (ISM)",
        "kind": "growth",
-       "score": 0,
-       "usd_score": 0,
+       "score": 1,
+       "usd_score": 1,
        "available": true,
-       "value": "Ist 54,5 · Prognose 54,8",
-       "detail": "Abweichung −0,3 · ISM Services PMI vom 04.11.2026",
-       "date": "2026-11-04",
-       "period": "Okt 2026",
+       "value": "Ist 55,8 · Prognose 54,5",
+       "detail": "Abweichung +1,3 · ISM Services PMI vom 03.12.2026",
+       "date": "2026-12-03",
+       "period": "Nov 2026",
        "source": "Prognosen",
        "metrics": {
-        "z": -0.225,
+        "z": 0.974,
         "surprise": [
-         -0.3
+         1.3
         ],
         "actual": [
-         54.5
+         55.8
         ],
         "forecast": [
-         54.8
+         54.5
         ]
        }
       },
@@ -4594,17 +4594,17 @@
      "id": "SPX500",
      "name": "S&P 500",
      "ticker": "SPX",
-     "total": 0,
+     "total": 3,
      "label": "Neutral",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 7360.10009765625,
+      "last": 7377.08984375,
       "date": "2026-12-03",
       "unit": "USD",
       "kind": "Kassa",
       "source": "Yahoo Finance ^GSPC",
-      "time": "2026-12-03T14:40:08+00:00"
+      "time": "2026-12-03T15:19:42+00:00"
      },
      "price_source": "Yahoo Finance ^GSPC",
      "factors": [
@@ -4669,19 +4669,19 @@
        "short": "Trend",
        "label": "Trend (gleitende Durchschnitte 50/200)",
        "kind": "market",
-       "score": -1,
+       "score": 1,
        "usd_score": null,
        "available": true,
-       "value": "Kurs unter SMA200",
-       "detail": "Kurs 7.360,10 · SMA50 7.568,21 (fallend) · SMA200 7.364,86",
+       "value": "Kurs über SMA200",
+       "detail": "Kurs 7.377,09 · SMA50 7.568,55 (fallend) · SMA200 7.364,94",
        "date": "2026-12-03",
        "period": "Stand 03.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 7360.10009765625,
-        "sma_fast": 7568.2098046875,
-        "sma_slow": 7364.855112304687,
-        "slope": -80.29580078125036
+        "close": 7377.08984375,
+        "sma_fast": 7568.549599609375,
+        "sma_slow": 7364.940061035156,
+        "slope": -79.95600585937518
        }
       },
       {
@@ -4767,24 +4767,24 @@
        "short": "ISM Dienstl.",
        "label": "Einkaufsmanager Dienstleistung (ISM)",
        "kind": "growth",
-       "score": 0,
-       "usd_score": 0,
+       "score": 1,
+       "usd_score": 1,
        "available": true,
-       "value": "Ist 54,5 · Prognose 54,8",
-       "detail": "Abweichung −0,3 · ISM Services PMI vom 04.11.2026",
-       "date": "2026-11-04",
-       "period": "Okt 2026",
+       "value": "Ist 55,8 · Prognose 54,5",
+       "detail": "Abweichung +1,3 · ISM Services PMI vom 03.12.2026",
+       "date": "2026-12-03",
+       "period": "Nov 2026",
        "source": "Prognosen",
        "metrics": {
-        "z": -0.225,
+        "z": 0.974,
         "surprise": [
-         -0.3
+         1.3
         ],
         "actual": [
-         54.5
+         55.8
         ],
         "forecast": [
-         54.8
+         54.5
         ]
        }
       },
@@ -4960,17 +4960,17 @@
      "id": "NAS100",
      "name": "Nasdaq 100",
      "ticker": "NDX",
-     "total": -5,
+     "total": -4,
      "label": "Bärisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 27396.54296875,
+      "last": 27492.544921875,
       "date": "2026-12-03",
       "unit": "USD",
       "kind": "Kassa",
       "source": "Yahoo Finance ^NDX",
-      "time": "2026-12-03T14:40:06+00:00"
+      "time": "2026-12-03T15:19:43+00:00"
      },
      "price_source": "Yahoo Finance ^NDX",
      "factors": [
@@ -5039,15 +5039,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 27.396,54 · SMA50 28.770,27 (fallend) · SMA200 28.150,27",
+       "detail": "Kurs 27.492,54 · SMA50 28.772,19 (fallend) · SMA200 28.150,75",
        "date": "2026-12-03",
        "period": "Stand 03.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 27396.54296875,
-        "sma_fast": 28770.273671875,
-        "sma_slow": 28150.2666796875,
-        "slope": -592.506093750002
+        "close": 27492.544921875,
+        "sma_fast": 28772.1937109375,
+        "sma_slow": 28150.746689453124,
+        "slope": -590.586054687501
        }
       },
       {
@@ -5133,24 +5133,24 @@
        "short": "ISM Dienstl.",
        "label": "Einkaufsmanager Dienstleistung (ISM)",
        "kind": "growth",
-       "score": 0,
-       "usd_score": 0,
+       "score": 1,
+       "usd_score": 1,
        "available": true,
-       "value": "Ist 54,5 · Prognose 54,8",
-       "detail": "Abweichung −0,3 · ISM Services PMI vom 04.11.2026",
-       "date": "2026-11-04",
-       "period": "Okt 2026",
+       "value": "Ist 55,8 · Prognose 54,5",
+       "detail": "Abweichung +1,3 · ISM Services PMI vom 03.12.2026",
+       "date": "2026-12-03",
+       "period": "Nov 2026",
        "source": "Prognosen",
        "metrics": {
-        "z": -0.225,
+        "z": 0.974,
         "surprise": [
-         -0.3
+         1.3
         ],
         "actual": [
-         54.5
+         55.8
         ],
         "forecast": [
-         54.8
+         54.5
         ]
        }
       },
@@ -5407,24 +5407,24 @@
      "short": "ISM Dienstl.",
      "label": "Einkaufsmanager Dienstleistung (ISM)",
      "kind": "growth",
-     "score": 0,
-     "usd_score": 0,
+     "score": 1,
+     "usd_score": 1,
      "available": true,
-     "value": "Ist 54,5 · Prognose 54,8",
-     "detail": "Abweichung −0,3 · ISM Services PMI vom 04.11.2026",
-     "date": "2026-11-04",
-     "period": "Okt 2026",
+     "value": "Ist 55,8 · Prognose 54,5",
+     "detail": "Abweichung +1,3 · ISM Services PMI vom 03.12.2026",
+     "date": "2026-12-03",
+     "period": "Nov 2026",
      "source": "Prognosen",
      "metrics": {
-      "z": -0.225,
+      "z": 0.974,
       "surprise": [
-       -0.3
+       1.3
       ],
       "actual": [
-       54.5
+       55.8
       ],
       "forecast": [
-       54.8
+       54.5
       ]
      }
     },
@@ -5599,15 +5599,6 @@
  },
  "upcoming": [
   {
-   "key": "ism_svc",
-   "label": "Einkaufsmanager Dienstleistung (ISM)",
-   "title": "ISM Services PMI",
-   "when": "2026-12-03T16:00+01:00",
-   "when_label": "Do 03.12. 16:00",
-   "forecast": "54,5",
-   "previous": "54,5"
-  },
-  {
    "key": "jobs",
    "label": "Neue Stellen (NFP)",
    "title": "Non Farm Payrolls",
@@ -5655,15 +5646,15 @@
  ],
  "crowd": {
   "configured": true,
-  "time": "2026-12-03 15:39"
+  "time": "2026-12-03 16:19"
  },
  "sources": [
   {
    "name": "Wirtschaftskalender (Prognosen)",
    "ok": true,
    "source": "TradingView",
-   "rows": 1040,
-   "last": "2026-12-01",
+   "rows": 1041,
+   "last": "2026-12-03",
    "stale": false,
    "error": ""
   },
@@ -5906,7 +5897,7 @@
   {
    "name": "Gegenprobe TradingView",
    "status": "ok",
-   "message": "Kurse sowie 50- und 200-Tage-Linien stimmen mit TradingView überein (Kursabweichung: Gold 0,03 %, Silber 0,06 %, Dollar-Index 0,01 %, S&P 500 0,05 %, Nasdaq 100 0,00 %)",
+   "message": "Kurse sowie 50- und 200-Tage-Linien stimmen mit TradingView überein (Kursabweichung: Gold 0,04 %, Silber 0,04 %, Dollar-Index 0,01 %, S&P 500 0,08 %, Nasdaq 100 0,17 %)",
    "fixed": false
   },
   {
@@ -5940,21 +5931,21 @@
    "fixed": false
   },
   {
-   "name": "Verlauf",
-   "status": "ok",
-   "message": "Verlauf vollständig, keine Dubletten",
+   "name": "Sprünge im Verlauf",
+   "status": "info",
+   "message": "Große Veränderung zum letzten Stand: Dollar-Index +8 (geändert: crowd, season, ism_svc, rates, realrates)",
    "fixed": false
   },
   {
    "name": "Retail-Sentiment",
    "status": "ok",
-   "message": "Myfxbook-Daten vom 03.12.2026, 15:39 Uhr",
+   "message": "Myfxbook-Daten vom 03.12.2026, 16:19 Uhr",
    "fixed": false
   }
  ],
  "check_summary": {
-  "ok": 13,
-  "info": 1,
+  "ok": 12,
+  "info": 2,
   "warn": 0,
   "error": 0,
   "total": 14,
