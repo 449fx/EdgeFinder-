@@ -16,8 +16,13 @@ URLS = [
     ("CFTC API", "https://publicreporting.cftc.gov/resource/6dca-aqww.json?$limit=1", False),
     ("Yahoo", "https://query1.finance.yahoo.com/v8/finance/chart/GC=F?range=5d&interval=1d", False),
     ("Myfxbook", "https://www.myfxbook.com/api/get-community-outlook.json?session=test", False),
-    ("FF Woche", "https://nfs.faireconomy.media/ff_calendar_thisweek.json", False),
-    ("Nasdaq Kal.", "https://api.nasdaq.com/api/calendar/economicevents?date=2026-11-06", True),
+    ("Yahoo XAUUSD=X", "https://query1.finance.yahoo.com/v8/finance/chart/XAUUSD%3DX?range=1y&interval=1d", False),
+    ("Yahoo XAGUSD=X", "https://query1.finance.yahoo.com/v8/finance/chart/XAGUSD%3DX?range=1y&interval=1d", False),
+    ("Yahoo XAU=X", "https://query1.finance.yahoo.com/v8/finance/chart/XAU%3DX?range=1y&interval=1d", False),
+    ("Swissquote XAU", "https://forex-data-feed.swissquote.com/public-quotes/bboquotes/instrument/XAU/USD", False),
+    ("Swissquote XAG", "https://forex-data-feed.swissquote.com/public-quotes/bboquotes/instrument/XAG/USD", False),
+    ("goldprice.org", "https://data-asg.goldprice.org/dbXRates/USD", False),
+    ("Stooq XAUUSD", "https://stooq.com/q/d/l/?s=xauusd&i=d", True),
 ]
 
 TV_URL = "https://economic-calendar.tradingview.com/events"
@@ -69,6 +74,14 @@ def main() -> None:
         try:
             r = _get(url, imp=imp)
             head = scrub(r.text[:160].replace("\n", " "))
+            if name.startswith("Yahoo X") and r.status_code == 200:
+                try:
+                    res = r.json()["chart"]["result"][0]
+                    q = res["indicators"]["quote"][0]["close"]
+                    head = (f"{len(res.get('timestamp') or [])} Tage, letzter {q[-1]}, "
+                            f"meta={res['meta'].get('instrumentType')}/{res['meta'].get('exchangeName')}")
+                except Exception as exc:  # noqa: BLE001
+                    head = f"kein Verlauf: {exc} {head[:80]}"
             print(f"{name:<16} HTTP {r.status_code}  {time.monotonic() - t0:5.1f}s  {head}", flush=True)
             if name == "FF Woche" and r.status_code == 200:
                 ev = [e for e in r.json() if e.get("country") == "USD"][:3]
@@ -76,7 +89,6 @@ def main() -> None:
         except Exception as exc:  # noqa: BLE001
             print(f"{name:<16} FEHLER {time.monotonic() - t0:5.1f}s  "
                   f"{scrub(type(exc).__name__ + ': ' + str(exc))[:140]}", flush=True)
-    probe_tradingview()
 
 
 if __name__ == "__main__":
