@@ -17,6 +17,13 @@ von **Very bearish** bis **Very bullish**.
 - Ergebnis: `docs/index.html` (Dashboard), `docs/data/latest.json` (aktueller Stand)
   und `docs/data/history.csv` (Verlauf).
 
+## Einrichtung (einmalig)
+
+1. **Webseite:** Settings → Pages → Branch `main`, Ordner `/docs` → Save.
+2. **FRED-Schlüssel:** kostenlos unter https://fredaccount.stlouisfed.org/apikeys anfordern,
+   dann Settings → Secrets and variables → Actions → *New repository secret*,
+   Name `FRED_API_KEY`. Ohne Schlüssel blockiert FRED die Abrufe von GitHubs Servern.
+
 ## Anpassen
 
 Märkte, Faktoren und Schwellenwerte stehen in `edgefinder/config.py`.
