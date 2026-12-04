@@ -43,6 +43,23 @@ def test_cot_long_and_rising():
     assert factors.cot_factor(df.rename(columns={"long": "short", "short": "long"})).score == -2
 
 
+def test_cot_twice_weekly_keeps_52_weeks_and_2_weeks():
+    # CFTC: ab Ende 2026 zwei Berichte pro Woche (Stichtage Montag und Mittwoch).
+    # Der COT-Index muss trotzdem 52 Wochen abdecken und die Veränderung 2 Wochen.
+    mondays = pd.date_range("2025-01-06", periods=60, freq="W-MON")
+    days = mondays.append(mondays + pd.Timedelta(days=2)).sort_values()
+    weeks_back = (days[-1] - days).days.to_numpy() / 7
+    net = np.full(len(days), 100_000.0)
+    net[(weeks_back > 30) & (weeks_back < 40)] = 300_000.0   # Hoch vor 30-40 Wochen
+    net[(weeks_back > 0) & (weeks_back < 1.5)] = 140_000.0   # letzte anderthalb Wochen
+    net[-1] = 150_000.0                                       # vor genau 2 Wochen: 100.000
+    df = pd.DataFrame({"long": 500_000 + net / 2, "short": 500_000 - net / 2,
+                       "oi": np.full(len(days), 1_000_000.0)}, index=days)
+    f = factors.cot_factor(df)
+    assert f.metrics["cot_index"] == 25.0          # (150 - 100) / (300 - 100)
+    assert f.metrics["change_2w_oi"] == 0.05       # 50.000 / 1.000.000 Open Interest
+
+
 def test_macro_jobs_surprise_and_unemployment_inverted():
     months = pd.date_range("2018-01-01", periods=96, freq="MS")
     rng = np.random.default_rng(1)

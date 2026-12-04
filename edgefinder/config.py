@@ -165,7 +165,9 @@ COT_LOOKBACK_WEEKS = 52     # COT-Index = Lage der Netto-Position in der 52-Woch
 COT_INDEX_HIGH = 65         # >= 65 -> +1
 COT_INDEX_LOW = 35          # <= 35 -> -1
 COT_MOMENTUM = 0.02         # Netto-Veränderung in 2 Wochen >= 2 % des Open Interest -> +/-1
-COT_RELEASE_LAG_DAYS = 3    # Daten vom Dienstag, veröffentlicht Freitag
+COT_RELEASE_LAG_DAYS = 2    # Stichtag bis Veröffentlichung: Dienstag -> Freitag, ab der Umstellung auf
+                            # zweimal pro Woche Montag -> Mittwoch und Mittwoch -> Freitag. Die Rückrechnung
+                            # läuft freitags, dort sind die Dienstagsdaten mit 2 wie mit 3 Tagen enthalten.
 
 # Retail-Sentiment (kontra): viele Privattrader long = bärisch
 CROWD_LONG_STRONG = 75      # >= 75 % long -> -2   (<= 25 % -> +2)

@@ -395,10 +395,20 @@ def _cot_released(df: pd.DataFrame, as_of: pd.Timestamp | None) -> pd.DataFrame:
     return df[df.index + pd.Timedelta(days=config.COT_RELEASE_LAG_DAYS) <= as_of]
 
 
+# Zeitfenster nach Kalenderwochen statt nach Zeilenzahl: Die CFTC will den COT-Bericht bis Ende
+# 2026 zweimal pro Woche veröffentlichen (Stichtage Montag und Mittwoch), dann gibt es zwei Zeilen
+# je Woche. Bei wöchentlichen Daten ergibt sich genau dasselbe wie bisher mit tail(52) / iloc[-3].
 def _range_index(net: pd.Series, weeks: int) -> float:
-    win = net.tail(weeks)
+    # 3 Tage Spielraum: Feiertags-Stichtage (Montag statt Dienstag) verschieben das Fenster nicht
+    win = net[net.index >= net.index[-1] - pd.Timedelta(days=7 * weeks - 3)]
     lo, hi = float(win.min()), float(win.max())
     return 50.0 if hi - lo <= 0 else (float(net.iloc[-1]) - lo) / (hi - lo) * 100.0
+
+
+def _weeks_ago(s: pd.Series, weeks: int) -> float:
+    """Wert des Berichts, dessen Stichtag am nächsten an „letzter Stichtag minus weeks Wochen“ liegt."""
+    target = s.index[-1] - pd.Timedelta(weeks=weeks)
+    return float(s.iloc[s.index.get_indexer([target], method="nearest")[0]])
 
 
 def cot_factor(df: pd.DataFrame | None, as_of: pd.Timestamp | None = None) -> Factor:
@@ -410,11 +420,10 @@ def cot_factor(df: pd.DataFrame | None, as_of: pd.Timestamp | None = None) -> Fa
     if len(df) < 30:
         res.detail = "Zu wenige Daten"
         return res
-    df = df.tail(config.COT_LOOKBACK_WEEKS + 5)
     net = df["long"] - df["short"]
     idx = _range_index(net, config.COT_LOOKBACK_WEEKS)
     oi = float(df["oi"].iloc[-1])
-    d2 = float(net.iloc[-1] - net.iloc[-3])
+    d2 = float(net.iloc[-1]) - _weeks_ago(net, 2)
     mom = d2 / oi if oi > 0 else 0.0
     lvl = 1 if idx >= config.COT_INDEX_HIGH else -1 if idx <= config.COT_INDEX_LOW else 0
     m = 1 if mom >= config.COT_MOMENTUM else -1 if mom <= -config.COT_MOMENTUM else 0
@@ -485,7 +494,6 @@ def crowd_factor(asset: dict, data, as_of: pd.Timestamp | None = None) -> Factor
     if len(df) < 30:
         res.detail = "Zu wenige Daten"
         return res
-    df = df.tail(config.COT_LOOKBACK_WEEKS + 5)
     net = df["small_long"] - df["small_short"]
     idx = _range_index(net, config.COT_LOOKBACK_WEEKS)
     s, m = config.CROWD_COT_STRONG, config.CROWD_COT_MILD
