@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T16:00+01:00",
- "generated_label": "04.12.2026, 16:00 Uhr",
+ "generated_at": "2026-12-04T17:02+01:00",
+ "generated_label": "04.12.2026, 17:02 Uhr",
  "thresholds": {
   "very": 10,
   "mild": 4
@@ -22,23 +22,23 @@
  ],
  "bias": {
   "XAUUSD": {
-   "total": -13,
+   "total": -15,
    "label": "Sehr bärisch"
   },
   "XAGUSD": {
-   "total": -13,
+   "total": -15,
    "label": "Sehr bärisch"
   },
   "DXY": {
-   "total": 14,
+   "total": 16,
    "label": "Sehr bullisch"
   },
   "SPX500": {
-   "total": -2,
+   "total": 0,
    "label": "Neutral"
   },
   "NAS100": {
-   "total": -6,
+   "total": -4,
    "label": "Bärisch"
   }
  },
@@ -49,17 +49,17 @@
      "id": "XAUUSD",
      "name": "Gold",
      "ticker": "XAU/USD",
-     "total": -13,
+     "total": -15,
      "label": "Sehr bärisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 3723.8500000000004,
+      "last": 3745.5950000000003,
       "date": "2026-12-04",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAU= + Swissquote",
-      "time": "2026-12-04T15:01:12.417999983+00:00"
+      "time": "2026-12-04T16:02:59.588000059+00:00"
      },
      "price_source": "CNBC XAU= + Swissquote",
      "factors": [
@@ -93,7 +93,7 @@
        "value": "56 % long · 44 % short",
        "detail": "Myfxbook XAUUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-04",
-       "period": "Stand 04.12. 16:00",
+       "period": "Stand 04.12. 17:02",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 56.0
@@ -127,15 +127,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 3.723,85 · SMA50 3.953,65 (fallend) · SMA200 4.332,52",
+       "detail": "Kurs 3.745,60 · SMA50 3.954,08 (fallend) · SMA200 4.332,63",
        "date": "2026-12-04",
        "period": "Stand 04.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 3723.8500000000004,
-        "sma_fast": 3953.64647,
-        "sma_slow": 4332.5217475,
-        "slope": -135.50866799999994
+        "close": 3745.5950000000003,
+        "sma_fast": 3954.08137,
+        "sma_slow": 4332.6304725,
+        "slope": -135.0737680000002
        }
       },
       {
@@ -233,17 +233,17 @@
        "short": "Stimmung",
        "label": "Verbraucherstimmung (Uni Michigan)",
        "kind": "growth",
-       "score": 0,
-       "usd_score": 0,
+       "score": -2,
+       "usd_score": 2,
        "available": true,
-       "value": "Vormonate 0 · Prognose 0",
-       "detail": "51,5 Pkt. (Ø der 3 Monate davor: 49,3 Pkt.) · Ist 51,5 · Prognose 51,5",
-       "date": "2026-11-20",
-       "period": "Nov 2026",
+       "value": "Vormonate +1 · Prognose +2",
+       "detail": "55,7 Pkt. (Ø der 3 Monate davor: 49,2 Pkt.) · Ist 55,7 · Prognose 53,0",
+       "date": "2026-12-04",
+       "period": "Dez 2026",
        "source": "Kombiniert",
        "metrics": {
-        "momentum": 0,
-        "surprise": 0
+        "momentum": 1,
+        "surprise": 2
        }
       },
       {
@@ -342,17 +342,17 @@
      "id": "XAGUSD",
      "name": "Silber",
      "ticker": "XAG/USD",
-     "total": -13,
+     "total": -15,
      "label": "Sehr bärisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 45.2505,
+      "last": 45.6335,
       "date": "2026-12-04",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAG= + Swissquote",
-      "time": "2026-12-04T15:01:13.026000023+00:00"
+      "time": "2026-12-04T16:03:00.526999950+00:00"
      },
      "price_source": "CNBC XAG= + Swissquote",
      "factors": [
@@ -386,7 +386,7 @@
        "value": "58 % long · 42 % short",
        "detail": "Myfxbook XAGUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-04",
-       "period": "Stand 04.12. 16:00",
+       "period": "Stand 04.12. 17:02",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 58.0
@@ -400,15 +400,15 @@
        "score": 0,
        "usd_score": null,
        "available": true,
-       "value": "Ø +1,0 %",
-       "detail": "In 7 von 14 Jahren stieg der Kurs in den 30 Tagen ab heute",
+       "value": "Ø +1,1 %",
+       "detail": "In 6 von 13 Jahren stieg der Kurs in den 30 Tagen ab heute",
        "date": "2026-12-04",
-       "period": "14 Jahre",
+       "period": "13 Jahre",
        "source": "Kurse",
        "metrics": {
-        "mean_pct": 1.026,
-        "hit_rate": 0.5,
-        "years": 14
+        "mean_pct": 1.146,
+        "hit_rate": 0.462,
+        "years": 13
        }
       },
       {
@@ -420,15 +420,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 45,251 · SMA50 52,176 (fallend) · SMA200 65,253",
+       "detail": "Kurs 45,633 · SMA50 52,426 (fallend) · SMA200 65,436",
        "date": "2026-12-04",
        "period": "Stand 04.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 45.2505,
-        "sma_fast": 52.17618,
-        "sma_slow": 65.2533355,
-        "slope": -4.256044000000003
+        "close": 45.6335,
+        "sma_fast": 52.426138,
+        "sma_slow": 65.43588749999999,
+        "slope": -4.248525999999998
        }
       },
       {
@@ -526,17 +526,17 @@
        "short": "Stimmung",
        "label": "Verbraucherstimmung (Uni Michigan)",
        "kind": "growth",
-       "score": 0,
-       "usd_score": 0,
+       "score": -2,
+       "usd_score": 2,
        "available": true,
-       "value": "Vormonate 0 · Prognose 0",
-       "detail": "51,5 Pkt. (Ø der 3 Monate davor: 49,3 Pkt.) · Ist 51,5 · Prognose 51,5",
-       "date": "2026-11-20",
-       "period": "Nov 2026",
+       "value": "Vormonate +1 · Prognose +2",
+       "detail": "55,7 Pkt. (Ø der 3 Monate davor: 49,2 Pkt.) · Ist 55,7 · Prognose 53,0",
+       "date": "2026-12-04",
+       "period": "Dez 2026",
        "source": "Kombiniert",
        "metrics": {
-        "momentum": 0,
-        "surprise": 0
+        "momentum": 1,
+        "surprise": 2
        }
       },
       {
@@ -635,17 +635,17 @@
      "id": "DXY",
      "name": "Dollar-Index",
      "ticker": "DXY",
-     "total": 14,
+     "total": 16,
      "label": "Sehr bullisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 104.8489990234375,
+      "last": 104.8290023803711,
       "date": "2026-12-04",
       "unit": "",
       "kind": "",
       "source": "Yahoo Finance DX-Y.NYB",
-      "time": "2026-12-04T14:51:11+00:00"
+      "time": "2026-12-04T15:52:59+00:00"
      },
      "price_source": "Yahoo Finance DX-Y.NYB",
      "factors": [
@@ -679,10 +679,10 @@
        "value": "22 % long · 78 % short",
        "detail": "USD-Positionierung aus EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF (gewichtet wie der DXY) · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-04",
-       "period": "Stand 04.12. 16:00",
+       "period": "Stand 04.12. 17:02",
        "source": "Myfxbook",
        "metrics": {
-        "long_pct": 21.9
+        "long_pct": 22.1
        }
       },
       {
@@ -713,15 +713,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs über SMA200",
-       "detail": "Kurs 104,849 · SMA50 102,613 (steigend) · SMA200 100,333",
+       "detail": "Kurs 104,829 · SMA50 102,613 (steigend) · SMA200 100,333",
        "date": "2026-12-04",
        "period": "Stand 04.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 104.8489990234375,
-        "sma_fast": 102.61338027954102,
-        "sma_slow": 100.33344520568848,
-        "slope": 0.8211798095703102
+        "close": 104.8290023803711,
+        "sma_fast": 102.61298034667969,
+        "sma_slow": 100.33334522247314,
+        "slope": 0.8207798767089827
        }
       },
       {
@@ -819,17 +819,17 @@
        "short": "Stimmung",
        "label": "Verbraucherstimmung (Uni Michigan)",
        "kind": "growth",
-       "score": 0,
-       "usd_score": 0,
+       "score": 2,
+       "usd_score": 2,
        "available": true,
-       "value": "Vormonate 0 · Prognose 0",
-       "detail": "51,5 Pkt. (Ø der 3 Monate davor: 49,3 Pkt.) · Ist 51,5 · Prognose 51,5",
-       "date": "2026-11-20",
-       "period": "Nov 2026",
+       "value": "Vormonate +1 · Prognose +2",
+       "detail": "55,7 Pkt. (Ø der 3 Monate davor: 49,2 Pkt.) · Ist 55,7 · Prognose 53,0",
+       "date": "2026-12-04",
+       "period": "Dez 2026",
        "source": "Kombiniert",
        "metrics": {
-        "momentum": 0,
-        "surprise": 0
+        "momentum": 1,
+        "surprise": 2
        }
       },
       {
@@ -928,17 +928,17 @@
      "id": "SPX500",
      "name": "S&P 500",
      "ticker": "SPX",
-     "total": -2,
+     "total": 0,
      "label": "Neutral",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 7334.7001953125,
+      "last": 7315.58984375,
       "date": "2026-12-04",
       "unit": "USD",
       "kind": "Kassa",
       "source": "Yahoo Finance ^GSPC",
-      "time": "2026-12-04T15:01:13+00:00"
+      "time": "2026-12-04T16:02:59+00:00"
      },
      "price_source": "Yahoo Finance ^GSPC",
      "factors": [
@@ -1007,15 +1007,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 7.334,70 · SMA50 7.561,74 (fallend) · SMA200 7.367,45",
+       "detail": "Kurs 7.315,59 · SMA50 7.561,36 (fallend) · SMA200 7.367,35",
        "date": "2026-12-04",
        "period": "Stand 04.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 7334.7001953125,
-        "sma_fast": 7561.73880859375,
-        "sma_slow": 7367.448562011718,
-        "slope": -78.44939453124971
+        "close": 7315.58984375,
+        "sma_fast": 7561.3566015625,
+        "sma_slow": 7367.353010253906,
+        "slope": -78.8316015624996
        }
       },
       {
@@ -1113,17 +1113,17 @@
        "short": "Stimmung",
        "label": "Verbraucherstimmung (Uni Michigan)",
        "kind": "growth",
-       "score": 0,
-       "usd_score": 0,
+       "score": 2,
+       "usd_score": 2,
        "available": true,
-       "value": "Vormonate 0 · Prognose 0",
-       "detail": "51,5 Pkt. (Ø der 3 Monate davor: 49,3 Pkt.) · Ist 51,5 · Prognose 51,5",
-       "date": "2026-11-20",
-       "period": "Nov 2026",
+       "value": "Vormonate +1 · Prognose +2",
+       "detail": "55,7 Pkt. (Ø der 3 Monate davor: 49,2 Pkt.) · Ist 55,7 · Prognose 53,0",
+       "date": "2026-12-04",
+       "period": "Dez 2026",
        "source": "Kombiniert",
        "metrics": {
-        "momentum": 0,
-        "surprise": 0
+        "momentum": 1,
+        "surprise": 2
        }
       },
       {
@@ -1222,17 +1222,17 @@
      "id": "NAS100",
      "name": "Nasdaq 100",
      "ticker": "NDX",
-     "total": -6,
+     "total": -4,
      "label": "Bärisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 27030.078125,
+      "last": 26931.685546875,
       "date": "2026-12-04",
       "unit": "USD",
       "kind": "Kassa",
       "source": "Yahoo Finance ^NDX",
-      "time": "2026-12-04T15:01:13+00:00"
+      "time": "2026-12-04T16:02:58+00:00"
      },
      "price_source": "Yahoo Finance ^NDX",
      "factors": [
@@ -1301,15 +1301,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 27.030,08 · SMA50 28.705,59 (fallend) · SMA200 28.162,50",
+       "detail": "Kurs 26.931,69 · SMA50 28.703,62 (fallend) · SMA200 28.162,01",
        "date": "2026-12-04",
        "period": "Stand 04.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 27030.078125,
-        "sma_fast": 28705.5869921875,
-        "sma_slow": 28162.502607421877,
-        "slope": -605.4635937500025
+        "close": 26931.685546875,
+        "sma_fast": 28703.619140625,
+        "sma_slow": 28162.01064453125,
+        "slope": -607.4314453125007
        }
       },
       {
@@ -1407,17 +1407,17 @@
        "short": "Stimmung",
        "label": "Verbraucherstimmung (Uni Michigan)",
        "kind": "growth",
-       "score": 0,
-       "usd_score": 0,
+       "score": 2,
+       "usd_score": 2,
        "available": true,
-       "value": "Vormonate 0 · Prognose 0",
-       "detail": "51,5 Pkt. (Ø der 3 Monate davor: 49,3 Pkt.) · Ist 51,5 · Prognose 51,5",
-       "date": "2026-11-20",
-       "period": "Nov 2026",
+       "value": "Vormonate +1 · Prognose +2",
+       "detail": "55,7 Pkt. (Ø der 3 Monate davor: 49,2 Pkt.) · Ist 55,7 · Prognose 53,0",
+       "date": "2026-12-04",
+       "period": "Dez 2026",
        "source": "Kombiniert",
        "metrics": {
-        "momentum": 0,
-        "surprise": 0
+        "momentum": 1,
+        "surprise": 2
        }
       },
       {
@@ -1609,17 +1609,17 @@
      "short": "Stimmung",
      "label": "Verbraucherstimmung (Uni Michigan)",
      "kind": "growth",
-     "score": 0,
-     "usd_score": 0,
+     "score": 2,
+     "usd_score": 2,
      "available": true,
-     "value": "Vormonate 0 · Prognose 0",
-     "detail": "51,5 Pkt. (Ø der 3 Monate davor: 49,3 Pkt.) · Ist 51,5 · Prognose 51,5",
-     "date": "2026-11-20",
-     "period": "Nov 2026",
+     "value": "Vormonate +1 · Prognose +2",
+     "detail": "55,7 Pkt. (Ø der 3 Monate davor: 49,2 Pkt.) · Ist 55,7 · Prognose 53,0",
+     "date": "2026-12-04",
+     "period": "Dez 2026",
      "source": "Kombiniert",
      "metrics": {
-      "momentum": 0,
-      "surprise": 0
+      "momentum": 1,
+      "surprise": 2
      }
     },
     {
@@ -1720,17 +1720,17 @@
      "id": "XAUUSD",
      "name": "Gold",
      "ticker": "XAU/USD",
-     "total": -13,
+     "total": -14,
      "label": "Sehr bärisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 3723.8500000000004,
+      "last": 3745.5950000000003,
       "date": "2026-12-04",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAU= + Swissquote",
-      "time": "2026-12-04T15:01:12.417999983+00:00"
+      "time": "2026-12-04T16:02:59.588000059+00:00"
      },
      "price_source": "CNBC XAU= + Swissquote",
      "factors": [
@@ -1764,7 +1764,7 @@
        "value": "56 % long · 44 % short",
        "detail": "Myfxbook XAUUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-04",
-       "period": "Stand 04.12. 16:00",
+       "period": "Stand 04.12. 17:02",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 56.0
@@ -1798,15 +1798,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 3.723,85 · SMA50 3.953,65 (fallend) · SMA200 4.332,52",
+       "detail": "Kurs 3.745,60 · SMA50 3.954,08 (fallend) · SMA200 4.332,63",
        "date": "2026-12-04",
        "period": "Stand 04.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 3723.8500000000004,
-        "sma_fast": 3953.64647,
-        "sma_slow": 4332.5217475,
-        "slope": -135.50866799999994
+        "close": 3745.5950000000003,
+        "sma_fast": 3954.08137,
+        "sma_slow": 4332.6304725,
+        "slope": -135.0737680000002
        }
       },
       {
@@ -1914,18 +1914,18 @@
        "short": "Stimmung",
        "label": "Verbraucherstimmung (Uni Michigan)",
        "kind": "growth",
-       "score": 0,
-       "usd_score": 0,
+       "score": -1,
+       "usd_score": 1,
        "available": true,
-       "value": "51,5 Pkt.",
-       "detail": "Ø der 3 Monate davor: 49,3 Pkt.",
-       "date": "2026-11-01",
-       "period": "Nov 2026",
+       "value": "55,7 Pkt.",
+       "detail": "Ø der 3 Monate davor: 49,2 Pkt.",
+       "date": "2026-12-01",
+       "period": "Dez 2026",
        "source": "Kalender (TradingView)",
        "metrics": {
-        "latest": 51.5,
-        "base": 49.26666666666667,
-        "z": 0.34,
+        "latest": 55.7,
+        "base": 49.199999999999996,
+        "z": 0.993,
         "estimated": false
        }
       },
@@ -2031,17 +2031,17 @@
      "id": "XAGUSD",
      "name": "Silber",
      "ticker": "XAG/USD",
-     "total": -13,
+     "total": -14,
      "label": "Sehr bärisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 45.2505,
+      "last": 45.6335,
       "date": "2026-12-04",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAG= + Swissquote",
-      "time": "2026-12-04T15:01:13.026000023+00:00"
+      "time": "2026-12-04T16:03:00.526999950+00:00"
      },
      "price_source": "CNBC XAG= + Swissquote",
      "factors": [
@@ -2075,7 +2075,7 @@
        "value": "58 % long · 42 % short",
        "detail": "Myfxbook XAGUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-04",
-       "period": "Stand 04.12. 16:00",
+       "period": "Stand 04.12. 17:02",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 58.0
@@ -2089,15 +2089,15 @@
        "score": 0,
        "usd_score": null,
        "available": true,
-       "value": "Ø +1,0 %",
-       "detail": "In 7 von 14 Jahren stieg der Kurs in den 30 Tagen ab heute",
+       "value": "Ø +1,1 %",
+       "detail": "In 6 von 13 Jahren stieg der Kurs in den 30 Tagen ab heute",
        "date": "2026-12-04",
-       "period": "14 Jahre",
+       "period": "13 Jahre",
        "source": "Kurse",
        "metrics": {
-        "mean_pct": 1.026,
-        "hit_rate": 0.5,
-        "years": 14
+        "mean_pct": 1.146,
+        "hit_rate": 0.462,
+        "years": 13
        }
       },
       {
@@ -2109,15 +2109,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 45,251 · SMA50 52,176 (fallend) · SMA200 65,253",
+       "detail": "Kurs 45,633 · SMA50 52,426 (fallend) · SMA200 65,436",
        "date": "2026-12-04",
        "period": "Stand 04.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 45.2505,
-        "sma_fast": 52.17618,
-        "sma_slow": 65.2533355,
-        "slope": -4.256044000000003
+        "close": 45.6335,
+        "sma_fast": 52.426138,
+        "sma_slow": 65.43588749999999,
+        "slope": -4.248525999999998
        }
       },
       {
@@ -2225,18 +2225,18 @@
        "short": "Stimmung",
        "label": "Verbraucherstimmung (Uni Michigan)",
        "kind": "growth",
-       "score": 0,
-       "usd_score": 0,
+       "score": -1,
+       "usd_score": 1,
        "available": true,
-       "value": "51,5 Pkt.",
-       "detail": "Ø der 3 Monate davor: 49,3 Pkt.",
-       "date": "2026-11-01",
-       "period": "Nov 2026",
+       "value": "55,7 Pkt.",
+       "detail": "Ø der 3 Monate davor: 49,2 Pkt.",
+       "date": "2026-12-01",
+       "period": "Dez 2026",
        "source": "Kalender (TradingView)",
        "metrics": {
-        "latest": 51.5,
-        "base": 49.26666666666667,
-        "z": 0.34,
+        "latest": 55.7,
+        "base": 49.199999999999996,
+        "z": 0.993,
         "estimated": false
        }
       },
@@ -2342,17 +2342,17 @@
      "id": "DXY",
      "name": "Dollar-Index",
      "ticker": "DXY",
-     "total": 14,
+     "total": 15,
      "label": "Sehr bullisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 104.8489990234375,
+      "last": 104.8290023803711,
       "date": "2026-12-04",
       "unit": "",
       "kind": "",
       "source": "Yahoo Finance DX-Y.NYB",
-      "time": "2026-12-04T14:51:11+00:00"
+      "time": "2026-12-04T15:52:59+00:00"
      },
      "price_source": "Yahoo Finance DX-Y.NYB",
      "factors": [
@@ -2386,10 +2386,10 @@
        "value": "22 % long · 78 % short",
        "detail": "USD-Positionierung aus EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF (gewichtet wie der DXY) · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-04",
-       "period": "Stand 04.12. 16:00",
+       "period": "Stand 04.12. 17:02",
        "source": "Myfxbook",
        "metrics": {
-        "long_pct": 21.9
+        "long_pct": 22.1
        }
       },
       {
@@ -2420,15 +2420,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs über SMA200",
-       "detail": "Kurs 104,849 · SMA50 102,613 (steigend) · SMA200 100,333",
+       "detail": "Kurs 104,829 · SMA50 102,613 (steigend) · SMA200 100,333",
        "date": "2026-12-04",
        "period": "Stand 04.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 104.8489990234375,
-        "sma_fast": 102.61338027954102,
-        "sma_slow": 100.33344520568848,
-        "slope": 0.8211798095703102
+        "close": 104.8290023803711,
+        "sma_fast": 102.61298034667969,
+        "sma_slow": 100.33334522247314,
+        "slope": 0.8207798767089827
        }
       },
       {
@@ -2536,18 +2536,18 @@
        "short": "Stimmung",
        "label": "Verbraucherstimmung (Uni Michigan)",
        "kind": "growth",
-       "score": 0,
-       "usd_score": 0,
+       "score": 1,
+       "usd_score": 1,
        "available": true,
-       "value": "51,5 Pkt.",
-       "detail": "Ø der 3 Monate davor: 49,3 Pkt.",
-       "date": "2026-11-01",
-       "period": "Nov 2026",
+       "value": "55,7 Pkt.",
+       "detail": "Ø der 3 Monate davor: 49,2 Pkt.",
+       "date": "2026-12-01",
+       "period": "Dez 2026",
        "source": "Kalender (TradingView)",
        "metrics": {
-        "latest": 51.5,
-        "base": 49.26666666666667,
-        "z": 0.34,
+        "latest": 55.7,
+        "base": 49.199999999999996,
+        "z": 0.993,
         "estimated": false
        }
       },
@@ -2653,17 +2653,17 @@
      "id": "SPX500",
      "name": "S&P 500",
      "ticker": "SPX",
-     "total": -2,
+     "total": -1,
      "label": "Neutral",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 7334.7001953125,
+      "last": 7315.58984375,
       "date": "2026-12-04",
       "unit": "USD",
       "kind": "Kassa",
       "source": "Yahoo Finance ^GSPC",
-      "time": "2026-12-04T15:01:13+00:00"
+      "time": "2026-12-04T16:02:59+00:00"
      },
      "price_source": "Yahoo Finance ^GSPC",
      "factors": [
@@ -2732,15 +2732,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 7.334,70 · SMA50 7.561,74 (fallend) · SMA200 7.367,45",
+       "detail": "Kurs 7.315,59 · SMA50 7.561,36 (fallend) · SMA200 7.367,35",
        "date": "2026-12-04",
        "period": "Stand 04.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 7334.7001953125,
-        "sma_fast": 7561.73880859375,
-        "sma_slow": 7367.448562011718,
-        "slope": -78.44939453124971
+        "close": 7315.58984375,
+        "sma_fast": 7561.3566015625,
+        "sma_slow": 7367.353010253906,
+        "slope": -78.8316015624996
        }
       },
       {
@@ -2848,18 +2848,18 @@
        "short": "Stimmung",
        "label": "Verbraucherstimmung (Uni Michigan)",
        "kind": "growth",
-       "score": 0,
-       "usd_score": 0,
+       "score": 1,
+       "usd_score": 1,
        "available": true,
-       "value": "51,5 Pkt.",
-       "detail": "Ø der 3 Monate davor: 49,3 Pkt.",
-       "date": "2026-11-01",
-       "period": "Nov 2026",
+       "value": "55,7 Pkt.",
+       "detail": "Ø der 3 Monate davor: 49,2 Pkt.",
+       "date": "2026-12-01",
+       "period": "Dez 2026",
        "source": "Kalender (TradingView)",
        "metrics": {
-        "latest": 51.5,
-        "base": 49.26666666666667,
-        "z": 0.34,
+        "latest": 55.7,
+        "base": 49.199999999999996,
+        "z": 0.993,
         "estimated": false
        }
       },
@@ -2965,17 +2965,17 @@
      "id": "NAS100",
      "name": "Nasdaq 100",
      "ticker": "NDX",
-     "total": -6,
+     "total": -5,
      "label": "Bärisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 27030.078125,
+      "last": 26931.685546875,
       "date": "2026-12-04",
       "unit": "USD",
       "kind": "Kassa",
       "source": "Yahoo Finance ^NDX",
-      "time": "2026-12-04T15:01:13+00:00"
+      "time": "2026-12-04T16:02:58+00:00"
      },
      "price_source": "Yahoo Finance ^NDX",
      "factors": [
@@ -3044,15 +3044,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 27.030,08 · SMA50 28.705,59 (fallend) · SMA200 28.162,50",
+       "detail": "Kurs 26.931,69 · SMA50 28.703,62 (fallend) · SMA200 28.162,01",
        "date": "2026-12-04",
        "period": "Stand 04.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 27030.078125,
-        "sma_fast": 28705.5869921875,
-        "sma_slow": 28162.502607421877,
-        "slope": -605.4635937500025
+        "close": 26931.685546875,
+        "sma_fast": 28703.619140625,
+        "sma_slow": 28162.01064453125,
+        "slope": -607.4314453125007
        }
       },
       {
@@ -3160,18 +3160,18 @@
        "short": "Stimmung",
        "label": "Verbraucherstimmung (Uni Michigan)",
        "kind": "growth",
-       "score": 0,
-       "usd_score": 0,
+       "score": 1,
+       "usd_score": 1,
        "available": true,
-       "value": "51,5 Pkt.",
-       "detail": "Ø der 3 Monate davor: 49,3 Pkt.",
-       "date": "2026-11-01",
-       "period": "Nov 2026",
+       "value": "55,7 Pkt.",
+       "detail": "Ø der 3 Monate davor: 49,2 Pkt.",
+       "date": "2026-12-01",
+       "period": "Dez 2026",
        "source": "Kalender (TradingView)",
        "metrics": {
-        "latest": 51.5,
-        "base": 49.26666666666667,
-        "z": 0.34,
+        "latest": 55.7,
+        "base": 49.199999999999996,
+        "z": 0.993,
         "estimated": false
        }
       },
@@ -3380,18 +3380,18 @@
      "short": "Stimmung",
      "label": "Verbraucherstimmung (Uni Michigan)",
      "kind": "growth",
-     "score": 0,
-     "usd_score": 0,
+     "score": 1,
+     "usd_score": 1,
      "available": true,
-     "value": "51,5 Pkt.",
-     "detail": "Ø der 3 Monate davor: 49,3 Pkt.",
-     "date": "2026-11-01",
-     "period": "Nov 2026",
+     "value": "55,7 Pkt.",
+     "detail": "Ø der 3 Monate davor: 49,2 Pkt.",
+     "date": "2026-12-01",
+     "period": "Dez 2026",
      "source": "Kalender (TradingView)",
      "metrics": {
-      "latest": 51.5,
-      "base": 49.26666666666667,
-      "z": 0.34,
+      "latest": 55.7,
+      "base": 49.199999999999996,
+      "z": 0.993,
       "estimated": false
      }
     },
@@ -3499,17 +3499,17 @@
      "id": "XAUUSD",
      "name": "Gold",
      "ticker": "XAU/USD",
-     "total": -12,
+     "total": -14,
      "label": "Sehr bärisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 3723.8500000000004,
+      "last": 3745.5950000000003,
       "date": "2026-12-04",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAU= + Swissquote",
-      "time": "2026-12-04T15:01:12.417999983+00:00"
+      "time": "2026-12-04T16:02:59.588000059+00:00"
      },
      "price_source": "CNBC XAU= + Swissquote",
      "factors": [
@@ -3543,7 +3543,7 @@
        "value": "56 % long · 44 % short",
        "detail": "Myfxbook XAUUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-04",
-       "period": "Stand 04.12. 16:00",
+       "period": "Stand 04.12. 17:02",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 56.0
@@ -3577,15 +3577,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 3.723,85 · SMA50 3.953,65 (fallend) · SMA200 4.332,52",
+       "detail": "Kurs 3.745,60 · SMA50 3.954,08 (fallend) · SMA200 4.332,63",
        "date": "2026-12-04",
        "period": "Stand 04.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 3723.8500000000004,
-        "sma_fast": 3953.64647,
-        "sma_slow": 4332.5217475,
-        "slope": -135.50866799999994
+        "close": 3745.5950000000003,
+        "sma_fast": 3954.08137,
+        "sma_slow": 4332.6304725,
+        "slope": -135.0737680000002
        }
       },
       {
@@ -3723,24 +3723,24 @@
        "short": "Stimmung",
        "label": "Verbraucherstimmung (Uni Michigan)",
        "kind": "growth",
-       "score": 0,
-       "usd_score": 0,
+       "score": -2,
+       "usd_score": 2,
        "available": true,
-       "value": "Ist 51,5 · Prognose 51,5",
-       "detail": "Abweichung +0,0 · Michigan Consumer Sentiment Final vom 20.11.2026",
-       "date": "2026-11-20",
-       "period": "Nov 2026",
+       "value": "Ist 55,7 · Prognose 53,0",
+       "detail": "Abweichung +2,7 · Michigan Consumer Sentiment Prel vom 04.12.2026",
+       "date": "2026-12-04",
+       "period": "Dez 2026",
        "source": "Prognosen",
        "metrics": {
-        "z": 0.0,
+        "z": 1.457,
         "surprise": [
-         0.0
+         2.7
         ],
         "actual": [
-         51.5
+         55.7
         ],
         "forecast": [
-         51.5
+         53.0
         ]
        }
       },
@@ -3864,17 +3864,17 @@
      "id": "XAGUSD",
      "name": "Silber",
      "ticker": "XAG/USD",
-     "total": -12,
+     "total": -14,
      "label": "Sehr bärisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 45.2505,
+      "last": 45.6335,
       "date": "2026-12-04",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAG= + Swissquote",
-      "time": "2026-12-04T15:01:13.026000023+00:00"
+      "time": "2026-12-04T16:03:00.526999950+00:00"
      },
      "price_source": "CNBC XAG= + Swissquote",
      "factors": [
@@ -3908,7 +3908,7 @@
        "value": "58 % long · 42 % short",
        "detail": "Myfxbook XAGUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-04",
-       "period": "Stand 04.12. 16:00",
+       "period": "Stand 04.12. 17:02",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 58.0
@@ -3922,15 +3922,15 @@
        "score": 0,
        "usd_score": null,
        "available": true,
-       "value": "Ø +1,0 %",
-       "detail": "In 7 von 14 Jahren stieg der Kurs in den 30 Tagen ab heute",
+       "value": "Ø +1,1 %",
+       "detail": "In 6 von 13 Jahren stieg der Kurs in den 30 Tagen ab heute",
        "date": "2026-12-04",
-       "period": "14 Jahre",
+       "period": "13 Jahre",
        "source": "Kurse",
        "metrics": {
-        "mean_pct": 1.026,
-        "hit_rate": 0.5,
-        "years": 14
+        "mean_pct": 1.146,
+        "hit_rate": 0.462,
+        "years": 13
        }
       },
       {
@@ -3942,15 +3942,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 45,251 · SMA50 52,176 (fallend) · SMA200 65,253",
+       "detail": "Kurs 45,633 · SMA50 52,426 (fallend) · SMA200 65,436",
        "date": "2026-12-04",
        "period": "Stand 04.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 45.2505,
-        "sma_fast": 52.17618,
-        "sma_slow": 65.2533355,
-        "slope": -4.256044000000003
+        "close": 45.6335,
+        "sma_fast": 52.426138,
+        "sma_slow": 65.43588749999999,
+        "slope": -4.248525999999998
        }
       },
       {
@@ -4088,24 +4088,24 @@
        "short": "Stimmung",
        "label": "Verbraucherstimmung (Uni Michigan)",
        "kind": "growth",
-       "score": 0,
-       "usd_score": 0,
+       "score": -2,
+       "usd_score": 2,
        "available": true,
-       "value": "Ist 51,5 · Prognose 51,5",
-       "detail": "Abweichung +0,0 · Michigan Consumer Sentiment Final vom 20.11.2026",
-       "date": "2026-11-20",
-       "period": "Nov 2026",
+       "value": "Ist 55,7 · Prognose 53,0",
+       "detail": "Abweichung +2,7 · Michigan Consumer Sentiment Prel vom 04.12.2026",
+       "date": "2026-12-04",
+       "period": "Dez 2026",
        "source": "Prognosen",
        "metrics": {
-        "z": 0.0,
+        "z": 1.457,
         "surprise": [
-         0.0
+         2.7
         ],
         "actual": [
-         51.5
+         55.7
         ],
         "forecast": [
-         51.5
+         53.0
         ]
        }
       },
@@ -4229,17 +4229,17 @@
      "id": "DXY",
      "name": "Dollar-Index",
      "ticker": "DXY",
-     "total": 13,
+     "total": 15,
      "label": "Sehr bullisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 104.8489990234375,
+      "last": 104.8290023803711,
       "date": "2026-12-04",
       "unit": "",
       "kind": "",
       "source": "Yahoo Finance DX-Y.NYB",
-      "time": "2026-12-04T14:51:11+00:00"
+      "time": "2026-12-04T15:52:59+00:00"
      },
      "price_source": "Yahoo Finance DX-Y.NYB",
      "factors": [
@@ -4273,10 +4273,10 @@
        "value": "22 % long · 78 % short",
        "detail": "USD-Positionierung aus EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF (gewichtet wie der DXY) · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-04",
-       "period": "Stand 04.12. 16:00",
+       "period": "Stand 04.12. 17:02",
        "source": "Myfxbook",
        "metrics": {
-        "long_pct": 21.9
+        "long_pct": 22.1
        }
       },
       {
@@ -4307,15 +4307,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs über SMA200",
-       "detail": "Kurs 104,849 · SMA50 102,613 (steigend) · SMA200 100,333",
+       "detail": "Kurs 104,829 · SMA50 102,613 (steigend) · SMA200 100,333",
        "date": "2026-12-04",
        "period": "Stand 04.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 104.8489990234375,
-        "sma_fast": 102.61338027954102,
-        "sma_slow": 100.33344520568848,
-        "slope": 0.8211798095703102
+        "close": 104.8290023803711,
+        "sma_fast": 102.61298034667969,
+        "sma_slow": 100.33334522247314,
+        "slope": 0.8207798767089827
        }
       },
       {
@@ -4453,24 +4453,24 @@
        "short": "Stimmung",
        "label": "Verbraucherstimmung (Uni Michigan)",
        "kind": "growth",
-       "score": 0,
-       "usd_score": 0,
+       "score": 2,
+       "usd_score": 2,
        "available": true,
-       "value": "Ist 51,5 · Prognose 51,5",
-       "detail": "Abweichung +0,0 · Michigan Consumer Sentiment Final vom 20.11.2026",
-       "date": "2026-11-20",
-       "period": "Nov 2026",
+       "value": "Ist 55,7 · Prognose 53,0",
+       "detail": "Abweichung +2,7 · Michigan Consumer Sentiment Prel vom 04.12.2026",
+       "date": "2026-12-04",
+       "period": "Dez 2026",
        "source": "Prognosen",
        "metrics": {
-        "z": 0.0,
+        "z": 1.457,
         "surprise": [
-         0.0
+         2.7
         ],
         "actual": [
-         51.5
+         55.7
         ],
         "forecast": [
-         51.5
+         53.0
         ]
        }
       },
@@ -4594,17 +4594,17 @@
      "id": "SPX500",
      "name": "S&P 500",
      "ticker": "SPX",
-     "total": -3,
+     "total": -1,
      "label": "Neutral",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 7334.7001953125,
+      "last": 7315.58984375,
       "date": "2026-12-04",
       "unit": "USD",
       "kind": "Kassa",
       "source": "Yahoo Finance ^GSPC",
-      "time": "2026-12-04T15:01:13+00:00"
+      "time": "2026-12-04T16:02:59+00:00"
      },
      "price_source": "Yahoo Finance ^GSPC",
      "factors": [
@@ -4673,15 +4673,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 7.334,70 · SMA50 7.561,74 (fallend) · SMA200 7.367,45",
+       "detail": "Kurs 7.315,59 · SMA50 7.561,36 (fallend) · SMA200 7.367,35",
        "date": "2026-12-04",
        "period": "Stand 04.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 7334.7001953125,
-        "sma_fast": 7561.73880859375,
-        "sma_slow": 7367.448562011718,
-        "slope": -78.44939453124971
+        "close": 7315.58984375,
+        "sma_fast": 7561.3566015625,
+        "sma_slow": 7367.353010253906,
+        "slope": -78.8316015624996
        }
       },
       {
@@ -4819,24 +4819,24 @@
        "short": "Stimmung",
        "label": "Verbraucherstimmung (Uni Michigan)",
        "kind": "growth",
-       "score": 0,
-       "usd_score": 0,
+       "score": 2,
+       "usd_score": 2,
        "available": true,
-       "value": "Ist 51,5 · Prognose 51,5",
-       "detail": "Abweichung +0,0 · Michigan Consumer Sentiment Final vom 20.11.2026",
-       "date": "2026-11-20",
-       "period": "Nov 2026",
+       "value": "Ist 55,7 · Prognose 53,0",
+       "detail": "Abweichung +2,7 · Michigan Consumer Sentiment Prel vom 04.12.2026",
+       "date": "2026-12-04",
+       "period": "Dez 2026",
        "source": "Prognosen",
        "metrics": {
-        "z": 0.0,
+        "z": 1.457,
         "surprise": [
-         0.0
+         2.7
         ],
         "actual": [
-         51.5
+         55.7
         ],
         "forecast": [
-         51.5
+         53.0
         ]
        }
       },
@@ -4960,17 +4960,17 @@
      "id": "NAS100",
      "name": "Nasdaq 100",
      "ticker": "NDX",
-     "total": -7,
+     "total": -5,
      "label": "Bärisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 27030.078125,
+      "last": 26931.685546875,
       "date": "2026-12-04",
       "unit": "USD",
       "kind": "Kassa",
       "source": "Yahoo Finance ^NDX",
-      "time": "2026-12-04T15:01:13+00:00"
+      "time": "2026-12-04T16:02:58+00:00"
      },
      "price_source": "Yahoo Finance ^NDX",
      "factors": [
@@ -5039,15 +5039,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 27.030,08 · SMA50 28.705,59 (fallend) · SMA200 28.162,50",
+       "detail": "Kurs 26.931,69 · SMA50 28.703,62 (fallend) · SMA200 28.162,01",
        "date": "2026-12-04",
        "period": "Stand 04.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 27030.078125,
-        "sma_fast": 28705.5869921875,
-        "sma_slow": 28162.502607421877,
-        "slope": -605.4635937500025
+        "close": 26931.685546875,
+        "sma_fast": 28703.619140625,
+        "sma_slow": 28162.01064453125,
+        "slope": -607.4314453125007
        }
       },
       {
@@ -5185,24 +5185,24 @@
        "short": "Stimmung",
        "label": "Verbraucherstimmung (Uni Michigan)",
        "kind": "growth",
-       "score": 0,
-       "usd_score": 0,
+       "score": 2,
+       "usd_score": 2,
        "available": true,
-       "value": "Ist 51,5 · Prognose 51,5",
-       "detail": "Abweichung +0,0 · Michigan Consumer Sentiment Final vom 20.11.2026",
-       "date": "2026-11-20",
-       "period": "Nov 2026",
+       "value": "Ist 55,7 · Prognose 53,0",
+       "detail": "Abweichung +2,7 · Michigan Consumer Sentiment Prel vom 04.12.2026",
+       "date": "2026-12-04",
+       "period": "Dez 2026",
        "source": "Prognosen",
        "metrics": {
-        "z": 0.0,
+        "z": 1.457,
         "surprise": [
-         0.0
+         2.7
         ],
         "actual": [
-         51.5
+         55.7
         ],
         "forecast": [
-         51.5
+         53.0
         ]
        }
       },
@@ -5459,24 +5459,24 @@
      "short": "Stimmung",
      "label": "Verbraucherstimmung (Uni Michigan)",
      "kind": "growth",
-     "score": 0,
-     "usd_score": 0,
+     "score": 2,
+     "usd_score": 2,
      "available": true,
-     "value": "Ist 51,5 · Prognose 51,5",
-     "detail": "Abweichung +0,0 · Michigan Consumer Sentiment Final vom 20.11.2026",
-     "date": "2026-11-20",
-     "period": "Nov 2026",
+     "value": "Ist 55,7 · Prognose 53,0",
+     "detail": "Abweichung +2,7 · Michigan Consumer Sentiment Prel vom 04.12.2026",
+     "date": "2026-12-04",
+     "period": "Dez 2026",
      "source": "Prognosen",
      "metrics": {
-      "z": 0.0,
+      "z": 1.457,
       "surprise": [
-       0.0
+       2.7
       ],
       "actual": [
-       51.5
+       55.7
       ],
       "forecast": [
-       51.5
+       53.0
       ]
      }
     },
@@ -5599,15 +5599,6 @@
  },
  "upcoming": [
   {
-   "key": "sentiment",
-   "label": "Verbraucherstimmung (Uni Michigan)",
-   "title": "Michigan Consumer Sentiment Prel",
-   "when": "2026-12-04T16:00+01:00",
-   "when_label": "Fr 04.12. 16:00",
-   "forecast": "53,0",
-   "previous": "51,0"
-  },
-  {
    "key": "inflation",
    "label": "Inflation (Verbraucherpreise CPI)",
    "title": "Inflation Rate YoY",
@@ -5628,14 +5619,14 @@
  ],
  "crowd": {
   "configured": true,
-  "time": "2026-12-04 16:00"
+  "time": "2026-12-04 17:02"
  },
  "sources": [
   {
    "name": "Wirtschaftskalender (Prognosen)",
    "ok": true,
    "source": "TradingView",
-   "rows": 1043,
+   "rows": 1044,
    "last": "2026-12-04",
    "stale": false,
    "error": ""
@@ -5806,7 +5797,7 @@
    "name": "Kurse Silber",
    "ok": true,
    "source": "CNBC XAG= + Swissquote",
-   "rows": 6869,
+   "rows": 6607,
    "last": "2026-12-04",
    "stale": false,
    "error": ""
@@ -5879,7 +5870,7 @@
   {
    "name": "Gegenprobe TradingView",
    "status": "ok",
-   "message": "Kurse sowie 50- und 200-Tage-Linien stimmen mit TradingView überein (Kursabweichung: Gold 0,02 %, Silber 0,07 %, Dollar-Index 0,01 %, S&P 500 0,18 %, Nasdaq 100 0,24 %)",
+   "message": "Kurse sowie 50- und 200-Tage-Linien stimmen mit TradingView überein (Kursabweichung: Gold 0,11 %, Silber 0,04 %, Dollar-Index 0,03 %, S&P 500 0,04 %, Nasdaq 100 0,12 %)",
    "fixed": false
   },
   {
@@ -5921,7 +5912,7 @@
   {
    "name": "Retail-Sentiment",
    "status": "ok",
-   "message": "Myfxbook-Daten vom 04.12.2026, 16:00 Uhr",
+   "message": "Myfxbook-Daten vom 04.12.2026, 17:02 Uhr",
    "fixed": false
   }
  ],
