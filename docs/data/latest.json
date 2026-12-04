@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T13:37+01:00",
- "generated_label": "04.12.2026, 13:37 Uhr",
+ "generated_at": "2026-12-04T14:57+01:00",
+ "generated_label": "04.12.2026, 14:57 Uhr",
  "thresholds": {
   "very": 10,
   "mild": 4
@@ -22,24 +22,24 @@
  ],
  "bias": {
   "XAUUSD": {
-   "total": -16,
+   "total": -13,
    "label": "Sehr bärisch"
   },
   "XAGUSD": {
-   "total": -16,
+   "total": -13,
    "label": "Sehr bärisch"
   },
   "DXY": {
-   "total": 17,
+   "total": 14,
    "label": "Sehr bullisch"
   },
   "SPX500": {
-   "total": 3,
+   "total": 0,
    "label": "Neutral"
   },
   "NAS100": {
-   "total": -3,
-   "label": "Neutral"
+   "total": -6,
+   "label": "Bärisch"
   }
  },
  "variants": {
@@ -49,17 +49,17 @@
      "id": "XAUUSD",
      "name": "Gold",
      "ticker": "XAU/USD",
-     "total": -16,
+     "total": -13,
      "label": "Sehr bärisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 3647.4750000000004,
+      "last": 3714.7200000000003,
       "date": "2026-12-04",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAU= + Swissquote",
-      "time": "2026-12-04T12:37:25.546000004+00:00"
+      "time": "2026-12-04T13:57:18.671999931+00:00"
      },
      "price_source": "CNBC XAU= + Swissquote",
      "factors": [
@@ -90,13 +90,13 @@
        "score": 0,
        "usd_score": null,
        "available": true,
-       "value": "57 % long · 43 % short",
+       "value": "56 % long · 44 % short",
        "detail": "Myfxbook XAUUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-04",
-       "period": "Stand 04.12. 13:37",
+       "period": "Stand 04.12. 14:57",
        "source": "Myfxbook",
        "metrics": {
-        "long_pct": 57.0
+        "long_pct": 56.0
        }
       },
       {
@@ -127,15 +127,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 3.647,48 · SMA50 3.952,12 (fallend) · SMA200 4.332,15",
+       "detail": "Kurs 3.714,72 · SMA50 3.953,46 (fallend) · SMA200 4.332,49",
        "date": "2026-12-04",
        "period": "Stand 04.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 3647.4750000000004,
-        "sma_fast": 3952.11897,
-        "sma_slow": 4332.1518865,
-        "slope": -137.03616799999963
+        "close": 3714.7200000000003,
+        "sma_fast": 3953.46387,
+        "sma_slow": 4332.4881115,
+        "slope": -135.69126799999958
        }
       },
       {
@@ -251,17 +251,17 @@
        "short": "Jobs",
        "label": "Neue Stellen (NFP)",
        "kind": "labor",
-       "score": -2,
-       "usd_score": 2,
+       "score": 2,
+       "usd_score": -2,
        "available": true,
-       "value": "Vormonate +1 · Prognose +2",
-       "detail": "+165 Tsd. (Ø der 3 Monate davor: +79 Tsd.) · Ist 165 Tsd. · Prognose 65 Tsd.",
-       "date": "2026-11-06",
-       "period": "Okt 2026",
+       "value": "Vormonate −2 · Prognose −1",
+       "detail": "−6 Tsd. (Ø der 3 Monate davor: +111 Tsd.) · Ist −6 Tsd. · Prognose 90 Tsd.",
+       "date": "2026-12-04",
+       "period": "Nov 2026",
        "source": "Kombiniert",
        "metrics": {
-        "momentum": 1,
-        "surprise": 2
+        "momentum": -2,
+        "surprise": -1
        }
       },
       {
@@ -269,16 +269,16 @@
        "short": "Arbeitslos.",
        "label": "Arbeitslosenquote",
        "kind": "labor",
-       "score": -1,
-       "usd_score": 1,
+       "score": -2,
+       "usd_score": 2,
        "available": true,
-       "value": "Vormonate 0 · Prognose +1",
-       "detail": "4,1 % (Ø der 3 Monate davor: 4,1 %) · Ist 4,1 % · Prognose 4,2 %",
-       "date": "2026-11-06",
-       "period": "Okt 2026",
+       "value": "Vormonate +2 · Prognose +1",
+       "detail": "4,0 % (Ø der 3 Monate davor: 4,1 %) · Ist 4,0 % · Prognose 4,1 %",
+       "date": "2026-12-04",
+       "period": "Nov 2026",
        "source": "Kombiniert",
        "metrics": {
-        "momentum": 0,
+        "momentum": 2,
         "surprise": 1
        }
       },
@@ -342,17 +342,17 @@
      "id": "XAGUSD",
      "name": "Silber",
      "ticker": "XAG/USD",
-     "total": -16,
+     "total": -13,
      "label": "Sehr bärisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 43.782,
+      "last": 45.322500000000005,
       "date": "2026-12-04",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAG= + Swissquote",
-      "time": "2026-12-04T12:37:26.315999985+00:00"
+      "time": "2026-12-04T13:57:20.081000090+00:00"
      },
      "price_source": "CNBC XAG= + Swissquote",
      "factors": [
@@ -383,13 +383,13 @@
        "score": 0,
        "usd_score": null,
        "available": true,
-       "value": "58 % long · 42 % short",
+       "value": "59 % long · 41 % short",
        "detail": "Myfxbook XAGUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-04",
-       "period": "Stand 04.12. 13:37",
+       "period": "Stand 04.12. 14:57",
        "source": "Myfxbook",
        "metrics": {
-        "long_pct": 58.0
+        "long_pct": 59.0
        }
       },
       {
@@ -400,15 +400,15 @@
        "score": 0,
        "usd_score": null,
        "available": true,
-       "value": "Ø +1,0 %",
-       "detail": "In 7 von 14 Jahren stieg der Kurs in den 30 Tagen ab heute",
+       "value": "Ø +1,1 %",
+       "detail": "In 6 von 13 Jahren stieg der Kurs in den 30 Tagen ab heute",
        "date": "2026-12-04",
-       "period": "14 Jahre",
+       "period": "13 Jahre",
        "source": "Kurse",
        "metrics": {
-        "mean_pct": 1.026,
-        "hit_rate": 0.5,
-        "years": 14
+        "mean_pct": 1.146,
+        "hit_rate": 0.462,
+        "years": 13
        }
       },
       {
@@ -420,15 +420,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 43,782 · SMA50 52,147 (fallend) · SMA200 65,246",
+       "detail": "Kurs 45,323 · SMA50 52,178 (fallend) · SMA200 65,380",
        "date": "2026-12-04",
        "period": "Stand 04.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 43.782,
-        "sma_fast": 52.14681,
-        "sma_slow": 65.245993,
-        "slope": -4.285414000000003
+        "close": 45.322500000000005,
+        "sma_fast": 52.177620000000005,
+        "sma_slow": 65.3802665,
+        "slope": -4.28078
        }
       },
       {
@@ -544,17 +544,17 @@
        "short": "Jobs",
        "label": "Neue Stellen (NFP)",
        "kind": "labor",
-       "score": -2,
-       "usd_score": 2,
+       "score": 2,
+       "usd_score": -2,
        "available": true,
-       "value": "Vormonate +1 · Prognose +2",
-       "detail": "+165 Tsd. (Ø der 3 Monate davor: +79 Tsd.) · Ist 165 Tsd. · Prognose 65 Tsd.",
-       "date": "2026-11-06",
-       "period": "Okt 2026",
+       "value": "Vormonate −2 · Prognose −1",
+       "detail": "−6 Tsd. (Ø der 3 Monate davor: +111 Tsd.) · Ist −6 Tsd. · Prognose 90 Tsd.",
+       "date": "2026-12-04",
+       "period": "Nov 2026",
        "source": "Kombiniert",
        "metrics": {
-        "momentum": 1,
-        "surprise": 2
+        "momentum": -2,
+        "surprise": -1
        }
       },
       {
@@ -562,16 +562,16 @@
        "short": "Arbeitslos.",
        "label": "Arbeitslosenquote",
        "kind": "labor",
-       "score": -1,
-       "usd_score": 1,
+       "score": -2,
+       "usd_score": 2,
        "available": true,
-       "value": "Vormonate 0 · Prognose +1",
-       "detail": "4,1 % (Ø der 3 Monate davor: 4,1 %) · Ist 4,1 % · Prognose 4,2 %",
-       "date": "2026-11-06",
-       "period": "Okt 2026",
+       "value": "Vormonate +2 · Prognose +1",
+       "detail": "4,0 % (Ø der 3 Monate davor: 4,1 %) · Ist 4,0 % · Prognose 4,1 %",
+       "date": "2026-12-04",
+       "period": "Nov 2026",
        "source": "Kombiniert",
        "metrics": {
-        "momentum": 0,
+        "momentum": 2,
         "surprise": 1
        }
       },
@@ -635,17 +635,17 @@
      "id": "DXY",
      "name": "Dollar-Index",
      "ticker": "DXY",
-     "total": 17,
+     "total": 14,
      "label": "Sehr bullisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 105.1969985961914,
+      "last": 104.7969970703125,
       "date": "2026-12-04",
       "unit": "",
       "kind": "",
       "source": "Yahoo Finance DX-Y.NYB",
-      "time": "2026-12-04T12:27:25+00:00"
+      "time": "2026-12-04T13:47:18+00:00"
      },
      "price_source": "Yahoo Finance DX-Y.NYB",
      "factors": [
@@ -679,10 +679,10 @@
        "value": "22 % long · 78 % short",
        "detail": "USD-Positionierung aus EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF (gewichtet wie der DXY) · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-04",
-       "period": "Stand 04.12. 13:37",
+       "period": "Stand 04.12. 14:57",
        "source": "Myfxbook",
        "metrics": {
-        "long_pct": 21.5
+        "long_pct": 21.8
        }
       },
       {
@@ -713,15 +713,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs über SMA200",
-       "detail": "Kurs 105,197 · SMA50 102,620 (steigend) · SMA200 100,335",
+       "detail": "Kurs 104,797 · SMA50 102,612 (steigend) · SMA200 100,333",
        "date": "2026-12-04",
        "period": "Stand 04.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 105.1969985961914,
-        "sma_fast": 102.6203402709961,
-        "sma_slow": 100.33518520355224,
-        "slope": 0.8281398010253866
+        "close": 104.7969970703125,
+        "sma_fast": 102.61234024047852,
+        "sma_slow": 100.33318519592285,
+        "slope": 0.820139770507808
        }
       },
       {
@@ -837,17 +837,17 @@
        "short": "Jobs",
        "label": "Neue Stellen (NFP)",
        "kind": "labor",
-       "score": 2,
-       "usd_score": 2,
+       "score": -2,
+       "usd_score": -2,
        "available": true,
-       "value": "Vormonate +1 · Prognose +2",
-       "detail": "+165 Tsd. (Ø der 3 Monate davor: +79 Tsd.) · Ist 165 Tsd. · Prognose 65 Tsd.",
-       "date": "2026-11-06",
-       "period": "Okt 2026",
+       "value": "Vormonate −2 · Prognose −1",
+       "detail": "−6 Tsd. (Ø der 3 Monate davor: +111 Tsd.) · Ist −6 Tsd. · Prognose 90 Tsd.",
+       "date": "2026-12-04",
+       "period": "Nov 2026",
        "source": "Kombiniert",
        "metrics": {
-        "momentum": 1,
-        "surprise": 2
+        "momentum": -2,
+        "surprise": -1
        }
       },
       {
@@ -855,16 +855,16 @@
        "short": "Arbeitslos.",
        "label": "Arbeitslosenquote",
        "kind": "labor",
-       "score": 1,
-       "usd_score": 1,
+       "score": 2,
+       "usd_score": 2,
        "available": true,
-       "value": "Vormonate 0 · Prognose +1",
-       "detail": "4,1 % (Ø der 3 Monate davor: 4,1 %) · Ist 4,1 % · Prognose 4,2 %",
-       "date": "2026-11-06",
-       "period": "Okt 2026",
+       "value": "Vormonate +2 · Prognose +1",
+       "detail": "4,0 % (Ø der 3 Monate davor: 4,1 %) · Ist 4,0 % · Prognose 4,1 %",
+       "date": "2026-12-04",
+       "period": "Nov 2026",
        "source": "Kombiniert",
        "metrics": {
-        "momentum": 0,
+        "momentum": 2,
         "surprise": 1
        }
       },
@@ -928,7 +928,7 @@
      "id": "SPX500",
      "name": "S&P 500",
      "ticker": "SPX",
-     "total": 3,
+     "total": 0,
      "label": "Neutral",
      "n_factors": 15,
      "max_abs": 30,
@@ -1131,17 +1131,17 @@
        "short": "Jobs",
        "label": "Neue Stellen (NFP)",
        "kind": "labor",
-       "score": 2,
-       "usd_score": 2,
+       "score": -2,
+       "usd_score": -2,
        "available": true,
-       "value": "Vormonate +1 · Prognose +2",
-       "detail": "+165 Tsd. (Ø der 3 Monate davor: +79 Tsd.) · Ist 165 Tsd. · Prognose 65 Tsd.",
-       "date": "2026-11-06",
-       "period": "Okt 2026",
+       "value": "Vormonate −2 · Prognose −1",
+       "detail": "−6 Tsd. (Ø der 3 Monate davor: +111 Tsd.) · Ist −6 Tsd. · Prognose 90 Tsd.",
+       "date": "2026-12-04",
+       "period": "Nov 2026",
        "source": "Kombiniert",
        "metrics": {
-        "momentum": 1,
-        "surprise": 2
+        "momentum": -2,
+        "surprise": -1
        }
       },
       {
@@ -1149,16 +1149,16 @@
        "short": "Arbeitslos.",
        "label": "Arbeitslosenquote",
        "kind": "labor",
-       "score": 1,
-       "usd_score": 1,
+       "score": 2,
+       "usd_score": 2,
        "available": true,
-       "value": "Vormonate 0 · Prognose +1",
-       "detail": "4,1 % (Ø der 3 Monate davor: 4,1 %) · Ist 4,1 % · Prognose 4,2 %",
-       "date": "2026-11-06",
-       "period": "Okt 2026",
+       "value": "Vormonate +2 · Prognose +1",
+       "detail": "4,0 % (Ø der 3 Monate davor: 4,1 %) · Ist 4,0 % · Prognose 4,1 %",
+       "date": "2026-12-04",
+       "period": "Nov 2026",
        "source": "Kombiniert",
        "metrics": {
-        "momentum": 0,
+        "momentum": 2,
         "surprise": 1
        }
       },
@@ -1222,8 +1222,8 @@
      "id": "NAS100",
      "name": "Nasdaq 100",
      "ticker": "NDX",
-     "total": -3,
-     "label": "Neutral",
+     "total": -6,
+     "label": "Bärisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
@@ -1425,17 +1425,17 @@
        "short": "Jobs",
        "label": "Neue Stellen (NFP)",
        "kind": "labor",
-       "score": 2,
-       "usd_score": 2,
+       "score": -2,
+       "usd_score": -2,
        "available": true,
-       "value": "Vormonate +1 · Prognose +2",
-       "detail": "+165 Tsd. (Ø der 3 Monate davor: +79 Tsd.) · Ist 165 Tsd. · Prognose 65 Tsd.",
-       "date": "2026-11-06",
-       "period": "Okt 2026",
+       "value": "Vormonate −2 · Prognose −1",
+       "detail": "−6 Tsd. (Ø der 3 Monate davor: +111 Tsd.) · Ist −6 Tsd. · Prognose 90 Tsd.",
+       "date": "2026-12-04",
+       "period": "Nov 2026",
        "source": "Kombiniert",
        "metrics": {
-        "momentum": 1,
-        "surprise": 2
+        "momentum": -2,
+        "surprise": -1
        }
       },
       {
@@ -1443,16 +1443,16 @@
        "short": "Arbeitslos.",
        "label": "Arbeitslosenquote",
        "kind": "labor",
-       "score": 1,
-       "usd_score": 1,
+       "score": 2,
+       "usd_score": 2,
        "available": true,
-       "value": "Vormonate 0 · Prognose +1",
-       "detail": "4,1 % (Ø der 3 Monate davor: 4,1 %) · Ist 4,1 % · Prognose 4,2 %",
-       "date": "2026-11-06",
-       "period": "Okt 2026",
+       "value": "Vormonate +2 · Prognose +1",
+       "detail": "4,0 % (Ø der 3 Monate davor: 4,1 %) · Ist 4,0 % · Prognose 4,1 %",
+       "date": "2026-12-04",
+       "period": "Nov 2026",
        "source": "Kombiniert",
        "metrics": {
-        "momentum": 0,
+        "momentum": 2,
         "surprise": 1
        }
       },
@@ -1627,17 +1627,17 @@
      "short": "Jobs",
      "label": "Neue Stellen (NFP)",
      "kind": "labor",
-     "score": 2,
-     "usd_score": 2,
+     "score": -2,
+     "usd_score": -2,
      "available": true,
-     "value": "Vormonate +1 · Prognose +2",
-     "detail": "+165 Tsd. (Ø der 3 Monate davor: +79 Tsd.) · Ist 165 Tsd. · Prognose 65 Tsd.",
-     "date": "2026-11-06",
-     "period": "Okt 2026",
+     "value": "Vormonate −2 · Prognose −1",
+     "detail": "−6 Tsd. (Ø der 3 Monate davor: +111 Tsd.) · Ist −6 Tsd. · Prognose 90 Tsd.",
+     "date": "2026-12-04",
+     "period": "Nov 2026",
      "source": "Kombiniert",
      "metrics": {
-      "momentum": 1,
-      "surprise": 2
+      "momentum": -2,
+      "surprise": -1
      }
     },
     {
@@ -1645,16 +1645,16 @@
      "short": "Arbeitslos.",
      "label": "Arbeitslosenquote",
      "kind": "labor",
-     "score": 1,
-     "usd_score": 1,
+     "score": 2,
+     "usd_score": 2,
      "available": true,
-     "value": "Vormonate 0 · Prognose +1",
-     "detail": "4,1 % (Ø der 3 Monate davor: 4,1 %) · Ist 4,1 % · Prognose 4,2 %",
-     "date": "2026-11-06",
-     "period": "Okt 2026",
+     "value": "Vormonate +2 · Prognose +1",
+     "detail": "4,0 % (Ø der 3 Monate davor: 4,1 %) · Ist 4,0 % · Prognose 4,1 %",
+     "date": "2026-12-04",
+     "period": "Nov 2026",
      "source": "Kombiniert",
      "metrics": {
-      "momentum": 0,
+      "momentum": 2,
       "surprise": 1
      }
     },
@@ -1720,17 +1720,17 @@
      "id": "XAUUSD",
      "name": "Gold",
      "ticker": "XAU/USD",
-     "total": -14,
+     "total": -13,
      "label": "Sehr bärisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 3647.4750000000004,
+      "last": 3714.7200000000003,
       "date": "2026-12-04",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAU= + Swissquote",
-      "time": "2026-12-04T12:37:25.546000004+00:00"
+      "time": "2026-12-04T13:57:18.671999931+00:00"
      },
      "price_source": "CNBC XAU= + Swissquote",
      "factors": [
@@ -1761,13 +1761,13 @@
        "score": 0,
        "usd_score": null,
        "available": true,
-       "value": "57 % long · 43 % short",
+       "value": "56 % long · 44 % short",
        "detail": "Myfxbook XAUUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-04",
-       "period": "Stand 04.12. 13:37",
+       "period": "Stand 04.12. 14:57",
        "source": "Myfxbook",
        "metrics": {
-        "long_pct": 57.0
+        "long_pct": 56.0
        }
       },
       {
@@ -1798,15 +1798,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 3.647,48 · SMA50 3.952,12 (fallend) · SMA200 4.332,15",
+       "detail": "Kurs 3.714,72 · SMA50 3.953,46 (fallend) · SMA200 4.332,49",
        "date": "2026-12-04",
        "period": "Stand 04.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 3647.4750000000004,
-        "sma_fast": 3952.11897,
-        "sma_slow": 4332.1518865,
-        "slope": -137.03616799999963
+        "close": 3714.7200000000003,
+        "sma_fast": 3953.46387,
+        "sma_slow": 4332.4881115,
+        "slope": -135.69126799999958
        }
       },
       {
@@ -1934,18 +1934,18 @@
        "short": "Jobs",
        "label": "Neue Stellen (NFP)",
        "kind": "labor",
-       "score": -1,
-       "usd_score": 1,
+       "score": 2,
+       "usd_score": -2,
        "available": true,
-       "value": "+165 Tsd.",
-       "detail": "Ø der 3 Monate davor: +79 Tsd.",
-       "date": "2026-10-01",
-       "period": "Okt 2026",
+       "value": "−6 Tsd.",
+       "detail": "Ø der 3 Monate davor: +111 Tsd.",
+       "date": "2026-11-01",
+       "period": "Nov 2026",
        "source": "FRED",
        "metrics": {
-        "latest": 165.0,
-        "base": 78.66666666666667,
-        "z": 0.771,
+        "latest": -6.0,
+        "base": 111.0,
+        "z": -1.01,
         "estimated": false
        }
       },
@@ -1954,18 +1954,18 @@
        "short": "Arbeitslos.",
        "label": "Arbeitslosenquote",
        "kind": "labor",
-       "score": 0,
-       "usd_score": 0,
+       "score": -2,
+       "usd_score": 2,
        "available": true,
-       "value": "4,1 %",
+       "value": "4,0 %",
        "detail": "Ø der 3 Monate davor: 4,1 %",
-       "date": "2026-10-01",
-       "period": "Okt 2026",
+       "date": "2026-11-01",
+       "period": "Nov 2026",
        "source": "FRED",
        "metrics": {
-        "latest": 4.1,
+        "latest": 4.0,
         "base": 4.133333333333333,
-        "z": -0.27,
+        "z": -1.079,
         "estimated": false
        }
       },
@@ -2031,17 +2031,17 @@
      "id": "XAGUSD",
      "name": "Silber",
      "ticker": "XAG/USD",
-     "total": -14,
+     "total": -13,
      "label": "Sehr bärisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 43.782,
+      "last": 45.322500000000005,
       "date": "2026-12-04",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAG= + Swissquote",
-      "time": "2026-12-04T12:37:26.315999985+00:00"
+      "time": "2026-12-04T13:57:20.081000090+00:00"
      },
      "price_source": "CNBC XAG= + Swissquote",
      "factors": [
@@ -2072,13 +2072,13 @@
        "score": 0,
        "usd_score": null,
        "available": true,
-       "value": "58 % long · 42 % short",
+       "value": "59 % long · 41 % short",
        "detail": "Myfxbook XAGUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-04",
-       "period": "Stand 04.12. 13:37",
+       "period": "Stand 04.12. 14:57",
        "source": "Myfxbook",
        "metrics": {
-        "long_pct": 58.0
+        "long_pct": 59.0
        }
       },
       {
@@ -2089,15 +2089,15 @@
        "score": 0,
        "usd_score": null,
        "available": true,
-       "value": "Ø +1,0 %",
-       "detail": "In 7 von 14 Jahren stieg der Kurs in den 30 Tagen ab heute",
+       "value": "Ø +1,1 %",
+       "detail": "In 6 von 13 Jahren stieg der Kurs in den 30 Tagen ab heute",
        "date": "2026-12-04",
-       "period": "14 Jahre",
+       "period": "13 Jahre",
        "source": "Kurse",
        "metrics": {
-        "mean_pct": 1.026,
-        "hit_rate": 0.5,
-        "years": 14
+        "mean_pct": 1.146,
+        "hit_rate": 0.462,
+        "years": 13
        }
       },
       {
@@ -2109,15 +2109,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 43,782 · SMA50 52,147 (fallend) · SMA200 65,246",
+       "detail": "Kurs 45,323 · SMA50 52,178 (fallend) · SMA200 65,380",
        "date": "2026-12-04",
        "period": "Stand 04.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 43.782,
-        "sma_fast": 52.14681,
-        "sma_slow": 65.245993,
-        "slope": -4.285414000000003
+        "close": 45.322500000000005,
+        "sma_fast": 52.177620000000005,
+        "sma_slow": 65.3802665,
+        "slope": -4.28078
        }
       },
       {
@@ -2245,18 +2245,18 @@
        "short": "Jobs",
        "label": "Neue Stellen (NFP)",
        "kind": "labor",
-       "score": -1,
-       "usd_score": 1,
+       "score": 2,
+       "usd_score": -2,
        "available": true,
-       "value": "+165 Tsd.",
-       "detail": "Ø der 3 Monate davor: +79 Tsd.",
-       "date": "2026-10-01",
-       "period": "Okt 2026",
+       "value": "−6 Tsd.",
+       "detail": "Ø der 3 Monate davor: +111 Tsd.",
+       "date": "2026-11-01",
+       "period": "Nov 2026",
        "source": "FRED",
        "metrics": {
-        "latest": 165.0,
-        "base": 78.66666666666667,
-        "z": 0.771,
+        "latest": -6.0,
+        "base": 111.0,
+        "z": -1.01,
         "estimated": false
        }
       },
@@ -2265,18 +2265,18 @@
        "short": "Arbeitslos.",
        "label": "Arbeitslosenquote",
        "kind": "labor",
-       "score": 0,
-       "usd_score": 0,
+       "score": -2,
+       "usd_score": 2,
        "available": true,
-       "value": "4,1 %",
+       "value": "4,0 %",
        "detail": "Ø der 3 Monate davor: 4,1 %",
-       "date": "2026-10-01",
-       "period": "Okt 2026",
+       "date": "2026-11-01",
+       "period": "Nov 2026",
        "source": "FRED",
        "metrics": {
-        "latest": 4.1,
+        "latest": 4.0,
         "base": 4.133333333333333,
-        "z": -0.27,
+        "z": -1.079,
         "estimated": false
        }
       },
@@ -2342,17 +2342,17 @@
      "id": "DXY",
      "name": "Dollar-Index",
      "ticker": "DXY",
-     "total": 15,
+     "total": 14,
      "label": "Sehr bullisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 105.1969985961914,
+      "last": 104.7969970703125,
       "date": "2026-12-04",
       "unit": "",
       "kind": "",
       "source": "Yahoo Finance DX-Y.NYB",
-      "time": "2026-12-04T12:27:25+00:00"
+      "time": "2026-12-04T13:47:18+00:00"
      },
      "price_source": "Yahoo Finance DX-Y.NYB",
      "factors": [
@@ -2386,10 +2386,10 @@
        "value": "22 % long · 78 % short",
        "detail": "USD-Positionierung aus EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF (gewichtet wie der DXY) · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-04",
-       "period": "Stand 04.12. 13:37",
+       "period": "Stand 04.12. 14:57",
        "source": "Myfxbook",
        "metrics": {
-        "long_pct": 21.5
+        "long_pct": 21.8
        }
       },
       {
@@ -2420,15 +2420,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs über SMA200",
-       "detail": "Kurs 105,197 · SMA50 102,620 (steigend) · SMA200 100,335",
+       "detail": "Kurs 104,797 · SMA50 102,612 (steigend) · SMA200 100,333",
        "date": "2026-12-04",
        "period": "Stand 04.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 105.1969985961914,
-        "sma_fast": 102.6203402709961,
-        "sma_slow": 100.33518520355224,
-        "slope": 0.8281398010253866
+        "close": 104.7969970703125,
+        "sma_fast": 102.61234024047852,
+        "sma_slow": 100.33318519592285,
+        "slope": 0.820139770507808
        }
       },
       {
@@ -2556,18 +2556,18 @@
        "short": "Jobs",
        "label": "Neue Stellen (NFP)",
        "kind": "labor",
-       "score": 1,
-       "usd_score": 1,
+       "score": -2,
+       "usd_score": -2,
        "available": true,
-       "value": "+165 Tsd.",
-       "detail": "Ø der 3 Monate davor: +79 Tsd.",
-       "date": "2026-10-01",
-       "period": "Okt 2026",
+       "value": "−6 Tsd.",
+       "detail": "Ø der 3 Monate davor: +111 Tsd.",
+       "date": "2026-11-01",
+       "period": "Nov 2026",
        "source": "FRED",
        "metrics": {
-        "latest": 165.0,
-        "base": 78.66666666666667,
-        "z": 0.771,
+        "latest": -6.0,
+        "base": 111.0,
+        "z": -1.01,
         "estimated": false
        }
       },
@@ -2576,18 +2576,18 @@
        "short": "Arbeitslos.",
        "label": "Arbeitslosenquote",
        "kind": "labor",
-       "score": 0,
-       "usd_score": 0,
+       "score": 2,
+       "usd_score": 2,
        "available": true,
-       "value": "4,1 %",
+       "value": "4,0 %",
        "detail": "Ø der 3 Monate davor: 4,1 %",
-       "date": "2026-10-01",
-       "period": "Okt 2026",
+       "date": "2026-11-01",
+       "period": "Nov 2026",
        "source": "FRED",
        "metrics": {
-        "latest": 4.1,
+        "latest": 4.0,
         "base": 4.133333333333333,
-        "z": -0.27,
+        "z": -1.079,
         "estimated": false
        }
       },
@@ -2653,7 +2653,7 @@
      "id": "SPX500",
      "name": "S&P 500",
      "ticker": "SPX",
-     "total": 1,
+     "total": 0,
      "label": "Neutral",
      "n_factors": 15,
      "max_abs": 30,
@@ -2868,18 +2868,18 @@
        "short": "Jobs",
        "label": "Neue Stellen (NFP)",
        "kind": "labor",
-       "score": 1,
-       "usd_score": 1,
+       "score": -2,
+       "usd_score": -2,
        "available": true,
-       "value": "+165 Tsd.",
-       "detail": "Ø der 3 Monate davor: +79 Tsd.",
-       "date": "2026-10-01",
-       "period": "Okt 2026",
+       "value": "−6 Tsd.",
+       "detail": "Ø der 3 Monate davor: +111 Tsd.",
+       "date": "2026-11-01",
+       "period": "Nov 2026",
        "source": "FRED",
        "metrics": {
-        "latest": 165.0,
-        "base": 78.66666666666667,
-        "z": 0.771,
+        "latest": -6.0,
+        "base": 111.0,
+        "z": -1.01,
         "estimated": false
        }
       },
@@ -2888,18 +2888,18 @@
        "short": "Arbeitslos.",
        "label": "Arbeitslosenquote",
        "kind": "labor",
-       "score": 0,
-       "usd_score": 0,
+       "score": 2,
+       "usd_score": 2,
        "available": true,
-       "value": "4,1 %",
+       "value": "4,0 %",
        "detail": "Ø der 3 Monate davor: 4,1 %",
-       "date": "2026-10-01",
-       "period": "Okt 2026",
+       "date": "2026-11-01",
+       "period": "Nov 2026",
        "source": "FRED",
        "metrics": {
-        "latest": 4.1,
+        "latest": 4.0,
         "base": 4.133333333333333,
-        "z": -0.27,
+        "z": -1.079,
         "estimated": false
        }
       },
@@ -2965,7 +2965,7 @@
      "id": "NAS100",
      "name": "Nasdaq 100",
      "ticker": "NDX",
-     "total": -5,
+     "total": -6,
      "label": "Bärisch",
      "n_factors": 15,
      "max_abs": 30,
@@ -3180,18 +3180,18 @@
        "short": "Jobs",
        "label": "Neue Stellen (NFP)",
        "kind": "labor",
-       "score": 1,
-       "usd_score": 1,
+       "score": -2,
+       "usd_score": -2,
        "available": true,
-       "value": "+165 Tsd.",
-       "detail": "Ø der 3 Monate davor: +79 Tsd.",
-       "date": "2026-10-01",
-       "period": "Okt 2026",
+       "value": "−6 Tsd.",
+       "detail": "Ø der 3 Monate davor: +111 Tsd.",
+       "date": "2026-11-01",
+       "period": "Nov 2026",
        "source": "FRED",
        "metrics": {
-        "latest": 165.0,
-        "base": 78.66666666666667,
-        "z": 0.771,
+        "latest": -6.0,
+        "base": 111.0,
+        "z": -1.01,
         "estimated": false
        }
       },
@@ -3200,18 +3200,18 @@
        "short": "Arbeitslos.",
        "label": "Arbeitslosenquote",
        "kind": "labor",
-       "score": 0,
-       "usd_score": 0,
+       "score": 2,
+       "usd_score": 2,
        "available": true,
-       "value": "4,1 %",
+       "value": "4,0 %",
        "detail": "Ø der 3 Monate davor: 4,1 %",
-       "date": "2026-10-01",
-       "period": "Okt 2026",
+       "date": "2026-11-01",
+       "period": "Nov 2026",
        "source": "FRED",
        "metrics": {
-        "latest": 4.1,
+        "latest": 4.0,
         "base": 4.133333333333333,
-        "z": -0.27,
+        "z": -1.079,
         "estimated": false
        }
       },
@@ -3400,18 +3400,18 @@
      "short": "Jobs",
      "label": "Neue Stellen (NFP)",
      "kind": "labor",
-     "score": 1,
-     "usd_score": 1,
+     "score": -2,
+     "usd_score": -2,
      "available": true,
-     "value": "+165 Tsd.",
-     "detail": "Ø der 3 Monate davor: +79 Tsd.",
-     "date": "2026-10-01",
-     "period": "Okt 2026",
+     "value": "−6 Tsd.",
+     "detail": "Ø der 3 Monate davor: +111 Tsd.",
+     "date": "2026-11-01",
+     "period": "Nov 2026",
      "source": "FRED",
      "metrics": {
-      "latest": 165.0,
-      "base": 78.66666666666667,
-      "z": 0.771,
+      "latest": -6.0,
+      "base": 111.0,
+      "z": -1.01,
       "estimated": false
      }
     },
@@ -3420,18 +3420,18 @@
      "short": "Arbeitslos.",
      "label": "Arbeitslosenquote",
      "kind": "labor",
-     "score": 0,
-     "usd_score": 0,
+     "score": 2,
+     "usd_score": 2,
      "available": true,
-     "value": "4,1 %",
+     "value": "4,0 %",
      "detail": "Ø der 3 Monate davor: 4,1 %",
-     "date": "2026-10-01",
-     "period": "Okt 2026",
+     "date": "2026-11-01",
+     "period": "Nov 2026",
      "source": "FRED",
      "metrics": {
-      "latest": 4.1,
+      "latest": 4.0,
       "base": 4.133333333333333,
-      "z": -0.27,
+      "z": -1.079,
       "estimated": false
      }
     },
@@ -3499,17 +3499,17 @@
      "id": "XAUUSD",
      "name": "Gold",
      "ticker": "XAU/USD",
-     "total": -15,
+     "total": -12,
      "label": "Sehr bärisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 3647.4750000000004,
+      "last": 3714.7200000000003,
       "date": "2026-12-04",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAU= + Swissquote",
-      "time": "2026-12-04T12:37:25.546000004+00:00"
+      "time": "2026-12-04T13:57:18.671999931+00:00"
      },
      "price_source": "CNBC XAU= + Swissquote",
      "factors": [
@@ -3540,13 +3540,13 @@
        "score": 0,
        "usd_score": null,
        "available": true,
-       "value": "57 % long · 43 % short",
+       "value": "56 % long · 44 % short",
        "detail": "Myfxbook XAUUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-04",
-       "period": "Stand 04.12. 13:37",
+       "period": "Stand 04.12. 14:57",
        "source": "Myfxbook",
        "metrics": {
-        "long_pct": 57.0
+        "long_pct": 56.0
        }
       },
       {
@@ -3577,15 +3577,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 3.647,48 · SMA50 3.952,12 (fallend) · SMA200 4.332,15",
+       "detail": "Kurs 3.714,72 · SMA50 3.953,46 (fallend) · SMA200 4.332,49",
        "date": "2026-12-04",
        "period": "Stand 04.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 3647.4750000000004,
-        "sma_fast": 3952.11897,
-        "sma_slow": 4332.1518865,
-        "slope": -137.03616799999963
+        "close": 3714.7200000000003,
+        "sma_fast": 3953.46387,
+        "sma_slow": 4332.4881115,
+        "slope": -135.69126799999958
        }
       },
       {
@@ -3749,24 +3749,24 @@
        "short": "Jobs",
        "label": "Neue Stellen (NFP)",
        "kind": "labor",
-       "score": -2,
-       "usd_score": 2,
+       "score": 1,
+       "usd_score": -1,
        "available": true,
-       "value": "Ist 165 Tsd. · Prognose 65 Tsd.",
-       "detail": "Abweichung +100 Tsd. · Non Farm Payrolls vom 06.11.2026",
-       "date": "2026-11-06",
-       "period": "Okt 2026",
+       "value": "Ist −6 Tsd. · Prognose 90 Tsd.",
+       "detail": "Abweichung −96 Tsd. · Non Farm Payrolls vom 04.12.2026",
+       "date": "2026-12-04",
+       "period": "Nov 2026",
        "source": "Prognosen",
        "metrics": {
-        "z": 1.238,
+        "z": -0.989,
         "surprise": [
-         100.0
+         -96.0
         ],
         "actual": [
-         165.0
+         -6.0
         ],
         "forecast": [
-         65.0
+         90.0
         ]
        }
       },
@@ -3778,10 +3778,10 @@
        "score": -1,
        "usd_score": 1,
        "available": true,
-       "value": "Ist 4,1 % · Prognose 4,2 %",
-       "detail": "Abweichung −0,1 % · Unemployment Rate vom 06.11.2026",
-       "date": "2026-11-06",
-       "period": "Okt 2026",
+       "value": "Ist 4,0 % · Prognose 4,1 %",
+       "detail": "Abweichung −0,1 % · Unemployment Rate vom 04.12.2026",
+       "date": "2026-12-04",
+       "period": "Nov 2026",
        "source": "Prognosen",
        "metrics": {
         "z": -0.674,
@@ -3789,10 +3789,10 @@
          -0.1
         ],
         "actual": [
-         4.1
+         4.0
         ],
         "forecast": [
-         4.2
+         4.1
         ]
        }
       },
@@ -3864,17 +3864,17 @@
      "id": "XAGUSD",
      "name": "Silber",
      "ticker": "XAG/USD",
-     "total": -15,
+     "total": -12,
      "label": "Sehr bärisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 43.782,
+      "last": 45.322500000000005,
       "date": "2026-12-04",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAG= + Swissquote",
-      "time": "2026-12-04T12:37:26.315999985+00:00"
+      "time": "2026-12-04T13:57:20.081000090+00:00"
      },
      "price_source": "CNBC XAG= + Swissquote",
      "factors": [
@@ -3905,13 +3905,13 @@
        "score": 0,
        "usd_score": null,
        "available": true,
-       "value": "58 % long · 42 % short",
+       "value": "59 % long · 41 % short",
        "detail": "Myfxbook XAGUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-04",
-       "period": "Stand 04.12. 13:37",
+       "period": "Stand 04.12. 14:57",
        "source": "Myfxbook",
        "metrics": {
-        "long_pct": 58.0
+        "long_pct": 59.0
        }
       },
       {
@@ -3922,15 +3922,15 @@
        "score": 0,
        "usd_score": null,
        "available": true,
-       "value": "Ø +1,0 %",
-       "detail": "In 7 von 14 Jahren stieg der Kurs in den 30 Tagen ab heute",
+       "value": "Ø +1,1 %",
+       "detail": "In 6 von 13 Jahren stieg der Kurs in den 30 Tagen ab heute",
        "date": "2026-12-04",
-       "period": "14 Jahre",
+       "period": "13 Jahre",
        "source": "Kurse",
        "metrics": {
-        "mean_pct": 1.026,
-        "hit_rate": 0.5,
-        "years": 14
+        "mean_pct": 1.146,
+        "hit_rate": 0.462,
+        "years": 13
        }
       },
       {
@@ -3942,15 +3942,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 43,782 · SMA50 52,147 (fallend) · SMA200 65,246",
+       "detail": "Kurs 45,323 · SMA50 52,178 (fallend) · SMA200 65,380",
        "date": "2026-12-04",
        "period": "Stand 04.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 43.782,
-        "sma_fast": 52.14681,
-        "sma_slow": 65.245993,
-        "slope": -4.285414000000003
+        "close": 45.322500000000005,
+        "sma_fast": 52.177620000000005,
+        "sma_slow": 65.3802665,
+        "slope": -4.28078
        }
       },
       {
@@ -4114,24 +4114,24 @@
        "short": "Jobs",
        "label": "Neue Stellen (NFP)",
        "kind": "labor",
-       "score": -2,
-       "usd_score": 2,
+       "score": 1,
+       "usd_score": -1,
        "available": true,
-       "value": "Ist 165 Tsd. · Prognose 65 Tsd.",
-       "detail": "Abweichung +100 Tsd. · Non Farm Payrolls vom 06.11.2026",
-       "date": "2026-11-06",
-       "period": "Okt 2026",
+       "value": "Ist −6 Tsd. · Prognose 90 Tsd.",
+       "detail": "Abweichung −96 Tsd. · Non Farm Payrolls vom 04.12.2026",
+       "date": "2026-12-04",
+       "period": "Nov 2026",
        "source": "Prognosen",
        "metrics": {
-        "z": 1.238,
+        "z": -0.989,
         "surprise": [
-         100.0
+         -96.0
         ],
         "actual": [
-         165.0
+         -6.0
         ],
         "forecast": [
-         65.0
+         90.0
         ]
        }
       },
@@ -4143,10 +4143,10 @@
        "score": -1,
        "usd_score": 1,
        "available": true,
-       "value": "Ist 4,1 % · Prognose 4,2 %",
-       "detail": "Abweichung −0,1 % · Unemployment Rate vom 06.11.2026",
-       "date": "2026-11-06",
-       "period": "Okt 2026",
+       "value": "Ist 4,0 % · Prognose 4,1 %",
+       "detail": "Abweichung −0,1 % · Unemployment Rate vom 04.12.2026",
+       "date": "2026-12-04",
+       "period": "Nov 2026",
        "source": "Prognosen",
        "metrics": {
         "z": -0.674,
@@ -4154,10 +4154,10 @@
          -0.1
         ],
         "actual": [
-         4.1
+         4.0
         ],
         "forecast": [
-         4.2
+         4.1
         ]
        }
       },
@@ -4229,17 +4229,17 @@
      "id": "DXY",
      "name": "Dollar-Index",
      "ticker": "DXY",
-     "total": 16,
+     "total": 13,
      "label": "Sehr bullisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 105.1969985961914,
+      "last": 104.7969970703125,
       "date": "2026-12-04",
       "unit": "",
       "kind": "",
       "source": "Yahoo Finance DX-Y.NYB",
-      "time": "2026-12-04T12:27:25+00:00"
+      "time": "2026-12-04T13:47:18+00:00"
      },
      "price_source": "Yahoo Finance DX-Y.NYB",
      "factors": [
@@ -4273,10 +4273,10 @@
        "value": "22 % long · 78 % short",
        "detail": "USD-Positionierung aus EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF (gewichtet wie der DXY) · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-04",
-       "period": "Stand 04.12. 13:37",
+       "period": "Stand 04.12. 14:57",
        "source": "Myfxbook",
        "metrics": {
-        "long_pct": 21.5
+        "long_pct": 21.8
        }
       },
       {
@@ -4307,15 +4307,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs über SMA200",
-       "detail": "Kurs 105,197 · SMA50 102,620 (steigend) · SMA200 100,335",
+       "detail": "Kurs 104,797 · SMA50 102,612 (steigend) · SMA200 100,333",
        "date": "2026-12-04",
        "period": "Stand 04.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 105.1969985961914,
-        "sma_fast": 102.6203402709961,
-        "sma_slow": 100.33518520355224,
-        "slope": 0.8281398010253866
+        "close": 104.7969970703125,
+        "sma_fast": 102.61234024047852,
+        "sma_slow": 100.33318519592285,
+        "slope": 0.820139770507808
        }
       },
       {
@@ -4479,24 +4479,24 @@
        "short": "Jobs",
        "label": "Neue Stellen (NFP)",
        "kind": "labor",
-       "score": 2,
-       "usd_score": 2,
+       "score": -1,
+       "usd_score": -1,
        "available": true,
-       "value": "Ist 165 Tsd. · Prognose 65 Tsd.",
-       "detail": "Abweichung +100 Tsd. · Non Farm Payrolls vom 06.11.2026",
-       "date": "2026-11-06",
-       "period": "Okt 2026",
+       "value": "Ist −6 Tsd. · Prognose 90 Tsd.",
+       "detail": "Abweichung −96 Tsd. · Non Farm Payrolls vom 04.12.2026",
+       "date": "2026-12-04",
+       "period": "Nov 2026",
        "source": "Prognosen",
        "metrics": {
-        "z": 1.238,
+        "z": -0.989,
         "surprise": [
-         100.0
+         -96.0
         ],
         "actual": [
-         165.0
+         -6.0
         ],
         "forecast": [
-         65.0
+         90.0
         ]
        }
       },
@@ -4508,10 +4508,10 @@
        "score": 1,
        "usd_score": 1,
        "available": true,
-       "value": "Ist 4,1 % · Prognose 4,2 %",
-       "detail": "Abweichung −0,1 % · Unemployment Rate vom 06.11.2026",
-       "date": "2026-11-06",
-       "period": "Okt 2026",
+       "value": "Ist 4,0 % · Prognose 4,1 %",
+       "detail": "Abweichung −0,1 % · Unemployment Rate vom 04.12.2026",
+       "date": "2026-12-04",
+       "period": "Nov 2026",
        "source": "Prognosen",
        "metrics": {
         "z": -0.674,
@@ -4519,10 +4519,10 @@
          -0.1
         ],
         "actual": [
-         4.1
+         4.0
         ],
         "forecast": [
-         4.2
+         4.1
         ]
        }
       },
@@ -4594,7 +4594,7 @@
      "id": "SPX500",
      "name": "S&P 500",
      "ticker": "SPX",
-     "total": 2,
+     "total": -1,
      "label": "Neutral",
      "n_factors": 15,
      "max_abs": 30,
@@ -4845,24 +4845,24 @@
        "short": "Jobs",
        "label": "Neue Stellen (NFP)",
        "kind": "labor",
-       "score": 2,
-       "usd_score": 2,
+       "score": -1,
+       "usd_score": -1,
        "available": true,
-       "value": "Ist 165 Tsd. · Prognose 65 Tsd.",
-       "detail": "Abweichung +100 Tsd. · Non Farm Payrolls vom 06.11.2026",
-       "date": "2026-11-06",
-       "period": "Okt 2026",
+       "value": "Ist −6 Tsd. · Prognose 90 Tsd.",
+       "detail": "Abweichung −96 Tsd. · Non Farm Payrolls vom 04.12.2026",
+       "date": "2026-12-04",
+       "period": "Nov 2026",
        "source": "Prognosen",
        "metrics": {
-        "z": 1.238,
+        "z": -0.989,
         "surprise": [
-         100.0
+         -96.0
         ],
         "actual": [
-         165.0
+         -6.0
         ],
         "forecast": [
-         65.0
+         90.0
         ]
        }
       },
@@ -4874,10 +4874,10 @@
        "score": 1,
        "usd_score": 1,
        "available": true,
-       "value": "Ist 4,1 % · Prognose 4,2 %",
-       "detail": "Abweichung −0,1 % · Unemployment Rate vom 06.11.2026",
-       "date": "2026-11-06",
-       "period": "Okt 2026",
+       "value": "Ist 4,0 % · Prognose 4,1 %",
+       "detail": "Abweichung −0,1 % · Unemployment Rate vom 04.12.2026",
+       "date": "2026-12-04",
+       "period": "Nov 2026",
        "source": "Prognosen",
        "metrics": {
         "z": -0.674,
@@ -4885,10 +4885,10 @@
          -0.1
         ],
         "actual": [
-         4.1
+         4.0
         ],
         "forecast": [
-         4.2
+         4.1
         ]
        }
       },
@@ -4960,7 +4960,7 @@
      "id": "NAS100",
      "name": "Nasdaq 100",
      "ticker": "NDX",
-     "total": -4,
+     "total": -7,
      "label": "Bärisch",
      "n_factors": 15,
      "max_abs": 30,
@@ -5211,24 +5211,24 @@
        "short": "Jobs",
        "label": "Neue Stellen (NFP)",
        "kind": "labor",
-       "score": 2,
-       "usd_score": 2,
+       "score": -1,
+       "usd_score": -1,
        "available": true,
-       "value": "Ist 165 Tsd. · Prognose 65 Tsd.",
-       "detail": "Abweichung +100 Tsd. · Non Farm Payrolls vom 06.11.2026",
-       "date": "2026-11-06",
-       "period": "Okt 2026",
+       "value": "Ist −6 Tsd. · Prognose 90 Tsd.",
+       "detail": "Abweichung −96 Tsd. · Non Farm Payrolls vom 04.12.2026",
+       "date": "2026-12-04",
+       "period": "Nov 2026",
        "source": "Prognosen",
        "metrics": {
-        "z": 1.238,
+        "z": -0.989,
         "surprise": [
-         100.0
+         -96.0
         ],
         "actual": [
-         165.0
+         -6.0
         ],
         "forecast": [
-         65.0
+         90.0
         ]
        }
       },
@@ -5240,10 +5240,10 @@
        "score": 1,
        "usd_score": 1,
        "available": true,
-       "value": "Ist 4,1 % · Prognose 4,2 %",
-       "detail": "Abweichung −0,1 % · Unemployment Rate vom 06.11.2026",
-       "date": "2026-11-06",
-       "period": "Okt 2026",
+       "value": "Ist 4,0 % · Prognose 4,1 %",
+       "detail": "Abweichung −0,1 % · Unemployment Rate vom 04.12.2026",
+       "date": "2026-12-04",
+       "period": "Nov 2026",
        "source": "Prognosen",
        "metrics": {
         "z": -0.674,
@@ -5251,10 +5251,10 @@
          -0.1
         ],
         "actual": [
-         4.1
+         4.0
         ],
         "forecast": [
-         4.2
+         4.1
         ]
        }
       },
@@ -5485,24 +5485,24 @@
      "short": "Jobs",
      "label": "Neue Stellen (NFP)",
      "kind": "labor",
-     "score": 2,
-     "usd_score": 2,
+     "score": -1,
+     "usd_score": -1,
      "available": true,
-     "value": "Ist 165 Tsd. · Prognose 65 Tsd.",
-     "detail": "Abweichung +100 Tsd. · Non Farm Payrolls vom 06.11.2026",
-     "date": "2026-11-06",
-     "period": "Okt 2026",
+     "value": "Ist −6 Tsd. · Prognose 90 Tsd.",
+     "detail": "Abweichung −96 Tsd. · Non Farm Payrolls vom 04.12.2026",
+     "date": "2026-12-04",
+     "period": "Nov 2026",
      "source": "Prognosen",
      "metrics": {
-      "z": 1.238,
+      "z": -0.989,
       "surprise": [
-       100.0
+       -96.0
       ],
       "actual": [
-       165.0
+       -6.0
       ],
       "forecast": [
-       65.0
+       90.0
       ]
      }
     },
@@ -5514,10 +5514,10 @@
      "score": 1,
      "usd_score": 1,
      "available": true,
-     "value": "Ist 4,1 % · Prognose 4,2 %",
-     "detail": "Abweichung −0,1 % · Unemployment Rate vom 06.11.2026",
-     "date": "2026-11-06",
-     "period": "Okt 2026",
+     "value": "Ist 4,0 % · Prognose 4,1 %",
+     "detail": "Abweichung −0,1 % · Unemployment Rate vom 04.12.2026",
+     "date": "2026-12-04",
+     "period": "Nov 2026",
      "source": "Prognosen",
      "metrics": {
       "z": -0.674,
@@ -5525,10 +5525,10 @@
        -0.1
       ],
       "actual": [
-       4.1
+       4.0
       ],
       "forecast": [
-       4.2
+       4.1
       ]
      }
     },
@@ -5599,24 +5599,6 @@
  },
  "upcoming": [
   {
-   "key": "jobs",
-   "label": "Neue Stellen (NFP)",
-   "title": "Non Farm Payrolls",
-   "when": "2026-12-04T14:30+01:00",
-   "when_label": "Fr 04.12. 14:30",
-   "forecast": "90 Tsd.",
-   "previous": "165 Tsd."
-  },
-  {
-   "key": "unemployment",
-   "label": "Arbeitslosenquote",
-   "title": "Unemployment Rate",
-   "when": "2026-12-04T14:30+01:00",
-   "when_label": "Fr 04.12. 14:30",
-   "forecast": "4,1 %",
-   "previous": "4,1 %"
-  },
-  {
    "key": "sentiment",
    "label": "Verbraucherstimmung (Uni Michigan)",
    "title": "Michigan Consumer Sentiment Prel",
@@ -5631,7 +5613,7 @@
    "title": "Inflation Rate YoY",
    "when": "2026-12-10T14:30+01:00",
    "when_label": "Do 10.12. 14:30",
-   "forecast": "3,9 %",
+   "forecast": "3,7 %",
    "previous": "3,7 %"
   },
   {
@@ -5640,21 +5622,21 @@
    "title": "Inflation Rate MoM",
    "when": "2026-12-10T14:30+01:00",
    "when_label": "Do 10.12. 14:30",
-   "forecast": "0,0 %",
+   "forecast": "−0,1 %",
    "previous": "0,4 %"
   }
  ],
  "crowd": {
   "configured": true,
-  "time": "2026-12-04 13:37"
+  "time": "2026-12-04 14:57"
  },
  "sources": [
   {
    "name": "Wirtschaftskalender (Prognosen)",
    "ok": true,
    "source": "TradingView",
-   "rows": 1041,
-   "last": "2026-12-03",
+   "rows": 1043,
+   "last": "2026-12-04",
    "stale": false,
    "error": ""
   },
@@ -5698,8 +5680,8 @@
    "name": "FRED PAYEMS",
    "ok": true,
    "source": "FRED",
-   "rows": 262,
-   "last": "2026-10-01",
+   "rows": 263,
+   "last": "2026-11-01",
    "stale": false,
    "error": ""
   },
@@ -5707,8 +5689,8 @@
    "name": "FRED UNRATE",
    "ok": true,
    "source": "FRED",
-   "rows": 261,
-   "last": "2026-10-01",
+   "rows": 262,
+   "last": "2026-11-01",
    "stale": false,
    "error": ""
   },
@@ -5769,7 +5751,7 @@
   {
    "name": "COT Gold (COMEX)",
    "ok": true,
-   "source": "CFTC API",
+   "source": "CFTC API, geladen 04.12. 13:37",
    "rows": 400,
    "last": "2026-11-24",
    "stale": false,
@@ -5778,7 +5760,7 @@
   {
    "name": "COT Silber (COMEX)",
    "ok": true,
-   "source": "CFTC API",
+   "source": "CFTC API, geladen 04.12. 13:37",
    "rows": 400,
    "last": "2026-11-24",
    "stale": false,
@@ -5787,7 +5769,7 @@
   {
    "name": "COT US Dollar Index (ICE)",
    "ok": true,
-   "source": "CFTC API",
+   "source": "CFTC API, geladen 04.12. 13:37",
    "rows": 400,
    "last": "2026-11-24",
    "stale": false,
@@ -5796,7 +5778,7 @@
   {
    "name": "COT E-mini S&P 500 (CME)",
    "ok": true,
-   "source": "CFTC API",
+   "source": "CFTC API, geladen 04.12. 13:37",
    "rows": 400,
    "last": "2026-11-24",
    "stale": false,
@@ -5805,7 +5787,7 @@
   {
    "name": "COT E-mini Nasdaq-100 (CME)",
    "ok": true,
-   "source": "CFTC API",
+   "source": "CFTC API, geladen 04.12. 13:37",
    "rows": 400,
    "last": "2026-11-24",
    "stale": false,
@@ -5824,7 +5806,7 @@
    "name": "Kurse Silber",
    "ok": true,
    "source": "CNBC XAG= + Swissquote",
-   "rows": 6869,
+   "rows": 6607,
    "last": "2026-12-04",
    "stale": false,
    "error": ""
@@ -5897,7 +5879,7 @@
   {
    "name": "Gegenprobe TradingView",
    "status": "ok",
-   "message": "Kurse sowie 50- und 200-Tage-Linien stimmen mit TradingView überein (Kursabweichung: Gold 0,01 %, Silber 0,01 %, Dollar-Index 0,01 %, S&P 500 0,00 %, Nasdaq 100 0,00 %)",
+   "message": "Kurse sowie 50- und 200-Tage-Linien stimmen mit TradingView überein (Kursabweichung: Gold 0,03 %, Silber 0,02 %, Dollar-Index 0,08 %, S&P 500 0,00 %, Nasdaq 100 0,00 %)",
    "fixed": false
   },
   {
@@ -5939,7 +5921,7 @@
   {
    "name": "Retail-Sentiment",
    "status": "ok",
-   "message": "Myfxbook-Daten vom 04.12.2026, 13:37 Uhr",
+   "message": "Myfxbook-Daten vom 04.12.2026, 14:57 Uhr",
    "fixed": false
   }
  ],
