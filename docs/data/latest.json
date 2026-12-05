@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T01:26+01:00",
- "generated_label": "05.12.2026, 01:26 Uhr",
+ "generated_at": "2026-12-05T07:18+01:00",
+ "generated_label": "05.12.2026, 07:18 Uhr",
  "thresholds": {
   "very": 10,
   "mild": 4
@@ -93,7 +93,7 @@
        "value": "52 % long · 48 % short",
        "detail": "Myfxbook XAUUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-05",
-       "period": "Stand 05.12. 01:26",
+       "period": "Stand 05.12. 07:18",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 52.0
@@ -127,14 +127,14 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 3.790,05 · SMA50 3.954,97 (fallend) · SMA200 4.332,85",
+       "detail": "Kurs 3.790,05 · SMA50 3.954,97 (fallend) · SMA200 4.332,84",
        "date": "2026-12-04",
        "period": "Stand 04.12.2026",
        "source": "Kurse",
        "metrics": {
         "close": 3790.05,
         "sma_fast": 3954.97047,
-        "sma_slow": 4332.8527475,
+        "sma_slow": 4332.8370315,
         "slope": -134.18466799999987
        }
       },
@@ -254,14 +254,14 @@
        "score": 2,
        "usd_score": -2,
        "available": true,
-       "value": "Vormonate −2 · Prognose −1",
+       "value": "Vormonate −2 · Prognose −2",
        "detail": "−6 Tsd. (Ø der 3 Monate davor: +111 Tsd.) · Ist −6 Tsd. · Prognose 90 Tsd.",
        "date": "2026-12-04",
        "period": "Nov 2026",
        "source": "Kombiniert",
        "metrics": {
         "momentum": -2,
-        "surprise": -1
+        "surprise": -2
        }
       },
       {
@@ -352,7 +352,7 @@
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAG= + Swissquote",
-      "time": "2026-12-04T22:00:00.098000050+00:00"
+      "time": "2026-12-04T22:00:00.086999893+00:00"
      },
      "price_source": "CNBC XAG= + Swissquote",
      "factors": [
@@ -386,7 +386,7 @@
        "value": "56 % long · 44 % short",
        "detail": "Myfxbook XAGUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-05",
-       "period": "Stand 05.12. 01:26",
+       "period": "Stand 05.12. 07:18",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 56.0
@@ -547,14 +547,14 @@
        "score": 2,
        "usd_score": -2,
        "available": true,
-       "value": "Vormonate −2 · Prognose −1",
+       "value": "Vormonate −2 · Prognose −2",
        "detail": "−6 Tsd. (Ø der 3 Monate davor: +111 Tsd.) · Ist −6 Tsd. · Prognose 90 Tsd.",
        "date": "2026-12-04",
        "period": "Nov 2026",
        "source": "Kombiniert",
        "metrics": {
         "momentum": -2,
-        "surprise": -1
+        "surprise": -2
        }
       },
       {
@@ -640,7 +640,7 @@
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 104.94499969482422,
+      "last": 104.9000015258789,
       "date": "2026-12-04",
       "unit": "",
       "kind": "",
@@ -679,7 +679,7 @@
        "value": "24 % long · 76 % short",
        "detail": "USD-Positionierung aus EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF (gewichtet wie der DXY) · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-05",
-       "period": "Stand 05.12. 01:26",
+       "period": "Stand 05.12. 07:18",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 23.6
@@ -713,15 +713,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs über SMA200",
-       "detail": "Kurs 104,945 · SMA50 102,615 (steigend) · SMA200 100,334",
+       "detail": "Kurs 104,900 · SMA50 102,614 (steigend) · SMA200 100,334",
        "date": "2026-12-04",
        "period": "Stand 04.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 104.94499969482422,
-        "sma_fast": 102.61530029296875,
-        "sma_slow": 100.3339252090454,
-        "slope": 0.8230998229980457
+        "close": 104.9000015258789,
+        "sma_fast": 102.61440032958984,
+        "sma_slow": 100.33370021820069,
+        "slope": 0.8221998596191327
        }
       },
       {
@@ -840,14 +840,14 @@
        "score": -2,
        "usd_score": -2,
        "available": true,
-       "value": "Vormonate −2 · Prognose −1",
+       "value": "Vormonate −2 · Prognose −2",
        "detail": "−6 Tsd. (Ø der 3 Monate davor: +111 Tsd.) · Ist −6 Tsd. · Prognose 90 Tsd.",
        "date": "2026-12-04",
        "period": "Nov 2026",
        "source": "Kombiniert",
        "metrics": {
         "momentum": -2,
-        "surprise": -1
+        "surprise": -2
        }
       },
       {
@@ -1134,14 +1134,14 @@
        "score": -2,
        "usd_score": -2,
        "available": true,
-       "value": "Vormonate −2 · Prognose −1",
+       "value": "Vormonate −2 · Prognose −2",
        "detail": "−6 Tsd. (Ø der 3 Monate davor: +111 Tsd.) · Ist −6 Tsd. · Prognose 90 Tsd.",
        "date": "2026-12-04",
        "period": "Nov 2026",
        "source": "Kombiniert",
        "metrics": {
         "momentum": -2,
-        "surprise": -1
+        "surprise": -2
        }
       },
       {
@@ -1227,7 +1227,7 @@
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 26895.38671875,
+      "last": 26895.390625,
       "date": "2026-12-04",
       "unit": "USD",
       "kind": "Kassa",
@@ -1306,10 +1306,10 @@
        "period": "Stand 04.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 26895.38671875,
-        "sma_fast": 28702.8931640625,
-        "sma_slow": 28161.829150390626,
-        "slope": -608.1574218749993
+        "close": 26895.390625,
+        "sma_fast": 28702.8932421875,
+        "sma_slow": 28161.829169921875,
+        "slope": -608.157343750001
        }
       },
       {
@@ -1428,14 +1428,14 @@
        "score": -2,
        "usd_score": -2,
        "available": true,
-       "value": "Vormonate −2 · Prognose −1",
+       "value": "Vormonate −2 · Prognose −2",
        "detail": "−6 Tsd. (Ø der 3 Monate davor: +111 Tsd.) · Ist −6 Tsd. · Prognose 90 Tsd.",
        "date": "2026-12-04",
        "period": "Nov 2026",
        "source": "Kombiniert",
        "metrics": {
         "momentum": -2,
-        "surprise": -1
+        "surprise": -2
        }
       },
       {
@@ -1630,14 +1630,14 @@
      "score": -2,
      "usd_score": -2,
      "available": true,
-     "value": "Vormonate −2 · Prognose −1",
+     "value": "Vormonate −2 · Prognose −2",
      "detail": "−6 Tsd. (Ø der 3 Monate davor: +111 Tsd.) · Ist −6 Tsd. · Prognose 90 Tsd.",
      "date": "2026-12-04",
      "period": "Nov 2026",
      "source": "Kombiniert",
      "metrics": {
       "momentum": -2,
-      "surprise": -1
+      "surprise": -2
      }
     },
     {
@@ -1764,7 +1764,7 @@
        "value": "52 % long · 48 % short",
        "detail": "Myfxbook XAUUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-05",
-       "period": "Stand 05.12. 01:26",
+       "period": "Stand 05.12. 07:18",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 52.0
@@ -1798,14 +1798,14 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 3.790,05 · SMA50 3.954,97 (fallend) · SMA200 4.332,85",
+       "detail": "Kurs 3.790,05 · SMA50 3.954,97 (fallend) · SMA200 4.332,84",
        "date": "2026-12-04",
        "period": "Stand 04.12.2026",
        "source": "Kurse",
        "metrics": {
         "close": 3790.05,
         "sma_fast": 3954.97047,
-        "sma_slow": 4332.8527475,
+        "sma_slow": 4332.8370315,
         "slope": -134.18466799999987
        }
       },
@@ -2041,7 +2041,7 @@
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAG= + Swissquote",
-      "time": "2026-12-04T22:00:00.098000050+00:00"
+      "time": "2026-12-04T22:00:00.086999893+00:00"
      },
      "price_source": "CNBC XAG= + Swissquote",
      "factors": [
@@ -2075,7 +2075,7 @@
        "value": "56 % long · 44 % short",
        "detail": "Myfxbook XAGUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-05",
-       "period": "Stand 05.12. 01:26",
+       "period": "Stand 05.12. 07:18",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 56.0
@@ -2347,7 +2347,7 @@
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 104.94499969482422,
+      "last": 104.9000015258789,
       "date": "2026-12-04",
       "unit": "",
       "kind": "",
@@ -2386,7 +2386,7 @@
        "value": "24 % long · 76 % short",
        "detail": "USD-Positionierung aus EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF (gewichtet wie der DXY) · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-05",
-       "period": "Stand 05.12. 01:26",
+       "period": "Stand 05.12. 07:18",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 23.6
@@ -2420,15 +2420,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs über SMA200",
-       "detail": "Kurs 104,945 · SMA50 102,615 (steigend) · SMA200 100,334",
+       "detail": "Kurs 104,900 · SMA50 102,614 (steigend) · SMA200 100,334",
        "date": "2026-12-04",
        "period": "Stand 04.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 104.94499969482422,
-        "sma_fast": 102.61530029296875,
-        "sma_slow": 100.3339252090454,
-        "slope": 0.8230998229980457
+        "close": 104.9000015258789,
+        "sma_fast": 102.61440032958984,
+        "sma_slow": 100.33370021820069,
+        "slope": 0.8221998596191327
        }
       },
       {
@@ -2970,7 +2970,7 @@
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 26895.38671875,
+      "last": 26895.390625,
       "date": "2026-12-04",
       "unit": "USD",
       "kind": "Kassa",
@@ -3049,10 +3049,10 @@
        "period": "Stand 04.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 26895.38671875,
-        "sma_fast": 28702.8931640625,
-        "sma_slow": 28161.829150390626,
-        "slope": -608.1574218749993
+        "close": 26895.390625,
+        "sma_fast": 28702.8932421875,
+        "sma_slow": 28161.829169921875,
+        "slope": -608.157343750001
        }
       },
       {
@@ -3499,7 +3499,7 @@
      "id": "XAUUSD",
      "name": "Gold",
      "ticker": "XAU/USD",
-     "total": -13,
+     "total": -12,
      "label": "Sehr bärisch",
      "n_factors": 15,
      "max_abs": 30,
@@ -3543,7 +3543,7 @@
        "value": "52 % long · 48 % short",
        "detail": "Myfxbook XAUUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-05",
-       "period": "Stand 05.12. 01:26",
+       "period": "Stand 05.12. 07:18",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 52.0
@@ -3577,14 +3577,14 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 3.790,05 · SMA50 3.954,97 (fallend) · SMA200 4.332,85",
+       "detail": "Kurs 3.790,05 · SMA50 3.954,97 (fallend) · SMA200 4.332,84",
        "date": "2026-12-04",
        "period": "Stand 04.12.2026",
        "source": "Kurse",
        "metrics": {
         "close": 3790.05,
         "sma_fast": 3954.97047,
-        "sma_slow": 4332.8527475,
+        "sma_slow": 4332.8370315,
         "slope": -134.18466799999987
        }
       },
@@ -3749,8 +3749,8 @@
        "short": "Jobs",
        "label": "Neue Stellen (NFP)",
        "kind": "labor",
-       "score": 1,
-       "usd_score": -1,
+       "score": 2,
+       "usd_score": -2,
        "available": true,
        "value": "Ist −6 Tsd. · Prognose 90 Tsd.",
        "detail": "Abweichung −96 Tsd. · Non Farm Payrolls vom 04.12.2026",
@@ -3758,7 +3758,7 @@
        "period": "Nov 2026",
        "source": "Prognosen",
        "metrics": {
-        "z": -0.989,
+        "z": -1.116,
         "surprise": [
          -96.0
         ],
@@ -3864,7 +3864,7 @@
      "id": "XAGUSD",
      "name": "Silber",
      "ticker": "XAG/USD",
-     "total": -14,
+     "total": -13,
      "label": "Sehr bärisch",
      "n_factors": 15,
      "max_abs": 30,
@@ -3874,7 +3874,7 @@
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAG= + Swissquote",
-      "time": "2026-12-04T22:00:00.098000050+00:00"
+      "time": "2026-12-04T22:00:00.086999893+00:00"
      },
      "price_source": "CNBC XAG= + Swissquote",
      "factors": [
@@ -3908,7 +3908,7 @@
        "value": "56 % long · 44 % short",
        "detail": "Myfxbook XAGUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-05",
-       "period": "Stand 05.12. 01:26",
+       "period": "Stand 05.12. 07:18",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 56.0
@@ -4114,8 +4114,8 @@
        "short": "Jobs",
        "label": "Neue Stellen (NFP)",
        "kind": "labor",
-       "score": 1,
-       "usd_score": -1,
+       "score": 2,
+       "usd_score": -2,
        "available": true,
        "value": "Ist −6 Tsd. · Prognose 90 Tsd.",
        "detail": "Abweichung −96 Tsd. · Non Farm Payrolls vom 04.12.2026",
@@ -4123,7 +4123,7 @@
        "period": "Nov 2026",
        "source": "Prognosen",
        "metrics": {
-        "z": -0.989,
+        "z": -1.116,
         "surprise": [
          -96.0
         ],
@@ -4229,12 +4229,12 @@
      "id": "DXY",
      "name": "Dollar-Index",
      "ticker": "DXY",
-     "total": 15,
+     "total": 14,
      "label": "Sehr bullisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 104.94499969482422,
+      "last": 104.9000015258789,
       "date": "2026-12-04",
       "unit": "",
       "kind": "",
@@ -4273,7 +4273,7 @@
        "value": "24 % long · 76 % short",
        "detail": "USD-Positionierung aus EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF (gewichtet wie der DXY) · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-05",
-       "period": "Stand 05.12. 01:26",
+       "period": "Stand 05.12. 07:18",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 23.6
@@ -4307,15 +4307,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs über SMA200",
-       "detail": "Kurs 104,945 · SMA50 102,615 (steigend) · SMA200 100,334",
+       "detail": "Kurs 104,900 · SMA50 102,614 (steigend) · SMA200 100,334",
        "date": "2026-12-04",
        "period": "Stand 04.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 104.94499969482422,
-        "sma_fast": 102.61530029296875,
-        "sma_slow": 100.3339252090454,
-        "slope": 0.8230998229980457
+        "close": 104.9000015258789,
+        "sma_fast": 102.61440032958984,
+        "sma_slow": 100.33370021820069,
+        "slope": 0.8221998596191327
        }
       },
       {
@@ -4479,8 +4479,8 @@
        "short": "Jobs",
        "label": "Neue Stellen (NFP)",
        "kind": "labor",
-       "score": -1,
-       "usd_score": -1,
+       "score": -2,
+       "usd_score": -2,
        "available": true,
        "value": "Ist −6 Tsd. · Prognose 90 Tsd.",
        "detail": "Abweichung −96 Tsd. · Non Farm Payrolls vom 04.12.2026",
@@ -4488,7 +4488,7 @@
        "period": "Nov 2026",
        "source": "Prognosen",
        "metrics": {
-        "z": -0.989,
+        "z": -1.116,
         "surprise": [
          -96.0
         ],
@@ -4594,7 +4594,7 @@
      "id": "SPX500",
      "name": "S&P 500",
      "ticker": "SPX",
-     "total": -1,
+     "total": -2,
      "label": "Neutral",
      "n_factors": 15,
      "max_abs": 30,
@@ -4845,8 +4845,8 @@
        "short": "Jobs",
        "label": "Neue Stellen (NFP)",
        "kind": "labor",
-       "score": -1,
-       "usd_score": -1,
+       "score": -2,
+       "usd_score": -2,
        "available": true,
        "value": "Ist −6 Tsd. · Prognose 90 Tsd.",
        "detail": "Abweichung −96 Tsd. · Non Farm Payrolls vom 04.12.2026",
@@ -4854,7 +4854,7 @@
        "period": "Nov 2026",
        "source": "Prognosen",
        "metrics": {
-        "z": -0.989,
+        "z": -1.116,
         "surprise": [
          -96.0
         ],
@@ -4960,12 +4960,12 @@
      "id": "NAS100",
      "name": "Nasdaq 100",
      "ticker": "NDX",
-     "total": -3,
-     "label": "Neutral",
+     "total": -4,
+     "label": "Bärisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 26895.38671875,
+      "last": 26895.390625,
       "date": "2026-12-04",
       "unit": "USD",
       "kind": "Kassa",
@@ -5044,10 +5044,10 @@
        "period": "Stand 04.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 26895.38671875,
-        "sma_fast": 28702.8931640625,
-        "sma_slow": 28161.829150390626,
-        "slope": -608.1574218749993
+        "close": 26895.390625,
+        "sma_fast": 28702.8932421875,
+        "sma_slow": 28161.829169921875,
+        "slope": -608.157343750001
        }
       },
       {
@@ -5211,8 +5211,8 @@
        "short": "Jobs",
        "label": "Neue Stellen (NFP)",
        "kind": "labor",
-       "score": -1,
-       "usd_score": -1,
+       "score": -2,
+       "usd_score": -2,
        "available": true,
        "value": "Ist −6 Tsd. · Prognose 90 Tsd.",
        "detail": "Abweichung −96 Tsd. · Non Farm Payrolls vom 04.12.2026",
@@ -5220,7 +5220,7 @@
        "period": "Nov 2026",
        "source": "Prognosen",
        "metrics": {
-        "z": -0.989,
+        "z": -1.116,
         "surprise": [
          -96.0
         ],
@@ -5485,8 +5485,8 @@
      "short": "Jobs",
      "label": "Neue Stellen (NFP)",
      "kind": "labor",
-     "score": -1,
-     "usd_score": -1,
+     "score": -2,
+     "usd_score": -2,
      "available": true,
      "value": "Ist −6 Tsd. · Prognose 90 Tsd.",
      "detail": "Abweichung −96 Tsd. · Non Farm Payrolls vom 04.12.2026",
@@ -5494,7 +5494,7 @@
      "period": "Nov 2026",
      "source": "Prognosen",
      "metrics": {
-      "z": -0.989,
+      "z": -1.116,
       "surprise": [
        -96.0
       ],
@@ -5619,7 +5619,7 @@
  ],
  "crowd": {
   "configured": true,
-  "time": "2026-12-05 01:26"
+  "time": "2026-12-05 07:18"
  },
  "sources": [
   {
@@ -5725,8 +5725,8 @@
    "name": "FRED NASDAQ100 (Prüfung)",
    "ok": true,
    "source": "FRED",
-   "rows": 734,
-   "last": "2026-12-03",
+   "rows": 735,
+   "last": "2026-12-04",
    "stale": false,
    "error": ""
   },
@@ -5742,7 +5742,7 @@
   {
    "name": "COT Gold (COMEX)",
    "ok": true,
-   "source": "CFTC API, geladen 04.12. 21:31",
+   "source": "CFTC API",
    "rows": 400,
    "last": "2026-12-01",
    "stale": false,
@@ -5751,7 +5751,7 @@
   {
    "name": "COT Silber (COMEX)",
    "ok": true,
-   "source": "CFTC API, geladen 04.12. 21:31",
+   "source": "CFTC API",
    "rows": 400,
    "last": "2026-12-01",
    "stale": false,
@@ -5760,7 +5760,7 @@
   {
    "name": "COT US Dollar Index (ICE)",
    "ok": true,
-   "source": "CFTC API, geladen 04.12. 21:31",
+   "source": "CFTC API",
    "rows": 400,
    "last": "2026-12-01",
    "stale": false,
@@ -5769,7 +5769,7 @@
   {
    "name": "COT E-mini S&P 500 (CME)",
    "ok": true,
-   "source": "CFTC API, geladen 04.12. 21:31",
+   "source": "CFTC API",
    "rows": 400,
    "last": "2026-12-01",
    "stale": false,
@@ -5778,7 +5778,7 @@
   {
    "name": "COT E-mini Nasdaq-100 (CME)",
    "ok": true,
-   "source": "CFTC API, geladen 04.12. 21:31",
+   "source": "CFTC API",
    "rows": 400,
    "last": "2026-12-01",
    "stale": false,
@@ -5806,7 +5806,7 @@
    "name": "Kurse Dollar-Index",
    "ok": true,
    "source": "Yahoo Finance DX-Y.NYB",
-   "rows": 4277,
+   "rows": 4276,
    "last": "2026-12-04",
    "stale": false,
    "error": ""
@@ -5815,7 +5815,7 @@
    "name": "Kurse S&P 500",
    "ok": true,
    "source": "Yahoo Finance ^GSPC",
-   "rows": 4276,
+   "rows": 4275,
    "last": "2026-12-04",
    "stale": false,
    "error": ""
@@ -5824,7 +5824,7 @@
    "name": "Kurse Nasdaq 100",
    "ok": true,
    "source": "Yahoo Finance ^NDX",
-   "rows": 4276,
+   "rows": 4275,
    "last": "2026-12-04",
    "stale": false,
    "error": ""
@@ -5870,7 +5870,7 @@
   {
    "name": "Gegenprobe TradingView",
    "status": "ok",
-   "message": "Kurse sowie 50- und 200-Tage-Linien stimmen mit TradingView überein (Kursabweichung: Gold 0,12 %, Silber 0,19 %, Dollar-Index 0,00 %, S&P 500 0,00 %, Nasdaq 100 0,00 %)",
+   "message": "Kurse sowie 50- und 200-Tage-Linien stimmen mit TradingView überein (Kursabweichung: Gold 0,12 %, Silber 0,19 %, Dollar-Index 0,04 %, S&P 500 0,00 %, Nasdaq 100 0,00 %)",
    "fixed": false
   },
   {
@@ -5912,7 +5912,7 @@
   {
    "name": "Retail-Sentiment",
    "status": "ok",
-   "message": "Myfxbook-Daten vom 05.12.2026, 01:26 Uhr",
+   "message": "Myfxbook-Daten vom 05.12.2026, 07:18 Uhr",
    "fixed": false
   }
  ],
