@@ -332,7 +332,9 @@ def macro_surprise(f: dict, cal: pd.DataFrame | None, as_of: pd.Timestamp | None
     parts, devs = [], []
     for x in use:
         e = x["ev"]
-        tag = " J/J" if "YoY" in e["title"] else (" M/M" if "MoM" in e["title"] and len(use) > 1 else "")
+        # Bei Faktoren mit Jahres- und Monatsrate (Inflation) steht das Kürzel immer dabei, auch wenn nur
+        # eine erschienen ist (Okt 2026: keine Jahresrate vom BLS, weil der Okt 2025 fehlt).
+        tag = " J/J" if "YoY" in e["title"] else (" M/M" if "MoM" in e["title"] and len(f["cal"]) > 1 else "")
         parts.append(f"Ist{tag} {_val(f, e['actual'] / div)} · Prognose {_val(f, e['forecast'] / div)}")
         devs.append(_val(f, x["s"], True))
     e0 = use[0]["ev"]

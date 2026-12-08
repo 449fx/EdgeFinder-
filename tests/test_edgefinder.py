@@ -120,6 +120,21 @@ def test_surprise_strong_beat_and_unemployment_inverted():
     assert early.date < "2026-11-01"
 
 
+def test_surprise_month_rate_is_labelled_without_year_rate():
+    # Okt 2026: Das BLS veröffentlicht nur die Monatsrate. Ohne "M/M" läse sich 0,4 % wie die Jahresrate.
+    rows = []
+    for i, m in enumerate(pd.date_range("2025-01-01", "2026-10-01", freq="MS")):
+        day = m + pd.Timedelta(days=40)
+        rows.append([f"m{i}", "Inflation Rate MoM", day, m, "", 0.4, 0.3, np.nan])
+        if m < pd.Timestamp("2026-10-01"):
+            rows.append([f"y{i}", "Inflation Rate YoY", day, m, "", 3.7, 3.6, np.nan])
+        rows.append([f"i{i}", "Industrial Production MoM", day, m, "", 0.2, 0.1, np.nan])
+    cal = _cal(rows)
+    assert factors.macro_surprise(_f("inflation"), cal).value == "Ist M/M 0,4 % · Prognose 0,3 %"
+    # Faktoren, die es nur als Monatsrate gibt, bleiben ohne Kürzel
+    assert factors.macro_surprise(_f("industry"), cal).value == "Ist 0,2 % · Prognose 0,1 %"
+
+
 def test_calendar_series_prefers_final():
     rows = []
     for i, m in enumerate(pd.date_range("2024-01-01", periods=24, freq="MS")):
