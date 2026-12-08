@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T21:25+01:00",
- "generated_label": "08.12.2026, 21:25 Uhr",
+ "generated_at": "2026-12-08T22:22+01:00",
+ "generated_label": "08.12.2026, 22:22 Uhr",
  "thresholds": {
   "very": 10,
   "mild": 4
@@ -54,12 +54,12 @@
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 3763.88,
+      "last": 3757.1400000000003,
       "date": "2026-12-08",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAU= + Swissquote",
-      "time": "2026-12-08T20:25:38.990000010+00:00"
+      "time": "2026-12-08T21:22:13.187000036+00:00"
      },
      "price_source": "CNBC XAU= + Swissquote",
      "factors": [
@@ -93,7 +93,7 @@
        "value": "55 % long · 45 % short",
        "detail": "Myfxbook XAUUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-08",
-       "period": "Stand 08.12. 21:25",
+       "period": "Stand 08.12. 22:22",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 55.0
@@ -127,15 +127,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 3.763,88 · SMA50 3.939,93 (fallend) · SMA200 4.318,55",
+       "detail": "Kurs 3.757,14 · SMA50 3.939,80 (fallend) · SMA200 4.318,51",
        "date": "2026-12-08",
        "period": "Stand 08.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 3763.88,
-        "sma_fast": 3939.9336700000003,
-        "sma_slow": 4318.5480115,
-        "slope": -121.1655780000001
+        "close": 3757.1400000000003,
+        "sma_fast": 3939.79887,
+        "sma_slow": 4318.5143115,
+        "slope": -121.30037800000036
        }
       },
       {
@@ -309,13 +309,13 @@
        "usd_score": 1,
        "available": true,
        "value": "4,79 %",
-       "detail": "+0,18 Prozentpunkte in 1 Monat",
-       "date": "2026-12-04",
-       "period": "04.12.2026",
+       "detail": "+0,21 Prozentpunkte in 1 Monat",
+       "date": "2026-12-07",
+       "period": "07.12.2026",
        "source": "Marktdaten",
        "metrics": {
         "latest": 4.79,
-        "change_1m": 0.17999999999999972
+        "change_1m": 0.20999999999999996
        }
       },
       {
@@ -326,13 +326,13 @@
        "score": -2,
        "usd_score": 2,
        "available": true,
-       "value": "2,90 %",
+       "value": "2,89 %",
        "detail": "+0,25 Prozentpunkte in 1 Monat",
-       "date": "2026-12-04",
-       "period": "04.12.2026",
+       "date": "2026-12-07",
+       "period": "07.12.2026",
        "source": "Marktdaten",
        "metrics": {
-        "latest": 2.9,
+        "latest": 2.89,
         "change_1m": 0.25
        }
       }
@@ -347,12 +347,12 @@
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 45.195,
+      "last": 45.059,
       "date": "2026-12-08",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAG= + Swissquote",
-      "time": "2026-12-08T20:25:40.108999968+00:00"
+      "time": "2026-12-08T21:22:17.075000048+00:00"
      },
      "price_source": "CNBC XAG= + Swissquote",
      "factors": [
@@ -386,7 +386,7 @@
        "value": "60 % long · 40 % short",
        "detail": "Myfxbook XAGUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-08",
-       "period": "Stand 08.12. 21:25",
+       "period": "Stand 08.12. 22:22",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 60.0
@@ -400,15 +400,15 @@
        "score": 1,
        "usd_score": null,
        "available": true,
-       "value": "Ø +3,5 %",
-       "detail": "In 7 von 12 Jahren stieg der Kurs in den 30 Tagen ab heute",
+       "value": "Ø +3,2 %",
+       "detail": "In 9 von 14 Jahren stieg der Kurs in den 30 Tagen ab heute",
        "date": "2026-12-08",
-       "period": "12 Jahre",
+       "period": "14 Jahre",
        "source": "Kurse",
        "metrics": {
-        "mean_pct": 3.495,
-        "hit_rate": 0.583,
-        "years": 12
+        "mean_pct": 3.208,
+        "hit_rate": 0.643,
+        "years": 14
        }
       },
       {
@@ -420,15 +420,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 45,195 · SMA50 51,564 (fallend) · SMA200 64,927",
+       "detail": "Kurs 45,059 · SMA50 51,561 (fallend) · SMA200 64,795",
        "date": "2026-12-08",
        "period": "Stand 08.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 45.195,
-        "sma_fast": 51.564142000000004,
-        "sma_slow": 64.926853,
-        "slope": -4.025019999999991
+        "close": 45.059,
+        "sma_fast": 51.56142199999999,
+        "sma_slow": 64.794552,
+        "slope": -4.0139720000000025
        }
       },
       {
@@ -602,13 +602,13 @@
        "usd_score": 1,
        "available": true,
        "value": "4,79 %",
-       "detail": "+0,18 Prozentpunkte in 1 Monat",
-       "date": "2026-12-04",
-       "period": "04.12.2026",
+       "detail": "+0,21 Prozentpunkte in 1 Monat",
+       "date": "2026-12-07",
+       "period": "07.12.2026",
        "source": "Marktdaten",
        "metrics": {
         "latest": 4.79,
-        "change_1m": 0.17999999999999972
+        "change_1m": 0.20999999999999996
        }
       },
       {
@@ -619,13 +619,13 @@
        "score": -2,
        "usd_score": 2,
        "available": true,
-       "value": "2,90 %",
+       "value": "2,89 %",
        "detail": "+0,25 Prozentpunkte in 1 Monat",
-       "date": "2026-12-04",
-       "period": "04.12.2026",
+       "date": "2026-12-07",
+       "period": "07.12.2026",
        "source": "Marktdaten",
        "metrics": {
-        "latest": 2.9,
+        "latest": 2.89,
         "change_1m": 0.25
        }
       }
@@ -640,12 +640,12 @@
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 104.7239990234375,
+      "last": 104.73899841308594,
       "date": "2026-12-08",
       "unit": "",
       "kind": "",
       "source": "Yahoo Finance DX-Y.NYB",
-      "time": "2026-12-08T20:15:38+00:00"
+      "time": "2026-12-08T21:12:16+00:00"
      },
      "price_source": "Yahoo Finance DX-Y.NYB",
      "factors": [
@@ -679,7 +679,7 @@
        "value": "24 % long · 76 % short",
        "detail": "USD-Positionierung aus EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF (gewichtet wie der DXY) · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-08",
-       "period": "Stand 08.12. 21:25",
+       "period": "Stand 08.12. 22:22",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 23.7
@@ -713,15 +713,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs über SMA200",
-       "detail": "Kurs 104,724 · SMA50 102,758 (steigend) · SMA200 100,403",
+       "detail": "Kurs 104,739 · SMA50 102,759 (steigend) · SMA200 100,403",
        "date": "2026-12-08",
        "period": "Stand 08.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 104.7239990234375,
-        "sma_fast": 102.75828033447266,
-        "sma_slow": 100.4030202102661,
-        "slope": 0.7750799560546966
+        "close": 104.73899841308594,
+        "sma_fast": 102.75858032226563,
+        "sma_slow": 100.40309520721435,
+        "slope": 0.7753799438476676
        }
       },
       {
@@ -895,13 +895,13 @@
        "usd_score": 1,
        "available": true,
        "value": "4,79 %",
-       "detail": "+0,18 Prozentpunkte in 1 Monat",
-       "date": "2026-12-04",
-       "period": "04.12.2026",
+       "detail": "+0,21 Prozentpunkte in 1 Monat",
+       "date": "2026-12-07",
+       "period": "07.12.2026",
        "source": "Marktdaten",
        "metrics": {
         "latest": 4.79,
-        "change_1m": 0.17999999999999972
+        "change_1m": 0.20999999999999996
        }
       },
       {
@@ -912,13 +912,13 @@
        "score": 2,
        "usd_score": 2,
        "available": true,
-       "value": "2,90 %",
+       "value": "2,89 %",
        "detail": "+0,25 Prozentpunkte in 1 Monat",
-       "date": "2026-12-04",
-       "period": "04.12.2026",
+       "date": "2026-12-07",
+       "period": "07.12.2026",
        "source": "Marktdaten",
        "metrics": {
-        "latest": 2.9,
+        "latest": 2.89,
         "change_1m": 0.25
        }
       }
@@ -933,12 +933,12 @@
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 7260.669921875,
+      "last": 7257.080078125,
       "date": "2026-12-08",
       "unit": "USD",
       "kind": "Kassa",
       "source": "Yahoo Finance ^GSPC",
-      "time": "2026-12-08T20:25:39+00:00"
+      "time": "2026-12-08T21:20:01+00:00"
      },
      "price_source": "Yahoo Finance ^GSPC",
      "factors": [
@@ -1007,15 +1007,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 7.260,67 · SMA50 7.542,11 (fallend) · SMA200 7.370,94",
+       "detail": "Kurs 7.257,08 · SMA50 7.542,04 (fallend) · SMA200 7.370,92",
        "date": "2026-12-08",
        "period": "Stand 08.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 7260.669921875,
-        "sma_fast": 7542.1083984375,
-        "sma_slow": 7370.940161132812,
-        "slope": -75.49180664062533
+        "close": 7257.080078125,
+        "sma_fast": 7542.0366015625,
+        "sma_slow": 7370.922211914062,
+        "slope": -75.56360351562489
        }
       },
       {
@@ -1189,13 +1189,13 @@
        "usd_score": 1,
        "available": true,
        "value": "4,79 %",
-       "detail": "+0,18 Prozentpunkte in 1 Monat",
-       "date": "2026-12-04",
-       "period": "04.12.2026",
+       "detail": "+0,21 Prozentpunkte in 1 Monat",
+       "date": "2026-12-07",
+       "period": "07.12.2026",
        "source": "Marktdaten",
        "metrics": {
         "latest": 4.79,
-        "change_1m": 0.17999999999999972
+        "change_1m": 0.20999999999999996
        }
       },
       {
@@ -1206,13 +1206,13 @@
        "score": -2,
        "usd_score": 2,
        "available": true,
-       "value": "2,90 %",
+       "value": "2,89 %",
        "detail": "+0,25 Prozentpunkte in 1 Monat",
-       "date": "2026-12-04",
-       "period": "04.12.2026",
+       "date": "2026-12-07",
+       "period": "07.12.2026",
        "source": "Marktdaten",
        "metrics": {
-        "latest": 2.9,
+        "latest": 2.89,
         "change_1m": 0.25
        }
       }
@@ -1227,12 +1227,12 @@
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 26706.82421875,
+      "last": 26691.376953125,
       "date": "2026-12-08",
       "unit": "USD",
       "kind": "Kassa",
       "source": "Yahoo Finance ^NDX",
-      "time": "2026-12-08T20:25:39+00:00"
+      "time": "2026-12-08T21:22:15+00:00"
      },
      "price_source": "Yahoo Finance ^NDX",
      "factors": [
@@ -1301,15 +1301,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 26.706,82 · SMA50 28.548,41 (fallend) · SMA200 28.179,03",
+       "detail": "Kurs 26.691,38 · SMA50 28.548,11 (fallend) · SMA200 28.178,95",
        "date": "2026-12-08",
        "period": "Stand 08.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 26706.82421875,
-        "sma_fast": 28548.4144921875,
-        "sma_slow": 28179.026396484376,
-        "slope": -628.2257031249974
+        "close": 26691.376953125,
+        "sma_fast": 28548.105546875,
+        "sma_slow": 28178.94916015625,
+        "slope": -628.5346484375004
        }
       },
       {
@@ -1483,13 +1483,13 @@
        "usd_score": 1,
        "available": true,
        "value": "4,79 %",
-       "detail": "+0,18 Prozentpunkte in 1 Monat",
-       "date": "2026-12-04",
-       "period": "04.12.2026",
+       "detail": "+0,21 Prozentpunkte in 1 Monat",
+       "date": "2026-12-07",
+       "period": "07.12.2026",
        "source": "Marktdaten",
        "metrics": {
         "latest": 4.79,
-        "change_1m": 0.17999999999999972
+        "change_1m": 0.20999999999999996
        }
       },
       {
@@ -1500,13 +1500,13 @@
        "score": -2,
        "usd_score": 2,
        "available": true,
-       "value": "2,90 %",
+       "value": "2,89 %",
        "detail": "+0,25 Prozentpunkte in 1 Monat",
-       "date": "2026-12-04",
-       "period": "04.12.2026",
+       "date": "2026-12-07",
+       "period": "07.12.2026",
        "source": "Marktdaten",
        "metrics": {
-        "latest": 2.9,
+        "latest": 2.89,
         "change_1m": 0.25
        }
       }
@@ -1685,13 +1685,13 @@
      "usd_score": 1,
      "available": true,
      "value": "4,79 %",
-     "detail": "+0,18 Prozentpunkte in 1 Monat",
-     "date": "2026-12-04",
-     "period": "04.12.2026",
+     "detail": "+0,21 Prozentpunkte in 1 Monat",
+     "date": "2026-12-07",
+     "period": "07.12.2026",
      "source": "Marktdaten",
      "metrics": {
       "latest": 4.79,
-      "change_1m": 0.17999999999999972
+      "change_1m": 0.20999999999999996
      }
     },
     {
@@ -1702,13 +1702,13 @@
      "score": 2,
      "usd_score": 2,
      "available": true,
-     "value": "2,90 %",
+     "value": "2,89 %",
      "detail": "+0,25 Prozentpunkte in 1 Monat",
-     "date": "2026-12-04",
-     "period": "04.12.2026",
+     "date": "2026-12-07",
+     "period": "07.12.2026",
      "source": "Marktdaten",
      "metrics": {
-      "latest": 2.9,
+      "latest": 2.89,
       "change_1m": 0.25
      }
     }
@@ -1725,12 +1725,12 @@
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 3763.88,
+      "last": 3757.1400000000003,
       "date": "2026-12-08",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAU= + Swissquote",
-      "time": "2026-12-08T20:25:38.990000010+00:00"
+      "time": "2026-12-08T21:22:13.187000036+00:00"
      },
      "price_source": "CNBC XAU= + Swissquote",
      "factors": [
@@ -1764,7 +1764,7 @@
        "value": "55 % long · 45 % short",
        "detail": "Myfxbook XAUUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-08",
-       "period": "Stand 08.12. 21:25",
+       "period": "Stand 08.12. 22:22",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 55.0
@@ -1798,15 +1798,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 3.763,88 · SMA50 3.939,93 (fallend) · SMA200 4.318,55",
+       "detail": "Kurs 3.757,14 · SMA50 3.939,80 (fallend) · SMA200 4.318,51",
        "date": "2026-12-08",
        "period": "Stand 08.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 3763.88,
-        "sma_fast": 3939.9336700000003,
-        "sma_slow": 4318.5480115,
-        "slope": -121.1655780000001
+        "close": 3757.1400000000003,
+        "sma_fast": 3939.79887,
+        "sma_slow": 4318.5143115,
+        "slope": -121.30037800000036
        }
       },
       {
@@ -1998,13 +1998,13 @@
        "usd_score": 1,
        "available": true,
        "value": "4,79 %",
-       "detail": "+0,18 Prozentpunkte in 1 Monat",
-       "date": "2026-12-04",
-       "period": "04.12.2026",
+       "detail": "+0,21 Prozentpunkte in 1 Monat",
+       "date": "2026-12-07",
+       "period": "07.12.2026",
        "source": "FRED",
        "metrics": {
         "latest": 4.79,
-        "change_1m": 0.17999999999999972
+        "change_1m": 0.20999999999999996
        }
       },
       {
@@ -2015,13 +2015,13 @@
        "score": -2,
        "usd_score": 2,
        "available": true,
-       "value": "2,90 %",
+       "value": "2,89 %",
        "detail": "+0,25 Prozentpunkte in 1 Monat",
-       "date": "2026-12-04",
-       "period": "04.12.2026",
+       "date": "2026-12-07",
+       "period": "07.12.2026",
        "source": "FRED",
        "metrics": {
-        "latest": 2.9,
+        "latest": 2.89,
         "change_1m": 0.25
        }
       }
@@ -2036,12 +2036,12 @@
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 45.195,
+      "last": 45.059,
       "date": "2026-12-08",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAG= + Swissquote",
-      "time": "2026-12-08T20:25:40.108999968+00:00"
+      "time": "2026-12-08T21:22:17.075000048+00:00"
      },
      "price_source": "CNBC XAG= + Swissquote",
      "factors": [
@@ -2075,7 +2075,7 @@
        "value": "60 % long · 40 % short",
        "detail": "Myfxbook XAGUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-08",
-       "period": "Stand 08.12. 21:25",
+       "period": "Stand 08.12. 22:22",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 60.0
@@ -2089,15 +2089,15 @@
        "score": 1,
        "usd_score": null,
        "available": true,
-       "value": "Ø +3,5 %",
-       "detail": "In 7 von 12 Jahren stieg der Kurs in den 30 Tagen ab heute",
+       "value": "Ø +3,2 %",
+       "detail": "In 9 von 14 Jahren stieg der Kurs in den 30 Tagen ab heute",
        "date": "2026-12-08",
-       "period": "12 Jahre",
+       "period": "14 Jahre",
        "source": "Kurse",
        "metrics": {
-        "mean_pct": 3.495,
-        "hit_rate": 0.583,
-        "years": 12
+        "mean_pct": 3.208,
+        "hit_rate": 0.643,
+        "years": 14
        }
       },
       {
@@ -2109,15 +2109,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 45,195 · SMA50 51,564 (fallend) · SMA200 64,927",
+       "detail": "Kurs 45,059 · SMA50 51,561 (fallend) · SMA200 64,795",
        "date": "2026-12-08",
        "period": "Stand 08.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 45.195,
-        "sma_fast": 51.564142000000004,
-        "sma_slow": 64.926853,
-        "slope": -4.025019999999991
+        "close": 45.059,
+        "sma_fast": 51.56142199999999,
+        "sma_slow": 64.794552,
+        "slope": -4.0139720000000025
        }
       },
       {
@@ -2309,13 +2309,13 @@
        "usd_score": 1,
        "available": true,
        "value": "4,79 %",
-       "detail": "+0,18 Prozentpunkte in 1 Monat",
-       "date": "2026-12-04",
-       "period": "04.12.2026",
+       "detail": "+0,21 Prozentpunkte in 1 Monat",
+       "date": "2026-12-07",
+       "period": "07.12.2026",
        "source": "FRED",
        "metrics": {
         "latest": 4.79,
-        "change_1m": 0.17999999999999972
+        "change_1m": 0.20999999999999996
        }
       },
       {
@@ -2326,13 +2326,13 @@
        "score": -2,
        "usd_score": 2,
        "available": true,
-       "value": "2,90 %",
+       "value": "2,89 %",
        "detail": "+0,25 Prozentpunkte in 1 Monat",
-       "date": "2026-12-04",
-       "period": "04.12.2026",
+       "date": "2026-12-07",
+       "period": "07.12.2026",
        "source": "FRED",
        "metrics": {
-        "latest": 2.9,
+        "latest": 2.89,
         "change_1m": 0.25
        }
       }
@@ -2347,12 +2347,12 @@
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 104.7239990234375,
+      "last": 104.73899841308594,
       "date": "2026-12-08",
       "unit": "",
       "kind": "",
       "source": "Yahoo Finance DX-Y.NYB",
-      "time": "2026-12-08T20:15:38+00:00"
+      "time": "2026-12-08T21:12:16+00:00"
      },
      "price_source": "Yahoo Finance DX-Y.NYB",
      "factors": [
@@ -2386,7 +2386,7 @@
        "value": "24 % long · 76 % short",
        "detail": "USD-Positionierung aus EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF (gewichtet wie der DXY) · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-08",
-       "period": "Stand 08.12. 21:25",
+       "period": "Stand 08.12. 22:22",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 23.7
@@ -2420,15 +2420,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs über SMA200",
-       "detail": "Kurs 104,724 · SMA50 102,758 (steigend) · SMA200 100,403",
+       "detail": "Kurs 104,739 · SMA50 102,759 (steigend) · SMA200 100,403",
        "date": "2026-12-08",
        "period": "Stand 08.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 104.7239990234375,
-        "sma_fast": 102.75828033447266,
-        "sma_slow": 100.4030202102661,
-        "slope": 0.7750799560546966
+        "close": 104.73899841308594,
+        "sma_fast": 102.75858032226563,
+        "sma_slow": 100.40309520721435,
+        "slope": 0.7753799438476676
        }
       },
       {
@@ -2620,13 +2620,13 @@
        "usd_score": 1,
        "available": true,
        "value": "4,79 %",
-       "detail": "+0,18 Prozentpunkte in 1 Monat",
-       "date": "2026-12-04",
-       "period": "04.12.2026",
+       "detail": "+0,21 Prozentpunkte in 1 Monat",
+       "date": "2026-12-07",
+       "period": "07.12.2026",
        "source": "FRED",
        "metrics": {
         "latest": 4.79,
-        "change_1m": 0.17999999999999972
+        "change_1m": 0.20999999999999996
        }
       },
       {
@@ -2637,13 +2637,13 @@
        "score": 2,
        "usd_score": 2,
        "available": true,
-       "value": "2,90 %",
+       "value": "2,89 %",
        "detail": "+0,25 Prozentpunkte in 1 Monat",
-       "date": "2026-12-04",
-       "period": "04.12.2026",
+       "date": "2026-12-07",
+       "period": "07.12.2026",
        "source": "FRED",
        "metrics": {
-        "latest": 2.9,
+        "latest": 2.89,
         "change_1m": 0.25
        }
       }
@@ -2658,12 +2658,12 @@
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 7260.669921875,
+      "last": 7257.080078125,
       "date": "2026-12-08",
       "unit": "USD",
       "kind": "Kassa",
       "source": "Yahoo Finance ^GSPC",
-      "time": "2026-12-08T20:25:39+00:00"
+      "time": "2026-12-08T21:20:01+00:00"
      },
      "price_source": "Yahoo Finance ^GSPC",
      "factors": [
@@ -2732,15 +2732,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 7.260,67 · SMA50 7.542,11 (fallend) · SMA200 7.370,94",
+       "detail": "Kurs 7.257,08 · SMA50 7.542,04 (fallend) · SMA200 7.370,92",
        "date": "2026-12-08",
        "period": "Stand 08.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 7260.669921875,
-        "sma_fast": 7542.1083984375,
-        "sma_slow": 7370.940161132812,
-        "slope": -75.49180664062533
+        "close": 7257.080078125,
+        "sma_fast": 7542.0366015625,
+        "sma_slow": 7370.922211914062,
+        "slope": -75.56360351562489
        }
       },
       {
@@ -2932,13 +2932,13 @@
        "usd_score": 1,
        "available": true,
        "value": "4,79 %",
-       "detail": "+0,18 Prozentpunkte in 1 Monat",
-       "date": "2026-12-04",
-       "period": "04.12.2026",
+       "detail": "+0,21 Prozentpunkte in 1 Monat",
+       "date": "2026-12-07",
+       "period": "07.12.2026",
        "source": "FRED",
        "metrics": {
         "latest": 4.79,
-        "change_1m": 0.17999999999999972
+        "change_1m": 0.20999999999999996
        }
       },
       {
@@ -2949,13 +2949,13 @@
        "score": -2,
        "usd_score": 2,
        "available": true,
-       "value": "2,90 %",
+       "value": "2,89 %",
        "detail": "+0,25 Prozentpunkte in 1 Monat",
-       "date": "2026-12-04",
-       "period": "04.12.2026",
+       "date": "2026-12-07",
+       "period": "07.12.2026",
        "source": "FRED",
        "metrics": {
-        "latest": 2.9,
+        "latest": 2.89,
         "change_1m": 0.25
        }
       }
@@ -2970,12 +2970,12 @@
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 26706.82421875,
+      "last": 26691.376953125,
       "date": "2026-12-08",
       "unit": "USD",
       "kind": "Kassa",
       "source": "Yahoo Finance ^NDX",
-      "time": "2026-12-08T20:25:39+00:00"
+      "time": "2026-12-08T21:22:15+00:00"
      },
      "price_source": "Yahoo Finance ^NDX",
      "factors": [
@@ -3044,15 +3044,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 26.706,82 · SMA50 28.548,41 (fallend) · SMA200 28.179,03",
+       "detail": "Kurs 26.691,38 · SMA50 28.548,11 (fallend) · SMA200 28.178,95",
        "date": "2026-12-08",
        "period": "Stand 08.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 26706.82421875,
-        "sma_fast": 28548.4144921875,
-        "sma_slow": 28179.026396484376,
-        "slope": -628.2257031249974
+        "close": 26691.376953125,
+        "sma_fast": 28548.105546875,
+        "sma_slow": 28178.94916015625,
+        "slope": -628.5346484375004
        }
       },
       {
@@ -3244,13 +3244,13 @@
        "usd_score": 1,
        "available": true,
        "value": "4,79 %",
-       "detail": "+0,18 Prozentpunkte in 1 Monat",
-       "date": "2026-12-04",
-       "period": "04.12.2026",
+       "detail": "+0,21 Prozentpunkte in 1 Monat",
+       "date": "2026-12-07",
+       "period": "07.12.2026",
        "source": "FRED",
        "metrics": {
         "latest": 4.79,
-        "change_1m": 0.17999999999999972
+        "change_1m": 0.20999999999999996
        }
       },
       {
@@ -3261,13 +3261,13 @@
        "score": -2,
        "usd_score": 2,
        "available": true,
-       "value": "2,90 %",
+       "value": "2,89 %",
        "detail": "+0,25 Prozentpunkte in 1 Monat",
-       "date": "2026-12-04",
-       "period": "04.12.2026",
+       "date": "2026-12-07",
+       "period": "07.12.2026",
        "source": "FRED",
        "metrics": {
-        "latest": 2.9,
+        "latest": 2.89,
         "change_1m": 0.25
        }
       }
@@ -3464,13 +3464,13 @@
      "usd_score": 1,
      "available": true,
      "value": "4,79 %",
-     "detail": "+0,18 Prozentpunkte in 1 Monat",
-     "date": "2026-12-04",
-     "period": "04.12.2026",
+     "detail": "+0,21 Prozentpunkte in 1 Monat",
+     "date": "2026-12-07",
+     "period": "07.12.2026",
      "source": "FRED",
      "metrics": {
       "latest": 4.79,
-      "change_1m": 0.17999999999999972
+      "change_1m": 0.20999999999999996
      }
     },
     {
@@ -3481,13 +3481,13 @@
      "score": 2,
      "usd_score": 2,
      "available": true,
-     "value": "2,90 %",
+     "value": "2,89 %",
      "detail": "+0,25 Prozentpunkte in 1 Monat",
-     "date": "2026-12-04",
-     "period": "04.12.2026",
+     "date": "2026-12-07",
+     "period": "07.12.2026",
      "source": "FRED",
      "metrics": {
-      "latest": 2.9,
+      "latest": 2.89,
       "change_1m": 0.25
      }
     }
@@ -3504,12 +3504,12 @@
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 3763.88,
+      "last": 3757.1400000000003,
       "date": "2026-12-08",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAU= + Swissquote",
-      "time": "2026-12-08T20:25:38.990000010+00:00"
+      "time": "2026-12-08T21:22:13.187000036+00:00"
      },
      "price_source": "CNBC XAU= + Swissquote",
      "factors": [
@@ -3543,7 +3543,7 @@
        "value": "55 % long · 45 % short",
        "detail": "Myfxbook XAUUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-08",
-       "period": "Stand 08.12. 21:25",
+       "period": "Stand 08.12. 22:22",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 55.0
@@ -3577,15 +3577,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 3.763,88 · SMA50 3.939,93 (fallend) · SMA200 4.318,55",
+       "detail": "Kurs 3.757,14 · SMA50 3.939,80 (fallend) · SMA200 4.318,51",
        "date": "2026-12-08",
        "period": "Stand 08.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 3763.88,
-        "sma_fast": 3939.9336700000003,
-        "sma_slow": 4318.5480115,
-        "slope": -121.1655780000001
+        "close": 3757.1400000000003,
+        "sma_fast": 3939.79887,
+        "sma_slow": 4318.5143115,
+        "slope": -121.30037800000036
        }
       },
       {
@@ -3831,13 +3831,13 @@
        "usd_score": 1,
        "available": true,
        "value": "4,79 %",
-       "detail": "+0,18 Prozentpunkte in 1 Monat · keine Prognosen, Marktdaten",
-       "date": "2026-12-04",
-       "period": "04.12.2026",
+       "detail": "+0,21 Prozentpunkte in 1 Monat · keine Prognosen, Marktdaten",
+       "date": "2026-12-07",
+       "period": "07.12.2026",
        "source": "Marktdaten",
        "metrics": {
         "latest": 4.79,
-        "change_1m": 0.17999999999999972
+        "change_1m": 0.20999999999999996
        }
       },
       {
@@ -3848,13 +3848,13 @@
        "score": -2,
        "usd_score": 2,
        "available": true,
-       "value": "2,90 %",
+       "value": "2,89 %",
        "detail": "+0,25 Prozentpunkte in 1 Monat · keine Prognosen, Marktdaten",
-       "date": "2026-12-04",
-       "period": "04.12.2026",
+       "date": "2026-12-07",
+       "period": "07.12.2026",
        "source": "Marktdaten",
        "metrics": {
-        "latest": 2.9,
+        "latest": 2.89,
         "change_1m": 0.25
        }
       }
@@ -3869,12 +3869,12 @@
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 45.195,
+      "last": 45.059,
       "date": "2026-12-08",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAG= + Swissquote",
-      "time": "2026-12-08T20:25:40.108999968+00:00"
+      "time": "2026-12-08T21:22:17.075000048+00:00"
      },
      "price_source": "CNBC XAG= + Swissquote",
      "factors": [
@@ -3908,7 +3908,7 @@
        "value": "60 % long · 40 % short",
        "detail": "Myfxbook XAGUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-08",
-       "period": "Stand 08.12. 21:25",
+       "period": "Stand 08.12. 22:22",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 60.0
@@ -3922,15 +3922,15 @@
        "score": 1,
        "usd_score": null,
        "available": true,
-       "value": "Ø +3,5 %",
-       "detail": "In 7 von 12 Jahren stieg der Kurs in den 30 Tagen ab heute",
+       "value": "Ø +3,2 %",
+       "detail": "In 9 von 14 Jahren stieg der Kurs in den 30 Tagen ab heute",
        "date": "2026-12-08",
-       "period": "12 Jahre",
+       "period": "14 Jahre",
        "source": "Kurse",
        "metrics": {
-        "mean_pct": 3.495,
-        "hit_rate": 0.583,
-        "years": 12
+        "mean_pct": 3.208,
+        "hit_rate": 0.643,
+        "years": 14
        }
       },
       {
@@ -3942,15 +3942,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 45,195 · SMA50 51,564 (fallend) · SMA200 64,927",
+       "detail": "Kurs 45,059 · SMA50 51,561 (fallend) · SMA200 64,795",
        "date": "2026-12-08",
        "period": "Stand 08.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 45.195,
-        "sma_fast": 51.564142000000004,
-        "sma_slow": 64.926853,
-        "slope": -4.025019999999991
+        "close": 45.059,
+        "sma_fast": 51.56142199999999,
+        "sma_slow": 64.794552,
+        "slope": -4.0139720000000025
        }
       },
       {
@@ -4196,13 +4196,13 @@
        "usd_score": 1,
        "available": true,
        "value": "4,79 %",
-       "detail": "+0,18 Prozentpunkte in 1 Monat · keine Prognosen, Marktdaten",
-       "date": "2026-12-04",
-       "period": "04.12.2026",
+       "detail": "+0,21 Prozentpunkte in 1 Monat · keine Prognosen, Marktdaten",
+       "date": "2026-12-07",
+       "period": "07.12.2026",
        "source": "Marktdaten",
        "metrics": {
         "latest": 4.79,
-        "change_1m": 0.17999999999999972
+        "change_1m": 0.20999999999999996
        }
       },
       {
@@ -4213,13 +4213,13 @@
        "score": -2,
        "usd_score": 2,
        "available": true,
-       "value": "2,90 %",
+       "value": "2,89 %",
        "detail": "+0,25 Prozentpunkte in 1 Monat · keine Prognosen, Marktdaten",
-       "date": "2026-12-04",
-       "period": "04.12.2026",
+       "date": "2026-12-07",
+       "period": "07.12.2026",
        "source": "Marktdaten",
        "metrics": {
-        "latest": 2.9,
+        "latest": 2.89,
         "change_1m": 0.25
        }
       }
@@ -4234,12 +4234,12 @@
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 104.7239990234375,
+      "last": 104.73899841308594,
       "date": "2026-12-08",
       "unit": "",
       "kind": "",
       "source": "Yahoo Finance DX-Y.NYB",
-      "time": "2026-12-08T20:15:38+00:00"
+      "time": "2026-12-08T21:12:16+00:00"
      },
      "price_source": "Yahoo Finance DX-Y.NYB",
      "factors": [
@@ -4273,7 +4273,7 @@
        "value": "24 % long · 76 % short",
        "detail": "USD-Positionierung aus EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF (gewichtet wie der DXY) · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-08",
-       "period": "Stand 08.12. 21:25",
+       "period": "Stand 08.12. 22:22",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 23.7
@@ -4307,15 +4307,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs über SMA200",
-       "detail": "Kurs 104,724 · SMA50 102,758 (steigend) · SMA200 100,403",
+       "detail": "Kurs 104,739 · SMA50 102,759 (steigend) · SMA200 100,403",
        "date": "2026-12-08",
        "period": "Stand 08.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 104.7239990234375,
-        "sma_fast": 102.75828033447266,
-        "sma_slow": 100.4030202102661,
-        "slope": 0.7750799560546966
+        "close": 104.73899841308594,
+        "sma_fast": 102.75858032226563,
+        "sma_slow": 100.40309520721435,
+        "slope": 0.7753799438476676
        }
       },
       {
@@ -4561,13 +4561,13 @@
        "usd_score": 1,
        "available": true,
        "value": "4,79 %",
-       "detail": "+0,18 Prozentpunkte in 1 Monat · keine Prognosen, Marktdaten",
-       "date": "2026-12-04",
-       "period": "04.12.2026",
+       "detail": "+0,21 Prozentpunkte in 1 Monat · keine Prognosen, Marktdaten",
+       "date": "2026-12-07",
+       "period": "07.12.2026",
        "source": "Marktdaten",
        "metrics": {
         "latest": 4.79,
-        "change_1m": 0.17999999999999972
+        "change_1m": 0.20999999999999996
        }
       },
       {
@@ -4578,13 +4578,13 @@
        "score": 2,
        "usd_score": 2,
        "available": true,
-       "value": "2,90 %",
+       "value": "2,89 %",
        "detail": "+0,25 Prozentpunkte in 1 Monat · keine Prognosen, Marktdaten",
-       "date": "2026-12-04",
-       "period": "04.12.2026",
+       "date": "2026-12-07",
+       "period": "07.12.2026",
        "source": "Marktdaten",
        "metrics": {
-        "latest": 2.9,
+        "latest": 2.89,
         "change_1m": 0.25
        }
       }
@@ -4599,12 +4599,12 @@
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 7260.669921875,
+      "last": 7257.080078125,
       "date": "2026-12-08",
       "unit": "USD",
       "kind": "Kassa",
       "source": "Yahoo Finance ^GSPC",
-      "time": "2026-12-08T20:25:39+00:00"
+      "time": "2026-12-08T21:20:01+00:00"
      },
      "price_source": "Yahoo Finance ^GSPC",
      "factors": [
@@ -4673,15 +4673,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 7.260,67 · SMA50 7.542,11 (fallend) · SMA200 7.370,94",
+       "detail": "Kurs 7.257,08 · SMA50 7.542,04 (fallend) · SMA200 7.370,92",
        "date": "2026-12-08",
        "period": "Stand 08.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 7260.669921875,
-        "sma_fast": 7542.1083984375,
-        "sma_slow": 7370.940161132812,
-        "slope": -75.49180664062533
+        "close": 7257.080078125,
+        "sma_fast": 7542.0366015625,
+        "sma_slow": 7370.922211914062,
+        "slope": -75.56360351562489
        }
       },
       {
@@ -4927,13 +4927,13 @@
        "usd_score": 1,
        "available": true,
        "value": "4,79 %",
-       "detail": "+0,18 Prozentpunkte in 1 Monat · keine Prognosen, Marktdaten",
-       "date": "2026-12-04",
-       "period": "04.12.2026",
+       "detail": "+0,21 Prozentpunkte in 1 Monat · keine Prognosen, Marktdaten",
+       "date": "2026-12-07",
+       "period": "07.12.2026",
        "source": "Marktdaten",
        "metrics": {
         "latest": 4.79,
-        "change_1m": 0.17999999999999972
+        "change_1m": 0.20999999999999996
        }
       },
       {
@@ -4944,13 +4944,13 @@
        "score": -2,
        "usd_score": 2,
        "available": true,
-       "value": "2,90 %",
+       "value": "2,89 %",
        "detail": "+0,25 Prozentpunkte in 1 Monat · keine Prognosen, Marktdaten",
-       "date": "2026-12-04",
-       "period": "04.12.2026",
+       "date": "2026-12-07",
+       "period": "07.12.2026",
        "source": "Marktdaten",
        "metrics": {
-        "latest": 2.9,
+        "latest": 2.89,
         "change_1m": 0.25
        }
       }
@@ -4965,12 +4965,12 @@
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 26706.82421875,
+      "last": 26691.376953125,
       "date": "2026-12-08",
       "unit": "USD",
       "kind": "Kassa",
       "source": "Yahoo Finance ^NDX",
-      "time": "2026-12-08T20:25:39+00:00"
+      "time": "2026-12-08T21:22:15+00:00"
      },
      "price_source": "Yahoo Finance ^NDX",
      "factors": [
@@ -5039,15 +5039,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 26.706,82 · SMA50 28.548,41 (fallend) · SMA200 28.179,03",
+       "detail": "Kurs 26.691,38 · SMA50 28.548,11 (fallend) · SMA200 28.178,95",
        "date": "2026-12-08",
        "period": "Stand 08.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 26706.82421875,
-        "sma_fast": 28548.4144921875,
-        "sma_slow": 28179.026396484376,
-        "slope": -628.2257031249974
+        "close": 26691.376953125,
+        "sma_fast": 28548.105546875,
+        "sma_slow": 28178.94916015625,
+        "slope": -628.5346484375004
        }
       },
       {
@@ -5293,13 +5293,13 @@
        "usd_score": 1,
        "available": true,
        "value": "4,79 %",
-       "detail": "+0,18 Prozentpunkte in 1 Monat · keine Prognosen, Marktdaten",
-       "date": "2026-12-04",
-       "period": "04.12.2026",
+       "detail": "+0,21 Prozentpunkte in 1 Monat · keine Prognosen, Marktdaten",
+       "date": "2026-12-07",
+       "period": "07.12.2026",
        "source": "Marktdaten",
        "metrics": {
         "latest": 4.79,
-        "change_1m": 0.17999999999999972
+        "change_1m": 0.20999999999999996
        }
       },
       {
@@ -5310,13 +5310,13 @@
        "score": -2,
        "usd_score": 2,
        "available": true,
-       "value": "2,90 %",
+       "value": "2,89 %",
        "detail": "+0,25 Prozentpunkte in 1 Monat · keine Prognosen, Marktdaten",
-       "date": "2026-12-04",
-       "period": "04.12.2026",
+       "date": "2026-12-07",
+       "period": "07.12.2026",
        "source": "Marktdaten",
        "metrics": {
-        "latest": 2.9,
+        "latest": 2.89,
         "change_1m": 0.25
        }
       }
@@ -5567,13 +5567,13 @@
      "usd_score": 1,
      "available": true,
      "value": "4,79 %",
-     "detail": "+0,18 Prozentpunkte in 1 Monat · keine Prognosen, Marktdaten",
-     "date": "2026-12-04",
-     "period": "04.12.2026",
+     "detail": "+0,21 Prozentpunkte in 1 Monat · keine Prognosen, Marktdaten",
+     "date": "2026-12-07",
+     "period": "07.12.2026",
      "source": "Marktdaten",
      "metrics": {
       "latest": 4.79,
-      "change_1m": 0.17999999999999972
+      "change_1m": 0.20999999999999996
      }
     },
     {
@@ -5584,13 +5584,13 @@
      "score": 2,
      "usd_score": 2,
      "available": true,
-     "value": "2,90 %",
+     "value": "2,89 %",
      "detail": "+0,25 Prozentpunkte in 1 Monat · keine Prognosen, Marktdaten",
-     "date": "2026-12-04",
-     "period": "04.12.2026",
+     "date": "2026-12-07",
+     "period": "07.12.2026",
      "source": "Marktdaten",
      "metrics": {
-      "latest": 2.9,
+      "latest": 2.89,
       "change_1m": 0.25
      }
     }
@@ -5637,7 +5637,7 @@
  ],
  "crowd": {
   "configured": true,
-  "time": "2026-12-08 21:25"
+  "time": "2026-12-08 22:22"
  },
  "sources": [
   {
@@ -5716,8 +5716,8 @@
    "name": "FRED DGS2",
    "ok": true,
    "source": "FRED",
-   "rows": 5485,
-   "last": "2026-12-04",
+   "rows": 5486,
+   "last": "2026-12-07",
    "stale": false,
    "error": ""
   },
@@ -5725,8 +5725,8 @@
    "name": "FRED DFII10",
    "ok": true,
    "source": "FRED",
-   "rows": 5485,
-   "last": "2026-12-04",
+   "rows": 5486,
+   "last": "2026-12-07",
    "stale": false,
    "error": ""
   },
@@ -5815,7 +5815,7 @@
    "name": "Kurse Silber",
    "ok": true,
    "source": "CNBC XAG= + Swissquote",
-   "rows": 6609,
+   "rows": 6871,
    "last": "2026-12-08",
    "stale": false,
    "error": ""
@@ -5888,7 +5888,7 @@
   {
    "name": "Gegenprobe TradingView",
    "status": "ok",
-   "message": "Kurse sowie 50- und 200-Tage-Linien stimmen mit TradingView überein (Kursabweichung: Gold 0,00 %, Silber 0,05 %, Dollar-Index 0,00 %, S&P 500 0,02 %, Nasdaq 100 0,01 %)",
+   "message": "Kurse sowie 50- und 200-Tage-Linien stimmen mit TradingView überein (Kursabweichung: Gold 0,02 %, Silber 0,06 %, Dollar-Index 0,01 %, S&P 500 0,00 %, Nasdaq 100 0,00 %)",
    "fixed": false
   },
   {
@@ -5930,7 +5930,7 @@
   {
    "name": "Retail-Sentiment",
    "status": "ok",
-   "message": "Myfxbook-Daten vom 08.12.2026, 21:25 Uhr",
+   "message": "Myfxbook-Daten vom 08.12.2026, 22:22 Uhr",
    "fixed": false
   }
  ],
