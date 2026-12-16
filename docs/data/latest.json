@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T14:18+01:00",
- "generated_label": "16.12.2026, 14:18 Uhr",
+ "generated_at": "2026-12-16T15:21+01:00",
+ "generated_label": "16.12.2026, 15:21 Uhr",
  "thresholds": {
   "very": 10,
   "mild": 4
@@ -22,23 +22,23 @@
  ],
  "bias": {
   "XAUUSD": {
-   "total": -5,
+   "total": -4,
    "label": "Bärisch"
   },
   "XAGUSD": {
-   "total": -7,
+   "total": -6,
    "label": "Bärisch"
   },
   "DXY": {
-   "total": 8,
+   "total": 7,
    "label": "Bullisch"
   },
   "SPX500": {
-   "total": 6,
+   "total": 5,
    "label": "Bullisch"
   },
   "NAS100": {
-   "total": 8,
+   "total": 6,
    "label": "Bullisch"
   }
  },
@@ -49,17 +49,17 @@
      "id": "XAUUSD",
      "name": "Gold",
      "ticker": "XAU/USD",
-     "total": -5,
+     "total": -4,
      "label": "Bärisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 3638.4300000000003,
+      "last": 3643.17,
       "date": "2026-12-16",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAU= + Swissquote",
-      "time": "2026-12-16T13:18:56.351000071+00:00"
+      "time": "2026-12-16T14:21:06.924000025+00:00"
      },
      "price_source": "CNBC XAU= + Swissquote",
      "factors": [
@@ -90,13 +90,13 @@
        "score": 0,
        "usd_score": null,
        "available": true,
-       "value": "56 % long · 44 % short",
+       "value": "53 % long · 47 % short",
        "detail": "Myfxbook XAUUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-16",
-       "period": "Stand 16.12. 13:15",
+       "period": "Stand 16.12. 15:21",
        "source": "Myfxbook",
        "metrics": {
-        "long_pct": 56.0
+        "long_pct": 53.0
        }
       },
       {
@@ -127,15 +127,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 3.638,43 · SMA50 3.887,12 (fallend) · SMA200 4.275,28",
+       "detail": "Kurs 3.643,17 · SMA50 3.887,21 (fallend) · SMA200 4.275,31",
        "date": "2026-12-16",
        "period": "Stand 16.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 3638.4300000000003,
-        "sma_fast": 3887.1159820000003,
-        "sma_slow": 4275.2826125,
-        "slope": -88.58089399999972
+        "close": 3643.17,
+        "sma_fast": 3887.210782,
+        "sma_slow": 4275.306312500001,
+        "slope": -88.48609399999987
        }
       },
       {
@@ -215,16 +215,16 @@
        "short": "Konsum",
        "label": "Einzelhandelsumsatz",
        "kind": "growth",
-       "score": 1,
-       "usd_score": -1,
+       "score": 2,
+       "usd_score": -2,
        "available": true,
-       "value": "Vormonate −1 · Prognose 0",
-       "detail": "+0,2 % ggü. Vormonat (Ø der 3 Monate davor: +0,6 %) · Ist 0,2 % · Prognose 0,2 %",
-       "date": "2026-11-17",
-       "period": "Okt 2026",
+       "value": "Vormonate −2 · Prognose 0",
+       "detail": "+0,0 % ggü. Vormonat (Ø der 3 Monate davor: +0,9 %) · Ist 0,0 % · Prognose 0,0 %",
+       "date": "2026-12-16",
+       "period": "Nov 2026",
        "source": "Kombiniert",
        "metrics": {
-        "momentum": -1,
+        "momentum": -2,
         "surprise": 0
        }
       },
@@ -342,17 +342,17 @@
      "id": "XAGUSD",
      "name": "Silber",
      "ticker": "XAG/USD",
-     "total": -7,
+     "total": -6,
      "label": "Bärisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 41.808499999999995,
+      "last": 42.1265,
       "date": "2026-12-16",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAG= + Swissquote",
-      "time": "2026-12-16T13:18:57.549999952+00:00"
+      "time": "2026-12-16T14:21:07.825000048+00:00"
      },
      "price_source": "CNBC XAG= + Swissquote",
      "factors": [
@@ -383,13 +383,13 @@
        "score": -1,
        "usd_score": null,
        "available": true,
-       "value": "62 % long · 38 % short",
+       "value": "63 % long · 37 % short",
        "detail": "Myfxbook XAGUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-16",
-       "period": "Stand 16.12. 13:15",
+       "period": "Stand 16.12. 15:21",
        "source": "Myfxbook",
        "metrics": {
-        "long_pct": 62.0
+        "long_pct": 63.0
        }
       },
       {
@@ -420,15 +420,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 41,808 · SMA50 49,500 (fallend) · SMA200 63,686",
+       "detail": "Kurs 42,127 · SMA50 49,659 (fallend) · SMA200 63,742",
        "date": "2026-12-16",
        "period": "Stand 16.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 41.808499999999995,
-        "sma_fast": 49.500424,
-        "sma_slow": 63.6860535,
-        "slope": -3.4211420000000032
+        "close": 42.1265,
+        "sma_fast": 49.658878,
+        "sma_slow": 63.7417095,
+        "slope": -3.5086179999999985
        }
       },
       {
@@ -508,16 +508,16 @@
        "short": "Konsum",
        "label": "Einzelhandelsumsatz",
        "kind": "growth",
-       "score": 1,
-       "usd_score": -1,
+       "score": 2,
+       "usd_score": -2,
        "available": true,
-       "value": "Vormonate −1 · Prognose 0",
-       "detail": "+0,2 % ggü. Vormonat (Ø der 3 Monate davor: +0,6 %) · Ist 0,2 % · Prognose 0,2 %",
-       "date": "2026-11-17",
-       "period": "Okt 2026",
+       "value": "Vormonate −2 · Prognose 0",
+       "detail": "+0,0 % ggü. Vormonat (Ø der 3 Monate davor: +0,9 %) · Ist 0,0 % · Prognose 0,0 %",
+       "date": "2026-12-16",
+       "period": "Nov 2026",
        "source": "Kombiniert",
        "metrics": {
-        "momentum": -1,
+        "momentum": -2,
         "surprise": 0
        }
       },
@@ -635,17 +635,17 @@
      "id": "DXY",
      "name": "Dollar-Index",
      "ticker": "DXY",
-     "total": 8,
+     "total": 7,
      "label": "Bullisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 106.30999755859375,
+      "last": 106.31800079345703,
       "date": "2026-12-16",
       "unit": "",
       "kind": "",
       "source": "Yahoo Finance DX-Y.NYB",
-      "time": "2026-12-16T13:08:56+00:00"
+      "time": "2026-12-16T14:11:06+00:00"
      },
      "price_source": "Yahoo Finance DX-Y.NYB",
      "factors": [
@@ -679,10 +679,10 @@
        "value": "21 % long · 79 % short",
        "detail": "USD-Positionierung aus EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF (gewichtet wie der DXY) · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-16",
-       "period": "Stand 16.12. 13:15",
+       "period": "Stand 16.12. 15:21",
        "source": "Myfxbook",
        "metrics": {
-        "long_pct": 21.1
+        "long_pct": 21.0
        }
       },
       {
@@ -713,15 +713,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs über SMA200",
-       "detail": "Kurs 106,310 · SMA50 103,139 (steigend) · SMA200 100,597",
+       "detail": "Kurs 106,318 · SMA50 103,217 (steigend) · SMA200 100,630",
        "date": "2026-12-16",
        "period": "Stand 16.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 106.30999755859375,
-        "sma_fast": 103.13940032958985,
-        "sma_slow": 100.59660022735596,
-        "slope": 0.7608000183105474
+        "close": 106.31800079345703,
+        "sma_fast": 103.21736038208007,
+        "sma_slow": 100.629990234375,
+        "slope": 0.7539601135253804
        }
       },
       {
@@ -801,16 +801,16 @@
        "short": "Konsum",
        "label": "Einzelhandelsumsatz",
        "kind": "growth",
-       "score": -1,
-       "usd_score": -1,
+       "score": -2,
+       "usd_score": -2,
        "available": true,
-       "value": "Vormonate −1 · Prognose 0",
-       "detail": "+0,2 % ggü. Vormonat (Ø der 3 Monate davor: +0,6 %) · Ist 0,2 % · Prognose 0,2 %",
-       "date": "2026-11-17",
-       "period": "Okt 2026",
+       "value": "Vormonate −2 · Prognose 0",
+       "detail": "+0,0 % ggü. Vormonat (Ø der 3 Monate davor: +0,9 %) · Ist 0,0 % · Prognose 0,0 %",
+       "date": "2026-12-16",
+       "period": "Nov 2026",
        "source": "Kombiniert",
        "metrics": {
-        "momentum": -1,
+        "momentum": -2,
         "surprise": 0
        }
       },
@@ -928,13 +928,13 @@
      "id": "SPX500",
      "name": "S&P 500",
      "ticker": "SPX",
-     "total": 6,
+     "total": 5,
      "label": "Bullisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 6984.580078125,
-      "date": "2026-12-14",
+      "last": 6893.4599609375,
+      "date": "2026-12-15",
       "unit": "USD",
       "kind": "Kassa",
       "source": "Yahoo Finance ^GSPC",
@@ -1007,15 +1007,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 6.984,58 · SMA50 7.494,91 (fallend) · SMA200 7.374,58",
-       "date": "2026-12-14",
-       "period": "Stand 14.12.2026",
+       "detail": "Kurs 6.893,46 · SMA50 7.477,30 (fallend) · SMA200 7.374,64",
+       "date": "2026-12-15",
+       "period": "Stand 15.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 6984.580078125,
-        "sma_fast": 7494.913388671875,
-        "sma_slow": 7374.579462890625,
-        "slope": -94.69261718750022
+        "close": 6893.4599609375,
+        "sma_fast": 7477.303583984375,
+        "sma_slow": 7374.638662109375,
+        "slope": -105.09242187499967
        }
       },
       {
@@ -1095,16 +1095,16 @@
        "short": "Konsum",
        "label": "Einzelhandelsumsatz",
        "kind": "growth",
-       "score": -1,
-       "usd_score": -1,
+       "score": -2,
+       "usd_score": -2,
        "available": true,
-       "value": "Vormonate −1 · Prognose 0",
-       "detail": "+0,2 % ggü. Vormonat (Ø der 3 Monate davor: +0,6 %) · Ist 0,2 % · Prognose 0,2 %",
-       "date": "2026-11-17",
-       "period": "Okt 2026",
+       "value": "Vormonate −2 · Prognose 0",
+       "detail": "+0,0 % ggü. Vormonat (Ø der 3 Monate davor: +0,9 %) · Ist 0,0 % · Prognose 0,0 %",
+       "date": "2026-12-16",
+       "period": "Nov 2026",
        "source": "Kombiniert",
        "metrics": {
-        "momentum": -1,
+        "momentum": -2,
         "surprise": 0
        }
       },
@@ -1222,13 +1222,13 @@
      "id": "NAS100",
      "name": "Nasdaq 100",
      "ticker": "NDX",
-     "total": 8,
+     "total": 6,
      "label": "Bullisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 25951.630859375,
-      "date": "2026-12-14",
+      "last": 25728.48046875,
+      "date": "2026-12-15",
       "unit": "USD",
       "kind": "Kassa",
       "source": "Yahoo Finance ^NDX",
@@ -1297,19 +1297,19 @@
        "short": "Trend",
        "label": "Trend (gleitende Durchschnitte 50/200)",
        "kind": "market",
-       "score": -1,
+       "score": -2,
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 25.951,63 · SMA50 28.208,90 (fallend) · SMA200 28.202,93",
-       "date": "2026-12-14",
-       "period": "Stand 14.12.2026",
+       "detail": "Kurs 25.728,48 · SMA50 28.101,94 (fallend) · SMA200 28.206,61",
+       "date": "2026-12-15",
+       "period": "Stand 15.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 25951.630859375,
-        "sma_fast": 28208.9,
-        "sma_slow": 28202.931943359374,
-        "slope": -749.3169921874978
+        "close": 25728.48046875,
+        "sma_fast": 28101.9408203125,
+        "sma_slow": 28206.61134765625,
+        "slope": -797.1045703125019
        }
       },
       {
@@ -1389,16 +1389,16 @@
        "short": "Konsum",
        "label": "Einzelhandelsumsatz",
        "kind": "growth",
-       "score": -1,
-       "usd_score": -1,
+       "score": -2,
+       "usd_score": -2,
        "available": true,
-       "value": "Vormonate −1 · Prognose 0",
-       "detail": "+0,2 % ggü. Vormonat (Ø der 3 Monate davor: +0,6 %) · Ist 0,2 % · Prognose 0,2 %",
-       "date": "2026-11-17",
-       "period": "Okt 2026",
+       "value": "Vormonate −2 · Prognose 0",
+       "detail": "+0,0 % ggü. Vormonat (Ø der 3 Monate davor: +0,9 %) · Ist 0,0 % · Prognose 0,0 %",
+       "date": "2026-12-16",
+       "period": "Nov 2026",
        "source": "Kombiniert",
        "metrics": {
-        "momentum": -1,
+        "momentum": -2,
         "surprise": 0
        }
       },
@@ -1591,16 +1591,16 @@
      "short": "Konsum",
      "label": "Einzelhandelsumsatz",
      "kind": "growth",
-     "score": -1,
-     "usd_score": -1,
+     "score": -2,
+     "usd_score": -2,
      "available": true,
-     "value": "Vormonate −1 · Prognose 0",
-     "detail": "+0,2 % ggü. Vormonat (Ø der 3 Monate davor: +0,6 %) · Ist 0,2 % · Prognose 0,2 %",
-     "date": "2026-11-17",
-     "period": "Okt 2026",
+     "value": "Vormonate −2 · Prognose 0",
+     "detail": "+0,0 % ggü. Vormonat (Ø der 3 Monate davor: +0,9 %) · Ist 0,0 % · Prognose 0,0 %",
+     "date": "2026-12-16",
+     "period": "Nov 2026",
      "source": "Kombiniert",
      "metrics": {
-      "momentum": -1,
+      "momentum": -2,
       "surprise": 0
      }
     },
@@ -1720,17 +1720,17 @@
      "id": "XAUUSD",
      "name": "Gold",
      "ticker": "XAU/USD",
-     "total": -4,
-     "label": "Bärisch",
+     "total": -3,
+     "label": "Neutral",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 3638.4300000000003,
+      "last": 3643.17,
       "date": "2026-12-16",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAU= + Swissquote",
-      "time": "2026-12-16T13:18:56.351000071+00:00"
+      "time": "2026-12-16T14:21:06.924000025+00:00"
      },
      "price_source": "CNBC XAU= + Swissquote",
      "factors": [
@@ -1761,13 +1761,13 @@
        "score": 0,
        "usd_score": null,
        "available": true,
-       "value": "56 % long · 44 % short",
+       "value": "53 % long · 47 % short",
        "detail": "Myfxbook XAUUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-16",
-       "period": "Stand 16.12. 13:15",
+       "period": "Stand 16.12. 15:21",
        "source": "Myfxbook",
        "metrics": {
-        "long_pct": 56.0
+        "long_pct": 53.0
        }
       },
       {
@@ -1798,15 +1798,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 3.638,43 · SMA50 3.887,12 (fallend) · SMA200 4.275,28",
+       "detail": "Kurs 3.643,17 · SMA50 3.887,21 (fallend) · SMA200 4.275,31",
        "date": "2026-12-16",
        "period": "Stand 16.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 3638.4300000000003,
-        "sma_fast": 3887.1159820000003,
-        "sma_slow": 4275.2826125,
-        "slope": -88.58089399999972
+        "close": 3643.17,
+        "sma_fast": 3887.210782,
+        "sma_slow": 4275.306312500001,
+        "slope": -88.48609399999987
        }
       },
       {
@@ -1894,18 +1894,18 @@
        "short": "Konsum",
        "label": "Einzelhandelsumsatz",
        "kind": "growth",
-       "score": 1,
-       "usd_score": -1,
+       "score": 2,
+       "usd_score": -2,
        "available": true,
-       "value": "+0,2 % ggü. Vormonat",
-       "detail": "Ø der 3 Monate davor: +0,6 %",
-       "date": "2026-10-01",
-       "period": "Okt 2026",
+       "value": "+0,0 % ggü. Vormonat",
+       "detail": "Ø der 3 Monate davor: +0,9 %",
+       "date": "2026-11-01",
+       "period": "Nov 2026",
        "source": "FRED",
        "metrics": {
-        "latest": 0.21201735247515785,
-        "base": 0.6239735123250435,
-        "z": -0.442,
+        "latest": 0.006010474253126397,
+        "base": 0.8514140023411277,
+        "z": -1.044,
         "estimated": false
        }
       },
@@ -2031,17 +2031,17 @@
      "id": "XAGUSD",
      "name": "Silber",
      "ticker": "XAG/USD",
-     "total": -6,
+     "total": -5,
      "label": "Bärisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 41.808499999999995,
+      "last": 42.1265,
       "date": "2026-12-16",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAG= + Swissquote",
-      "time": "2026-12-16T13:18:57.549999952+00:00"
+      "time": "2026-12-16T14:21:07.825000048+00:00"
      },
      "price_source": "CNBC XAG= + Swissquote",
      "factors": [
@@ -2072,13 +2072,13 @@
        "score": -1,
        "usd_score": null,
        "available": true,
-       "value": "62 % long · 38 % short",
+       "value": "63 % long · 37 % short",
        "detail": "Myfxbook XAGUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-16",
-       "period": "Stand 16.12. 13:15",
+       "period": "Stand 16.12. 15:21",
        "source": "Myfxbook",
        "metrics": {
-        "long_pct": 62.0
+        "long_pct": 63.0
        }
       },
       {
@@ -2109,15 +2109,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 41,808 · SMA50 49,500 (fallend) · SMA200 63,686",
+       "detail": "Kurs 42,127 · SMA50 49,659 (fallend) · SMA200 63,742",
        "date": "2026-12-16",
        "period": "Stand 16.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 41.808499999999995,
-        "sma_fast": 49.500424,
-        "sma_slow": 63.6860535,
-        "slope": -3.4211420000000032
+        "close": 42.1265,
+        "sma_fast": 49.658878,
+        "sma_slow": 63.7417095,
+        "slope": -3.5086179999999985
        }
       },
       {
@@ -2205,18 +2205,18 @@
        "short": "Konsum",
        "label": "Einzelhandelsumsatz",
        "kind": "growth",
-       "score": 1,
-       "usd_score": -1,
+       "score": 2,
+       "usd_score": -2,
        "available": true,
-       "value": "+0,2 % ggü. Vormonat",
-       "detail": "Ø der 3 Monate davor: +0,6 %",
-       "date": "2026-10-01",
-       "period": "Okt 2026",
+       "value": "+0,0 % ggü. Vormonat",
+       "detail": "Ø der 3 Monate davor: +0,9 %",
+       "date": "2026-11-01",
+       "period": "Nov 2026",
        "source": "FRED",
        "metrics": {
-        "latest": 0.21201735247515785,
-        "base": 0.6239735123250435,
-        "z": -0.442,
+        "latest": 0.006010474253126397,
+        "base": 0.8514140023411277,
+        "z": -1.044,
         "estimated": false
        }
       },
@@ -2342,17 +2342,17 @@
      "id": "DXY",
      "name": "Dollar-Index",
      "ticker": "DXY",
-     "total": 7,
+     "total": 6,
      "label": "Bullisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 106.30999755859375,
+      "last": 106.31800079345703,
       "date": "2026-12-16",
       "unit": "",
       "kind": "",
       "source": "Yahoo Finance DX-Y.NYB",
-      "time": "2026-12-16T13:08:56+00:00"
+      "time": "2026-12-16T14:11:06+00:00"
      },
      "price_source": "Yahoo Finance DX-Y.NYB",
      "factors": [
@@ -2386,10 +2386,10 @@
        "value": "21 % long · 79 % short",
        "detail": "USD-Positionierung aus EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF (gewichtet wie der DXY) · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-16",
-       "period": "Stand 16.12. 13:15",
+       "period": "Stand 16.12. 15:21",
        "source": "Myfxbook",
        "metrics": {
-        "long_pct": 21.1
+        "long_pct": 21.0
        }
       },
       {
@@ -2420,15 +2420,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs über SMA200",
-       "detail": "Kurs 106,310 · SMA50 103,139 (steigend) · SMA200 100,597",
+       "detail": "Kurs 106,318 · SMA50 103,217 (steigend) · SMA200 100,630",
        "date": "2026-12-16",
        "period": "Stand 16.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 106.30999755859375,
-        "sma_fast": 103.13940032958985,
-        "sma_slow": 100.59660022735596,
-        "slope": 0.7608000183105474
+        "close": 106.31800079345703,
+        "sma_fast": 103.21736038208007,
+        "sma_slow": 100.629990234375,
+        "slope": 0.7539601135253804
        }
       },
       {
@@ -2516,18 +2516,18 @@
        "short": "Konsum",
        "label": "Einzelhandelsumsatz",
        "kind": "growth",
-       "score": -1,
-       "usd_score": -1,
+       "score": -2,
+       "usd_score": -2,
        "available": true,
-       "value": "+0,2 % ggü. Vormonat",
-       "detail": "Ø der 3 Monate davor: +0,6 %",
-       "date": "2026-10-01",
-       "period": "Okt 2026",
+       "value": "+0,0 % ggü. Vormonat",
+       "detail": "Ø der 3 Monate davor: +0,9 %",
+       "date": "2026-11-01",
+       "period": "Nov 2026",
        "source": "FRED",
        "metrics": {
-        "latest": 0.21201735247515785,
-        "base": 0.6239735123250435,
-        "z": -0.442,
+        "latest": 0.006010474253126397,
+        "base": 0.8514140023411277,
+        "z": -1.044,
         "estimated": false
        }
       },
@@ -2653,13 +2653,13 @@
      "id": "SPX500",
      "name": "S&P 500",
      "ticker": "SPX",
-     "total": 5,
+     "total": 4,
      "label": "Bullisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 6984.580078125,
-      "date": "2026-12-14",
+      "last": 6893.4599609375,
+      "date": "2026-12-15",
       "unit": "USD",
       "kind": "Kassa",
       "source": "Yahoo Finance ^GSPC",
@@ -2732,15 +2732,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 6.984,58 · SMA50 7.494,91 (fallend) · SMA200 7.374,58",
-       "date": "2026-12-14",
-       "period": "Stand 14.12.2026",
+       "detail": "Kurs 6.893,46 · SMA50 7.477,30 (fallend) · SMA200 7.374,64",
+       "date": "2026-12-15",
+       "period": "Stand 15.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 6984.580078125,
-        "sma_fast": 7494.913388671875,
-        "sma_slow": 7374.579462890625,
-        "slope": -94.69261718750022
+        "close": 6893.4599609375,
+        "sma_fast": 7477.303583984375,
+        "sma_slow": 7374.638662109375,
+        "slope": -105.09242187499967
        }
       },
       {
@@ -2828,18 +2828,18 @@
        "short": "Konsum",
        "label": "Einzelhandelsumsatz",
        "kind": "growth",
-       "score": -1,
-       "usd_score": -1,
+       "score": -2,
+       "usd_score": -2,
        "available": true,
-       "value": "+0,2 % ggü. Vormonat",
-       "detail": "Ø der 3 Monate davor: +0,6 %",
-       "date": "2026-10-01",
-       "period": "Okt 2026",
+       "value": "+0,0 % ggü. Vormonat",
+       "detail": "Ø der 3 Monate davor: +0,9 %",
+       "date": "2026-11-01",
+       "period": "Nov 2026",
        "source": "FRED",
        "metrics": {
-        "latest": 0.21201735247515785,
-        "base": 0.6239735123250435,
-        "z": -0.442,
+        "latest": 0.006010474253126397,
+        "base": 0.8514140023411277,
+        "z": -1.044,
         "estimated": false
        }
       },
@@ -2965,13 +2965,13 @@
      "id": "NAS100",
      "name": "Nasdaq 100",
      "ticker": "NDX",
-     "total": 7,
+     "total": 5,
      "label": "Bullisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 25951.630859375,
-      "date": "2026-12-14",
+      "last": 25728.48046875,
+      "date": "2026-12-15",
       "unit": "USD",
       "kind": "Kassa",
       "source": "Yahoo Finance ^NDX",
@@ -3040,19 +3040,19 @@
        "short": "Trend",
        "label": "Trend (gleitende Durchschnitte 50/200)",
        "kind": "market",
-       "score": -1,
+       "score": -2,
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 25.951,63 · SMA50 28.208,90 (fallend) · SMA200 28.202,93",
-       "date": "2026-12-14",
-       "period": "Stand 14.12.2026",
+       "detail": "Kurs 25.728,48 · SMA50 28.101,94 (fallend) · SMA200 28.206,61",
+       "date": "2026-12-15",
+       "period": "Stand 15.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 25951.630859375,
-        "sma_fast": 28208.9,
-        "sma_slow": 28202.931943359374,
-        "slope": -749.3169921874978
+        "close": 25728.48046875,
+        "sma_fast": 28101.9408203125,
+        "sma_slow": 28206.61134765625,
+        "slope": -797.1045703125019
        }
       },
       {
@@ -3140,18 +3140,18 @@
        "short": "Konsum",
        "label": "Einzelhandelsumsatz",
        "kind": "growth",
-       "score": -1,
-       "usd_score": -1,
+       "score": -2,
+       "usd_score": -2,
        "available": true,
-       "value": "+0,2 % ggü. Vormonat",
-       "detail": "Ø der 3 Monate davor: +0,6 %",
-       "date": "2026-10-01",
-       "period": "Okt 2026",
+       "value": "+0,0 % ggü. Vormonat",
+       "detail": "Ø der 3 Monate davor: +0,9 %",
+       "date": "2026-11-01",
+       "period": "Nov 2026",
        "source": "FRED",
        "metrics": {
-        "latest": 0.21201735247515785,
-        "base": 0.6239735123250435,
-        "z": -0.442,
+        "latest": 0.006010474253126397,
+        "base": 0.8514140023411277,
+        "z": -1.044,
         "estimated": false
        }
       },
@@ -3360,18 +3360,18 @@
      "short": "Konsum",
      "label": "Einzelhandelsumsatz",
      "kind": "growth",
-     "score": -1,
-     "usd_score": -1,
+     "score": -2,
+     "usd_score": -2,
      "available": true,
-     "value": "+0,2 % ggü. Vormonat",
-     "detail": "Ø der 3 Monate davor: +0,6 %",
-     "date": "2026-10-01",
-     "period": "Okt 2026",
+     "value": "+0,0 % ggü. Vormonat",
+     "detail": "Ø der 3 Monate davor: +0,9 %",
+     "date": "2026-11-01",
+     "period": "Nov 2026",
      "source": "FRED",
      "metrics": {
-      "latest": 0.21201735247515785,
-      "base": 0.6239735123250435,
-      "z": -0.442,
+      "latest": 0.006010474253126397,
+      "base": 0.8514140023411277,
+      "z": -1.044,
       "estimated": false
      }
     },
@@ -3504,12 +3504,12 @@
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 3638.4300000000003,
+      "last": 3643.17,
       "date": "2026-12-16",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAU= + Swissquote",
-      "time": "2026-12-16T13:18:56.351000071+00:00"
+      "time": "2026-12-16T14:21:06.924000025+00:00"
      },
      "price_source": "CNBC XAU= + Swissquote",
      "factors": [
@@ -3540,13 +3540,13 @@
        "score": 0,
        "usd_score": null,
        "available": true,
-       "value": "56 % long · 44 % short",
+       "value": "53 % long · 47 % short",
        "detail": "Myfxbook XAUUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-16",
-       "period": "Stand 16.12. 13:15",
+       "period": "Stand 16.12. 15:21",
        "source": "Myfxbook",
        "metrics": {
-        "long_pct": 56.0
+        "long_pct": 53.0
        }
       },
       {
@@ -3577,15 +3577,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 3.638,43 · SMA50 3.887,12 (fallend) · SMA200 4.275,28",
+       "detail": "Kurs 3.643,17 · SMA50 3.887,21 (fallend) · SMA200 4.275,31",
        "date": "2026-12-16",
        "period": "Stand 16.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 3638.4300000000003,
-        "sma_fast": 3887.1159820000003,
-        "sma_slow": 4275.2826125,
-        "slope": -88.58089399999972
+        "close": 3643.17,
+        "sma_fast": 3887.210782,
+        "sma_slow": 4275.306312500001,
+        "slope": -88.48609399999987
        }
       },
       {
@@ -3700,10 +3700,10 @@
        "score": 0,
        "usd_score": 0,
        "available": true,
-       "value": "Ist 0,2 % · Prognose 0,2 %",
-       "detail": "Abweichung +0,0 % · Retail Sales MoM vom 17.11.2026",
-       "date": "2026-11-17",
-       "period": "Okt 2026",
+       "value": "Ist 0,0 % · Prognose 0,0 %",
+       "detail": "Abweichung +0,0 % · Retail Sales MoM vom 16.12.2026",
+       "date": "2026-12-16",
+       "period": "Nov 2026",
        "source": "Prognosen",
        "metrics": {
         "z": 0.0,
@@ -3711,10 +3711,10 @@
          0.0
         ],
         "actual": [
-         0.2
+         0.0
         ],
         "forecast": [
-         0.2
+         0.0
         ]
        }
       },
@@ -3872,12 +3872,12 @@
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 41.808499999999995,
+      "last": 42.1265,
       "date": "2026-12-16",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAG= + Swissquote",
-      "time": "2026-12-16T13:18:57.549999952+00:00"
+      "time": "2026-12-16T14:21:07.825000048+00:00"
      },
      "price_source": "CNBC XAG= + Swissquote",
      "factors": [
@@ -3908,13 +3908,13 @@
        "score": -1,
        "usd_score": null,
        "available": true,
-       "value": "62 % long · 38 % short",
+       "value": "63 % long · 37 % short",
        "detail": "Myfxbook XAGUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-16",
-       "period": "Stand 16.12. 13:15",
+       "period": "Stand 16.12. 15:21",
        "source": "Myfxbook",
        "metrics": {
-        "long_pct": 62.0
+        "long_pct": 63.0
        }
       },
       {
@@ -3945,15 +3945,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 41,808 · SMA50 49,500 (fallend) · SMA200 63,686",
+       "detail": "Kurs 42,127 · SMA50 49,659 (fallend) · SMA200 63,742",
        "date": "2026-12-16",
        "period": "Stand 16.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 41.808499999999995,
-        "sma_fast": 49.500424,
-        "sma_slow": 63.6860535,
-        "slope": -3.4211420000000032
+        "close": 42.1265,
+        "sma_fast": 49.658878,
+        "sma_slow": 63.7417095,
+        "slope": -3.5086179999999985
        }
       },
       {
@@ -4068,10 +4068,10 @@
        "score": 0,
        "usd_score": 0,
        "available": true,
-       "value": "Ist 0,2 % · Prognose 0,2 %",
-       "detail": "Abweichung +0,0 % · Retail Sales MoM vom 17.11.2026",
-       "date": "2026-11-17",
-       "period": "Okt 2026",
+       "value": "Ist 0,0 % · Prognose 0,0 %",
+       "detail": "Abweichung +0,0 % · Retail Sales MoM vom 16.12.2026",
+       "date": "2026-12-16",
+       "period": "Nov 2026",
        "source": "Prognosen",
        "metrics": {
         "z": 0.0,
@@ -4079,10 +4079,10 @@
          0.0
         ],
         "actual": [
-         0.2
+         0.0
         ],
         "forecast": [
-         0.2
+         0.0
         ]
        }
       },
@@ -4240,12 +4240,12 @@
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 106.30999755859375,
+      "last": 106.31800079345703,
       "date": "2026-12-16",
       "unit": "",
       "kind": "",
       "source": "Yahoo Finance DX-Y.NYB",
-      "time": "2026-12-16T13:08:56+00:00"
+      "time": "2026-12-16T14:11:06+00:00"
      },
      "price_source": "Yahoo Finance DX-Y.NYB",
      "factors": [
@@ -4279,10 +4279,10 @@
        "value": "21 % long · 79 % short",
        "detail": "USD-Positionierung aus EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF (gewichtet wie der DXY) · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-16",
-       "period": "Stand 16.12. 13:15",
+       "period": "Stand 16.12. 15:21",
        "source": "Myfxbook",
        "metrics": {
-        "long_pct": 21.1
+        "long_pct": 21.0
        }
       },
       {
@@ -4313,15 +4313,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs über SMA200",
-       "detail": "Kurs 106,310 · SMA50 103,139 (steigend) · SMA200 100,597",
+       "detail": "Kurs 106,318 · SMA50 103,217 (steigend) · SMA200 100,630",
        "date": "2026-12-16",
        "period": "Stand 16.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 106.30999755859375,
-        "sma_fast": 103.13940032958985,
-        "sma_slow": 100.59660022735596,
-        "slope": 0.7608000183105474
+        "close": 106.31800079345703,
+        "sma_fast": 103.21736038208007,
+        "sma_slow": 100.629990234375,
+        "slope": 0.7539601135253804
        }
       },
       {
@@ -4436,10 +4436,10 @@
        "score": 0,
        "usd_score": 0,
        "available": true,
-       "value": "Ist 0,2 % · Prognose 0,2 %",
-       "detail": "Abweichung +0,0 % · Retail Sales MoM vom 17.11.2026",
-       "date": "2026-11-17",
-       "period": "Okt 2026",
+       "value": "Ist 0,0 % · Prognose 0,0 %",
+       "detail": "Abweichung +0,0 % · Retail Sales MoM vom 16.12.2026",
+       "date": "2026-12-16",
+       "period": "Nov 2026",
        "source": "Prognosen",
        "metrics": {
         "z": 0.0,
@@ -4447,10 +4447,10 @@
          0.0
         ],
         "actual": [
-         0.2
+         0.0
         ],
         "forecast": [
-         0.2
+         0.0
         ]
        }
       },
@@ -4608,8 +4608,8 @@
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 6984.580078125,
-      "date": "2026-12-14",
+      "last": 6893.4599609375,
+      "date": "2026-12-15",
       "unit": "USD",
       "kind": "Kassa",
       "source": "Yahoo Finance ^GSPC",
@@ -4682,15 +4682,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 6.984,58 · SMA50 7.494,91 (fallend) · SMA200 7.374,58",
-       "date": "2026-12-14",
-       "period": "Stand 14.12.2026",
+       "detail": "Kurs 6.893,46 · SMA50 7.477,30 (fallend) · SMA200 7.374,64",
+       "date": "2026-12-15",
+       "period": "Stand 15.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 6984.580078125,
-        "sma_fast": 7494.913388671875,
-        "sma_slow": 7374.579462890625,
-        "slope": -94.69261718750022
+        "close": 6893.4599609375,
+        "sma_fast": 7477.303583984375,
+        "sma_slow": 7374.638662109375,
+        "slope": -105.09242187499967
        }
       },
       {
@@ -4805,10 +4805,10 @@
        "score": 0,
        "usd_score": 0,
        "available": true,
-       "value": "Ist 0,2 % · Prognose 0,2 %",
-       "detail": "Abweichung +0,0 % · Retail Sales MoM vom 17.11.2026",
-       "date": "2026-11-17",
-       "period": "Okt 2026",
+       "value": "Ist 0,0 % · Prognose 0,0 %",
+       "detail": "Abweichung +0,0 % · Retail Sales MoM vom 16.12.2026",
+       "date": "2026-12-16",
+       "period": "Nov 2026",
        "source": "Prognosen",
        "metrics": {
         "z": 0.0,
@@ -4816,10 +4816,10 @@
          0.0
         ],
         "actual": [
-         0.2
+         0.0
         ],
         "forecast": [
-         0.2
+         0.0
         ]
        }
       },
@@ -4972,13 +4972,13 @@
      "id": "NAS100",
      "name": "Nasdaq 100",
      "ticker": "NDX",
-     "total": 7,
+     "total": 6,
      "label": "Bullisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 25951.630859375,
-      "date": "2026-12-14",
+      "last": 25728.48046875,
+      "date": "2026-12-15",
       "unit": "USD",
       "kind": "Kassa",
       "source": "Yahoo Finance ^NDX",
@@ -5047,19 +5047,19 @@
        "short": "Trend",
        "label": "Trend (gleitende Durchschnitte 50/200)",
        "kind": "market",
-       "score": -1,
+       "score": -2,
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 25.951,63 · SMA50 28.208,90 (fallend) · SMA200 28.202,93",
-       "date": "2026-12-14",
-       "period": "Stand 14.12.2026",
+       "detail": "Kurs 25.728,48 · SMA50 28.101,94 (fallend) · SMA200 28.206,61",
+       "date": "2026-12-15",
+       "period": "Stand 15.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 25951.630859375,
-        "sma_fast": 28208.9,
-        "sma_slow": 28202.931943359374,
-        "slope": -749.3169921874978
+        "close": 25728.48046875,
+        "sma_fast": 28101.9408203125,
+        "sma_slow": 28206.61134765625,
+        "slope": -797.1045703125019
        }
       },
       {
@@ -5174,10 +5174,10 @@
        "score": 0,
        "usd_score": 0,
        "available": true,
-       "value": "Ist 0,2 % · Prognose 0,2 %",
-       "detail": "Abweichung +0,0 % · Retail Sales MoM vom 17.11.2026",
-       "date": "2026-11-17",
-       "period": "Okt 2026",
+       "value": "Ist 0,0 % · Prognose 0,0 %",
+       "detail": "Abweichung +0,0 % · Retail Sales MoM vom 16.12.2026",
+       "date": "2026-12-16",
+       "period": "Nov 2026",
        "source": "Prognosen",
        "metrics": {
         "z": 0.0,
@@ -5185,10 +5185,10 @@
          0.0
         ],
         "actual": [
-         0.2
+         0.0
         ],
         "forecast": [
-         0.2
+         0.0
         ]
        }
       },
@@ -5451,10 +5451,10 @@
      "score": 0,
      "usd_score": 0,
      "available": true,
-     "value": "Ist 0,2 % · Prognose 0,2 %",
-     "detail": "Abweichung +0,0 % · Retail Sales MoM vom 17.11.2026",
-     "date": "2026-11-17",
-     "period": "Okt 2026",
+     "value": "Ist 0,0 % · Prognose 0,0 %",
+     "detail": "Abweichung +0,0 % · Retail Sales MoM vom 16.12.2026",
+     "date": "2026-12-16",
+     "period": "Nov 2026",
      "source": "Prognosen",
      "metrics": {
       "z": 0.0,
@@ -5462,10 +5462,10 @@
        0.0
       ],
       "actual": [
-       0.2
+       0.0
       ],
       "forecast": [
-       0.2
+       0.0
       ]
      }
     },
@@ -5617,15 +5617,6 @@
  },
  "upcoming": [
   {
-   "key": "consumer",
-   "label": "Einzelhandelsumsatz",
-   "title": "Retail Sales MoM",
-   "when": "2026-12-16T14:30+01:00",
-   "when_label": "Mi 16.12. 14:30",
-   "forecast": "0,0 %",
-   "previous": "0,2 %"
-  },
-  {
    "key": "industry",
    "label": "Industrieproduktion",
    "title": "Industrial Production MoM",
@@ -5655,15 +5646,15 @@
  ],
  "crowd": {
   "configured": true,
-  "time": "2026-12-16 13:15"
+  "time": "2026-12-16 15:21"
  },
  "sources": [
   {
    "name": "Wirtschaftskalender (Prognosen)",
    "ok": true,
    "source": "TradingView",
-   "rows": 1046,
-   "last": "2026-12-10",
+   "rows": 1047,
+   "last": "2026-12-16",
    "stale": false,
    "error": ""
   },
@@ -5689,8 +5680,8 @@
    "name": "FRED RSAFS",
    "ok": true,
    "source": "FRED",
-   "rows": 262,
-   "last": "2026-10-01",
+   "rows": 263,
+   "last": "2026-11-01",
    "stale": false,
    "error": ""
   },
@@ -5769,11 +5760,11 @@
   {
    "name": "Retail-Sentiment (Myfxbook)",
    "ok": true,
-   "source": "Zwischenspeicher",
+   "source": "Myfxbook",
    "rows": 89,
    "last": "2026-12-16",
-   "stale": true,
-   "error": "HTTP 404"
+   "stale": false,
+   "error": ""
   },
   {
    "name": "COT Gold (COMEX)",
@@ -5842,7 +5833,7 @@
    "name": "Kurse Dollar-Index",
    "ok": true,
    "source": "Yahoo Finance DX-Y.NYB",
-   "rows": 4276,
+   "rows": 4277,
    "last": "2026-12-16",
    "stale": false,
    "error": ""
@@ -5851,8 +5842,8 @@
    "name": "Kurse S&P 500",
    "ok": true,
    "source": "Yahoo Finance ^GSPC",
-   "rows": 4274,
-   "last": "2026-12-14",
+   "rows": 4275,
+   "last": "2026-12-15",
    "stale": false,
    "error": ""
   },
@@ -5860,8 +5851,8 @@
    "name": "Kurse Nasdaq 100",
    "ok": true,
    "source": "Yahoo Finance ^NDX",
-   "rows": 4274,
-   "last": "2026-12-14",
+   "rows": 4275,
+   "last": "2026-12-15",
    "stale": false,
    "error": ""
   }
@@ -5869,9 +5860,9 @@
  "checks": [
   {
    "name": "Quellen erreichbar",
-   "status": "warn",
-   "message": "Ausgewichen auf gespeicherte Daten: Retail-Sentiment (Myfxbook)",
-   "fixed": true
+   "status": "ok",
+   "message": "Alle 23 Datenquellen geantwortet",
+   "fixed": false
   },
   {
    "name": "Aktualität",
@@ -5906,7 +5897,7 @@
   {
    "name": "Gegenprobe TradingView",
    "status": "ok",
-   "message": "Kurse sowie 50- und 200-Tage-Linien stimmen mit TradingView überein (Kursabweichung: Gold 0,00 %, Silber 0,05 %, Dollar-Index 0,01 %, S&P 500 0,00 %, Nasdaq 100 0,00 %)",
+   "message": "Kurse sowie 50- und 200-Tage-Linien stimmen mit TradingView überein (Kursabweichung: Gold 0,03 %, Silber 0,05 %, Dollar-Index 0,00 %, S&P 500 0,00 %, Nasdaq 100 0,00 %)",
    "fixed": false
   },
   {
@@ -5948,16 +5939,16 @@
   {
    "name": "Retail-Sentiment",
    "status": "ok",
-   "message": "Myfxbook-Daten vom 16.12.2026, 13:15 Uhr",
+   "message": "Myfxbook-Daten vom 16.12.2026, 15:21 Uhr",
    "fixed": false
   }
  ],
  "check_summary": {
-  "ok": 12,
+  "ok": 13,
   "info": 1,
-  "warn": 1,
+  "warn": 0,
   "error": 0,
   "total": 14,
-  "worst": "warn"
+  "worst": "ok"
  }
 }
