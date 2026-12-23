@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T13:48+01:00",
- "generated_label": "23.12.2026, 13:48 Uhr",
+ "generated_at": "2026-12-23T14:54+01:00",
+ "generated_label": "23.12.2026, 14:54 Uhr",
  "thresholds": {
   "very": 10,
   "mild": 4
@@ -54,12 +54,12 @@
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 3601.6549999999997,
+      "last": 3582.965,
       "date": "2026-12-23",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAU= + Swissquote",
-      "time": "2026-12-23T12:48:57.421000004+00:00"
+      "time": "2026-12-23T13:54:31.611999989+00:00"
      },
      "price_source": "CNBC XAU= + Swissquote",
      "factors": [
@@ -93,7 +93,7 @@
        "value": "56 % long · 44 % short",
        "detail": "Myfxbook XAUUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-23",
-       "period": "Stand 23.12. 13:48",
+       "period": "Stand 23.12. 14:54",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 56.0
@@ -127,15 +127,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 3.601,65 · SMA50 3.835,64 (fallend) · SMA200 4.241,59",
+       "detail": "Kurs 3.582,97 · SMA50 3.835,26 (fallend) · SMA200 4.241,50",
        "date": "2026-12-23",
        "period": "Stand 23.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 3601.6549999999997,
-        "sma_fast": 3835.6378139999997,
-        "sma_slow": 4241.5869205,
-        "slope": -97.6891999999998
+        "close": 3582.965,
+        "sma_fast": 3835.2640140000003,
+        "sma_slow": 4241.504267,
+        "slope": -98.0630000000001
        }
       },
       {
@@ -146,14 +146,14 @@
        "score": -2,
        "usd_score": 2,
        "available": true,
-       "value": "Vormonate +2 · Prognose +2",
-       "detail": "4,3 % (Ø der 2 Quartale davor: 2,3 %) · Ist 4,3 % · Prognose 3,5 %",
-       "date": "2026-11-25",
+       "value": "Vormonate +2 · Prognose 0",
+       "detail": "4,3 % (Ø der 2 Quartale davor: 2,3 %) · Ist 4,3 % · Prognose 4,3 %",
+       "date": "2026-12-23",
        "period": "Q3 2026",
        "source": "Kombiniert",
        "metrics": {
         "momentum": 2,
-        "surprise": 2
+        "surprise": 0
        }
       },
       {
@@ -347,12 +347,12 @@
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 41.3596,
+      "last": 40.9015,
       "date": "2026-12-23",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAG= + Swissquote",
-      "time": "2026-12-23T12:48:59.170000076+00:00"
+      "time": "2026-12-23T13:54:33.871000051+00:00"
      },
      "price_source": "CNBC XAG= + Swissquote",
      "factors": [
@@ -386,7 +386,7 @@
        "value": "61 % long · 39 % short",
        "detail": "Myfxbook XAGUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-23",
-       "period": "Stand 23.12. 13:48",
+       "period": "Stand 23.12. 14:54",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 61.0
@@ -420,15 +420,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 41,360 · SMA50 47,905 (fallend) · SMA200 62,704",
+       "detail": "Kurs 40,901 · SMA50 47,896 (fallend) · SMA200 62,701",
        "date": "2026-12-23",
        "period": "Stand 23.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 41.3596,
-        "sma_fast": 47.904732,
-        "sma_slow": 62.703678,
-        "slope": -3.553321999999987
+        "close": 40.9015,
+        "sma_fast": 47.89557,
+        "sma_slow": 62.7013875,
+        "slope": -3.5624839999999907
        }
       },
       {
@@ -439,14 +439,14 @@
        "score": -2,
        "usd_score": 2,
        "available": true,
-       "value": "Vormonate +2 · Prognose +2",
-       "detail": "4,3 % (Ø der 2 Quartale davor: 2,3 %) · Ist 4,3 % · Prognose 3,5 %",
-       "date": "2026-11-25",
+       "value": "Vormonate +2 · Prognose 0",
+       "detail": "4,3 % (Ø der 2 Quartale davor: 2,3 %) · Ist 4,3 % · Prognose 4,3 %",
+       "date": "2026-12-23",
        "period": "Q3 2026",
        "source": "Kombiniert",
        "metrics": {
         "momentum": 2,
-        "surprise": 2
+        "surprise": 0
        }
       },
       {
@@ -640,12 +640,12 @@
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 106.3489990234375,
+      "last": 106.35199737548828,
       "date": "2026-12-23",
       "unit": "",
       "kind": "",
       "source": "Yahoo Finance DX-Y.NYB",
-      "time": "2026-12-23T12:38:58+00:00"
+      "time": "2026-12-23T13:44:33+00:00"
      },
      "price_source": "Yahoo Finance DX-Y.NYB",
      "factors": [
@@ -679,7 +679,7 @@
        "value": "24 % long · 76 % short",
        "detail": "USD-Positionierung aus EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF (gewichtet wie der DXY) · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-23",
-       "period": "Stand 23.12. 13:48",
+       "period": "Stand 23.12. 14:54",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 24.5
@@ -713,15 +713,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs über SMA200",
-       "detail": "Kurs 106,349 · SMA50 103,537 (steigend) · SMA200 100,774",
+       "detail": "Kurs 106,352 · SMA50 103,537 (steigend) · SMA200 100,774",
        "date": "2026-12-23",
        "period": "Stand 23.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 106.3489990234375,
-        "sma_fast": 103.5369805908203,
-        "sma_slow": 100.77444530487061,
-        "slope": 0.7783802795410111
+        "close": 106.35199737548828,
+        "sma_fast": 103.53704055786133,
+        "sma_slow": 100.77446029663086,
+        "slope": 0.7784402465820364
        }
       },
       {
@@ -732,14 +732,14 @@
        "score": 2,
        "usd_score": 2,
        "available": true,
-       "value": "Vormonate +2 · Prognose +2",
-       "detail": "4,3 % (Ø der 2 Quartale davor: 2,3 %) · Ist 4,3 % · Prognose 3,5 %",
-       "date": "2026-11-25",
+       "value": "Vormonate +2 · Prognose 0",
+       "detail": "4,3 % (Ø der 2 Quartale davor: 2,3 %) · Ist 4,3 % · Prognose 4,3 %",
+       "date": "2026-12-23",
        "period": "Q3 2026",
        "source": "Kombiniert",
        "metrics": {
         "momentum": 2,
-        "surprise": 2
+        "surprise": 0
        }
       },
       {
@@ -1026,14 +1026,14 @@
        "score": 2,
        "usd_score": 2,
        "available": true,
-       "value": "Vormonate +2 · Prognose +2",
-       "detail": "4,3 % (Ø der 2 Quartale davor: 2,3 %) · Ist 4,3 % · Prognose 3,5 %",
-       "date": "2026-11-25",
+       "value": "Vormonate +2 · Prognose 0",
+       "detail": "4,3 % (Ø der 2 Quartale davor: 2,3 %) · Ist 4,3 % · Prognose 4,3 %",
+       "date": "2026-12-23",
        "period": "Q3 2026",
        "source": "Kombiniert",
        "metrics": {
         "momentum": 2,
-        "surprise": 2
+        "surprise": 0
        }
       },
       {
@@ -1320,14 +1320,14 @@
        "score": 2,
        "usd_score": 2,
        "available": true,
-       "value": "Vormonate +2 · Prognose +2",
-       "detail": "4,3 % (Ø der 2 Quartale davor: 2,3 %) · Ist 4,3 % · Prognose 3,5 %",
-       "date": "2026-11-25",
+       "value": "Vormonate +2 · Prognose 0",
+       "detail": "4,3 % (Ø der 2 Quartale davor: 2,3 %) · Ist 4,3 % · Prognose 4,3 %",
+       "date": "2026-12-23",
        "period": "Q3 2026",
        "source": "Kombiniert",
        "metrics": {
         "momentum": 2,
-        "surprise": 2
+        "surprise": 0
        }
       },
       {
@@ -1522,14 +1522,14 @@
      "score": 2,
      "usd_score": 2,
      "available": true,
-     "value": "Vormonate +2 · Prognose +2",
-     "detail": "4,3 % (Ø der 2 Quartale davor: 2,3 %) · Ist 4,3 % · Prognose 3,5 %",
-     "date": "2026-11-25",
+     "value": "Vormonate +2 · Prognose 0",
+     "detail": "4,3 % (Ø der 2 Quartale davor: 2,3 %) · Ist 4,3 % · Prognose 4,3 %",
+     "date": "2026-12-23",
      "period": "Q3 2026",
      "source": "Kombiniert",
      "metrics": {
       "momentum": 2,
-      "surprise": 2
+      "surprise": 0
      }
     },
     {
@@ -1725,12 +1725,12 @@
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 3601.6549999999997,
+      "last": 3582.965,
       "date": "2026-12-23",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAU= + Swissquote",
-      "time": "2026-12-23T12:48:57.421000004+00:00"
+      "time": "2026-12-23T13:54:31.611999989+00:00"
      },
      "price_source": "CNBC XAU= + Swissquote",
      "factors": [
@@ -1764,7 +1764,7 @@
        "value": "56 % long · 44 % short",
        "detail": "Myfxbook XAUUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-23",
-       "period": "Stand 23.12. 13:48",
+       "period": "Stand 23.12. 14:54",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 56.0
@@ -1798,15 +1798,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 3.601,65 · SMA50 3.835,64 (fallend) · SMA200 4.241,59",
+       "detail": "Kurs 3.582,97 · SMA50 3.835,26 (fallend) · SMA200 4.241,50",
        "date": "2026-12-23",
        "period": "Stand 23.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 3601.6549999999997,
-        "sma_fast": 3835.6378139999997,
-        "sma_slow": 4241.5869205,
-        "slope": -97.6891999999998
+        "close": 3582.965,
+        "sma_fast": 3835.2640140000003,
+        "sma_slow": 4241.504267,
+        "slope": -98.0630000000001
        }
       },
       {
@@ -2036,12 +2036,12 @@
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 41.3596,
+      "last": 40.9015,
       "date": "2026-12-23",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAG= + Swissquote",
-      "time": "2026-12-23T12:48:59.170000076+00:00"
+      "time": "2026-12-23T13:54:33.871000051+00:00"
      },
      "price_source": "CNBC XAG= + Swissquote",
      "factors": [
@@ -2075,7 +2075,7 @@
        "value": "61 % long · 39 % short",
        "detail": "Myfxbook XAGUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-23",
-       "period": "Stand 23.12. 13:48",
+       "period": "Stand 23.12. 14:54",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 61.0
@@ -2109,15 +2109,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 41,360 · SMA50 47,905 (fallend) · SMA200 62,704",
+       "detail": "Kurs 40,901 · SMA50 47,896 (fallend) · SMA200 62,701",
        "date": "2026-12-23",
        "period": "Stand 23.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 41.3596,
-        "sma_fast": 47.904732,
-        "sma_slow": 62.703678,
-        "slope": -3.553321999999987
+        "close": 40.9015,
+        "sma_fast": 47.89557,
+        "sma_slow": 62.7013875,
+        "slope": -3.5624839999999907
        }
       },
       {
@@ -2347,12 +2347,12 @@
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 106.3489990234375,
+      "last": 106.35199737548828,
       "date": "2026-12-23",
       "unit": "",
       "kind": "",
       "source": "Yahoo Finance DX-Y.NYB",
-      "time": "2026-12-23T12:38:58+00:00"
+      "time": "2026-12-23T13:44:33+00:00"
      },
      "price_source": "Yahoo Finance DX-Y.NYB",
      "factors": [
@@ -2386,7 +2386,7 @@
        "value": "24 % long · 76 % short",
        "detail": "USD-Positionierung aus EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF (gewichtet wie der DXY) · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-23",
-       "period": "Stand 23.12. 13:48",
+       "period": "Stand 23.12. 14:54",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 24.5
@@ -2420,15 +2420,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs über SMA200",
-       "detail": "Kurs 106,349 · SMA50 103,537 (steigend) · SMA200 100,774",
+       "detail": "Kurs 106,352 · SMA50 103,537 (steigend) · SMA200 100,774",
        "date": "2026-12-23",
        "period": "Stand 23.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 106.3489990234375,
-        "sma_fast": 103.5369805908203,
-        "sma_slow": 100.77444530487061,
-        "slope": 0.7783802795410111
+        "close": 106.35199737548828,
+        "sma_fast": 103.53704055786133,
+        "sma_slow": 100.77446029663086,
+        "slope": 0.7784402465820364
        }
       },
       {
@@ -3499,17 +3499,17 @@
      "id": "XAUUSD",
      "name": "Gold",
      "ticker": "XAU/USD",
-     "total": -3,
+     "total": -1,
      "label": "Neutral",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 3601.6549999999997,
+      "last": 3582.965,
       "date": "2026-12-23",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAU= + Swissquote",
-      "time": "2026-12-23T12:48:57.421000004+00:00"
+      "time": "2026-12-23T13:54:31.611999989+00:00"
      },
      "price_source": "CNBC XAU= + Swissquote",
      "factors": [
@@ -3543,7 +3543,7 @@
        "value": "56 % long · 44 % short",
        "detail": "Myfxbook XAUUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-23",
-       "period": "Stand 23.12. 13:48",
+       "period": "Stand 23.12. 14:54",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 56.0
@@ -3577,15 +3577,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 3.601,65 · SMA50 3.835,64 (fallend) · SMA200 4.241,59",
+       "detail": "Kurs 3.582,97 · SMA50 3.835,26 (fallend) · SMA200 4.241,50",
        "date": "2026-12-23",
        "period": "Stand 23.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 3601.6549999999997,
-        "sma_fast": 3835.6378139999997,
-        "sma_slow": 4241.5869205,
-        "slope": -97.6891999999998
+        "close": 3582.965,
+        "sma_fast": 3835.2640140000003,
+        "sma_slow": 4241.504267,
+        "slope": -98.0630000000001
        }
       },
       {
@@ -3593,24 +3593,24 @@
        "short": "BIP",
        "label": "BIP-Wachstum (real, annualisiert)",
        "kind": "growth",
-       "score": -2,
-       "usd_score": 2,
+       "score": 0,
+       "usd_score": 0,
        "available": true,
-       "value": "Ist 4,3 % · Prognose 3,5 %",
-       "detail": "Abweichung +0,8 % · GDP Growth Rate QoQ 2nd Est vom 25.11.2026",
-       "date": "2026-11-25",
+       "value": "Ist 4,3 % · Prognose 4,3 %",
+       "detail": "Abweichung +0,0 % · GDP Growth Rate QoQ Final vom 23.12.2026",
+       "date": "2026-12-23",
        "period": "Q3 2026",
        "source": "Prognosen",
        "metrics": {
-        "z": 1.799,
+        "z": 0.0,
         "surprise": [
-         0.8
+         0.0
         ],
         "actual": [
          4.3
         ],
         "forecast": [
-         3.5
+         4.3
         ]
        }
       },
@@ -3867,17 +3867,17 @@
      "id": "XAGUSD",
      "name": "Silber",
      "ticker": "XAG/USD",
-     "total": -5,
-     "label": "Bärisch",
+     "total": -3,
+     "label": "Neutral",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 41.3596,
+      "last": 40.9015,
       "date": "2026-12-23",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAG= + Swissquote",
-      "time": "2026-12-23T12:48:59.170000076+00:00"
+      "time": "2026-12-23T13:54:33.871000051+00:00"
      },
      "price_source": "CNBC XAG= + Swissquote",
      "factors": [
@@ -3911,7 +3911,7 @@
        "value": "61 % long · 39 % short",
        "detail": "Myfxbook XAGUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-23",
-       "period": "Stand 23.12. 13:48",
+       "period": "Stand 23.12. 14:54",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 61.0
@@ -3945,15 +3945,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 41,360 · SMA50 47,905 (fallend) · SMA200 62,704",
+       "detail": "Kurs 40,901 · SMA50 47,896 (fallend) · SMA200 62,701",
        "date": "2026-12-23",
        "period": "Stand 23.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 41.3596,
-        "sma_fast": 47.904732,
-        "sma_slow": 62.703678,
-        "slope": -3.553321999999987
+        "close": 40.9015,
+        "sma_fast": 47.89557,
+        "sma_slow": 62.7013875,
+        "slope": -3.5624839999999907
        }
       },
       {
@@ -3961,24 +3961,24 @@
        "short": "BIP",
        "label": "BIP-Wachstum (real, annualisiert)",
        "kind": "growth",
-       "score": -2,
-       "usd_score": 2,
+       "score": 0,
+       "usd_score": 0,
        "available": true,
-       "value": "Ist 4,3 % · Prognose 3,5 %",
-       "detail": "Abweichung +0,8 % · GDP Growth Rate QoQ 2nd Est vom 25.11.2026",
-       "date": "2026-11-25",
+       "value": "Ist 4,3 % · Prognose 4,3 %",
+       "detail": "Abweichung +0,0 % · GDP Growth Rate QoQ Final vom 23.12.2026",
+       "date": "2026-12-23",
        "period": "Q3 2026",
        "source": "Prognosen",
        "metrics": {
-        "z": 1.799,
+        "z": 0.0,
         "surprise": [
-         0.8
+         0.0
         ],
         "actual": [
          4.3
         ],
         "forecast": [
-         3.5
+         4.3
         ]
        }
       },
@@ -4235,17 +4235,17 @@
      "id": "DXY",
      "name": "Dollar-Index",
      "ticker": "DXY",
-     "total": 9,
+     "total": 7,
      "label": "Bullisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 106.3489990234375,
+      "last": 106.35199737548828,
       "date": "2026-12-23",
       "unit": "",
       "kind": "",
       "source": "Yahoo Finance DX-Y.NYB",
-      "time": "2026-12-23T12:38:58+00:00"
+      "time": "2026-12-23T13:44:33+00:00"
      },
      "price_source": "Yahoo Finance DX-Y.NYB",
      "factors": [
@@ -4279,7 +4279,7 @@
        "value": "24 % long · 76 % short",
        "detail": "USD-Positionierung aus EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF (gewichtet wie der DXY) · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-23",
-       "period": "Stand 23.12. 13:48",
+       "period": "Stand 23.12. 14:54",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 24.5
@@ -4313,15 +4313,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs über SMA200",
-       "detail": "Kurs 106,349 · SMA50 103,537 (steigend) · SMA200 100,774",
+       "detail": "Kurs 106,352 · SMA50 103,537 (steigend) · SMA200 100,774",
        "date": "2026-12-23",
        "period": "Stand 23.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 106.3489990234375,
-        "sma_fast": 103.5369805908203,
-        "sma_slow": 100.77444530487061,
-        "slope": 0.7783802795410111
+        "close": 106.35199737548828,
+        "sma_fast": 103.53704055786133,
+        "sma_slow": 100.77446029663086,
+        "slope": 0.7784402465820364
        }
       },
       {
@@ -4329,24 +4329,24 @@
        "short": "BIP",
        "label": "BIP-Wachstum (real, annualisiert)",
        "kind": "growth",
-       "score": 2,
-       "usd_score": 2,
+       "score": 0,
+       "usd_score": 0,
        "available": true,
-       "value": "Ist 4,3 % · Prognose 3,5 %",
-       "detail": "Abweichung +0,8 % · GDP Growth Rate QoQ 2nd Est vom 25.11.2026",
-       "date": "2026-11-25",
+       "value": "Ist 4,3 % · Prognose 4,3 %",
+       "detail": "Abweichung +0,0 % · GDP Growth Rate QoQ Final vom 23.12.2026",
+       "date": "2026-12-23",
        "period": "Q3 2026",
        "source": "Prognosen",
        "metrics": {
-        "z": 1.799,
+        "z": 0.0,
         "surprise": [
-         0.8
+         0.0
         ],
         "actual": [
          4.3
         ],
         "forecast": [
-         3.5
+         4.3
         ]
        }
       },
@@ -4603,7 +4603,7 @@
      "id": "SPX500",
      "name": "S&P 500",
      "ticker": "SPX",
-     "total": 1,
+     "total": -1,
      "label": "Neutral",
      "n_factors": 15,
      "max_abs": 30,
@@ -4698,24 +4698,24 @@
        "short": "BIP",
        "label": "BIP-Wachstum (real, annualisiert)",
        "kind": "growth",
-       "score": 2,
-       "usd_score": 2,
+       "score": 0,
+       "usd_score": 0,
        "available": true,
-       "value": "Ist 4,3 % · Prognose 3,5 %",
-       "detail": "Abweichung +0,8 % · GDP Growth Rate QoQ 2nd Est vom 25.11.2026",
-       "date": "2026-11-25",
+       "value": "Ist 4,3 % · Prognose 4,3 %",
+       "detail": "Abweichung +0,0 % · GDP Growth Rate QoQ Final vom 23.12.2026",
+       "date": "2026-12-23",
        "period": "Q3 2026",
        "source": "Prognosen",
        "metrics": {
-        "z": 1.799,
+        "z": 0.0,
         "surprise": [
-         0.8
+         0.0
         ],
         "actual": [
          4.3
         ],
         "forecast": [
-         3.5
+         4.3
         ]
        }
       },
@@ -4972,7 +4972,7 @@
      "id": "NAS100",
      "name": "Nasdaq 100",
      "ticker": "NDX",
-     "total": 1,
+     "total": -1,
      "label": "Neutral",
      "n_factors": 15,
      "max_abs": 30,
@@ -5067,24 +5067,24 @@
        "short": "BIP",
        "label": "BIP-Wachstum (real, annualisiert)",
        "kind": "growth",
-       "score": 2,
-       "usd_score": 2,
+       "score": 0,
+       "usd_score": 0,
        "available": true,
-       "value": "Ist 4,3 % · Prognose 3,5 %",
-       "detail": "Abweichung +0,8 % · GDP Growth Rate QoQ 2nd Est vom 25.11.2026",
-       "date": "2026-11-25",
+       "value": "Ist 4,3 % · Prognose 4,3 %",
+       "detail": "Abweichung +0,0 % · GDP Growth Rate QoQ Final vom 23.12.2026",
+       "date": "2026-12-23",
        "period": "Q3 2026",
        "source": "Prognosen",
        "metrics": {
-        "z": 1.799,
+        "z": 0.0,
         "surprise": [
-         0.8
+         0.0
         ],
         "actual": [
          4.3
         ],
         "forecast": [
-         3.5
+         4.3
         ]
        }
       },
@@ -5344,24 +5344,24 @@
      "short": "BIP",
      "label": "BIP-Wachstum (real, annualisiert)",
      "kind": "growth",
-     "score": 2,
-     "usd_score": 2,
+     "score": 0,
+     "usd_score": 0,
      "available": true,
-     "value": "Ist 4,3 % · Prognose 3,5 %",
-     "detail": "Abweichung +0,8 % · GDP Growth Rate QoQ 2nd Est vom 25.11.2026",
-     "date": "2026-11-25",
+     "value": "Ist 4,3 % · Prognose 4,3 %",
+     "detail": "Abweichung +0,0 % · GDP Growth Rate QoQ Final vom 23.12.2026",
+     "date": "2026-12-23",
      "period": "Q3 2026",
      "source": "Prognosen",
      "metrics": {
-      "z": 1.799,
+      "z": 0.0,
       "surprise": [
-       0.8
+       0.0
       ],
       "actual": [
        4.3
       ],
       "forecast": [
-       3.5
+       4.3
       ]
      }
     },
@@ -5615,28 +5615,18 @@
    ]
   }
  },
- "upcoming": [
-  {
-   "key": "gdp",
-   "label": "BIP-Wachstum (real, annualisiert)",
-   "title": "GDP Growth Rate QoQ Final",
-   "when": "2026-12-23T14:30+01:00",
-   "when_label": "Mi 23.12. 14:30",
-   "forecast": "4,3 %",
-   "previous": "2,2 %"
-  }
- ],
+ "upcoming": [],
  "crowd": {
   "configured": true,
-  "time": "2026-12-23 13:48"
+  "time": "2026-12-23 14:54"
  },
  "sources": [
   {
    "name": "Wirtschaftskalender (Prognosen)",
    "ok": true,
    "source": "TradingView",
-   "rows": 1049,
-   "last": "2026-12-18",
+   "rows": 1050,
+   "last": "2026-12-23",
    "stale": false,
    "error": ""
   },
@@ -5879,7 +5869,7 @@
   {
    "name": "Gegenprobe TradingView",
    "status": "ok",
-   "message": "Kurse sowie 50- und 200-Tage-Linien stimmen mit TradingView überein (Kursabweichung: Gold 0,00 %, Silber 0,01 %, Dollar-Index 0,03 %, S&P 500 0,00 %, Nasdaq 100 0,00 %)",
+   "message": "Kurse sowie 50- und 200-Tage-Linien stimmen mit TradingView überein (Kursabweichung: Gold 0,01 %, Silber 0,04 %, Dollar-Index 0,06 %, S&P 500 0,00 %, Nasdaq 100 0,00 %)",
    "fixed": false
   },
   {
@@ -5921,7 +5911,7 @@
   {
    "name": "Retail-Sentiment",
    "status": "ok",
-   "message": "Myfxbook-Daten vom 23.12.2026, 13:48 Uhr",
+   "message": "Myfxbook-Daten vom 23.12.2026, 14:54 Uhr",
    "fixed": false
   }
  ],
