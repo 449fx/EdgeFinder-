@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-28T23:53+01:00",
- "generated_label": "28.12.2026, 23:53 Uhr",
+ "generated_at": "2026-12-29T00:35+01:00",
+ "generated_label": "29.12.2026, 00:35 Uhr",
  "thresholds": {
   "very": 10,
   "mild": 4
@@ -54,12 +54,12 @@
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 3594.0649999999996,
+      "last": 3602.3149999999996,
       "date": "2026-12-29",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAU= + Swissquote",
-      "time": "2026-12-28T22:00:00.082000017+00:00"
+      "time": "2026-12-28T23:35:40.757999897+00:00"
      },
      "price_source": "CNBC XAU= + Swissquote",
      "factors": [
@@ -90,13 +90,13 @@
        "score": 0,
        "usd_score": null,
        "available": true,
-       "value": "57 % long · 43 % short",
+       "value": "58 % long · 42 % short",
        "detail": "Myfxbook XAUUSD · kontra: viele Privattrader long = bärisch",
-       "date": "2026-12-28",
-       "period": "Stand 28.12. 23:53",
+       "date": "2026-12-29",
+       "period": "Stand 29.12. 00:35",
        "source": "Myfxbook",
        "metrics": {
-        "long_pct": 57.0
+        "long_pct": 58.0
        }
       },
       {
@@ -127,15 +127,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 3.594,06 · SMA50 3.804,02 (fallend) · SMA200 4.228,32",
+       "detail": "Kurs 3.602,31 · SMA50 3.804,18 (fallend) · SMA200 4.228,36",
        "date": "2026-12-29",
        "period": "Stand 29.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 3594.0649999999996,
-        "sma_fast": 3804.01912,
-        "sma_slow": 4228.3225915,
-        "slope": -101.72068399999989
+        "close": 3602.3149999999996,
+        "sma_fast": 3804.18412,
+        "sma_slow": 4228.3638415,
+        "slope": -101.55568399999993
        }
       },
       {
@@ -347,12 +347,12 @@
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 41.9015,
+      "last": 42.0305,
       "date": "2026-12-29",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAG= + Swissquote",
-      "time": "2026-12-28T22:00:00.071000099+00:00"
+      "time": "2026-12-28T23:35:43.177999973+00:00"
      },
      "price_source": "CNBC XAG= + Swissquote",
      "factors": [
@@ -385,8 +385,8 @@
        "available": true,
        "value": "60 % long · 40 % short",
        "detail": "Myfxbook XAGUSD · kontra: viele Privattrader long = bärisch",
-       "date": "2026-12-28",
-       "period": "Stand 28.12. 23:53",
+       "date": "2026-12-29",
+       "period": "Stand 29.12. 00:35",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 60.0
@@ -420,15 +420,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 41,901 · SMA50 47,250 (fallend) · SMA200 62,302",
+       "detail": "Kurs 42,031 · SMA50 46,948 (fallend) · SMA200 62,148",
        "date": "2026-12-29",
        "period": "Stand 29.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 41.9015,
-        "sma_fast": 47.249622,
-        "sma_slow": 62.3018275,
-        "slope": -3.3634199999999908
+        "close": 42.0305,
+        "sma_fast": 46.947848,
+        "sma_slow": 62.14785,
+        "slope": -3.282746000000003
        }
       },
       {
@@ -640,12 +640,12 @@
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 106.41500091552734,
+      "last": 106.4219970703125,
       "date": "2026-12-28",
       "unit": "",
       "kind": "",
       "source": "Yahoo Finance DX-Y.NYB",
-      "time": "2026-12-28T22:44:05+00:00"
+      "time": "2026-12-28T23:04:57+00:00"
      },
      "price_source": "Yahoo Finance DX-Y.NYB",
      "factors": [
@@ -676,13 +676,13 @@
        "score": 2,
        "usd_score": null,
        "available": true,
-       "value": "24 % long · 76 % short",
+       "value": "25 % long · 75 % short",
        "detail": "USD-Positionierung aus EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF (gewichtet wie der DXY) · kontra: viele Privattrader long = bärisch",
-       "date": "2026-12-28",
-       "period": "Stand 28.12. 23:53",
+       "date": "2026-12-29",
+       "period": "Stand 29.12. 00:35",
        "source": "Myfxbook",
        "metrics": {
-        "long_pct": 24.2
+        "long_pct": 24.8
        }
       },
       {
@@ -713,15 +713,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs über SMA200",
-       "detail": "Kurs 106,415 · SMA50 103,775 (steigend) · SMA200 100,878",
+       "detail": "Kurs 106,422 · SMA50 103,775 (steigend) · SMA200 100,879",
        "date": "2026-12-28",
        "period": "Stand 28.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 106.41500091552734,
-        "sma_fast": 103.77450057983398,
-        "sma_slow": 100.8784753036499,
-        "slope": 0.7977001953125011
+        "close": 106.4219970703125,
+        "sma_fast": 103.77464050292969,
+        "sma_slow": 100.87851028442383,
+        "slope": 0.7978401184082031
        }
       },
       {
@@ -1725,12 +1725,12 @@
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 3594.0649999999996,
+      "last": 3602.3149999999996,
       "date": "2026-12-29",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAU= + Swissquote",
-      "time": "2026-12-28T22:00:00.082000017+00:00"
+      "time": "2026-12-28T23:35:40.757999897+00:00"
      },
      "price_source": "CNBC XAU= + Swissquote",
      "factors": [
@@ -1761,13 +1761,13 @@
        "score": 0,
        "usd_score": null,
        "available": true,
-       "value": "57 % long · 43 % short",
+       "value": "58 % long · 42 % short",
        "detail": "Myfxbook XAUUSD · kontra: viele Privattrader long = bärisch",
-       "date": "2026-12-28",
-       "period": "Stand 28.12. 23:53",
+       "date": "2026-12-29",
+       "period": "Stand 29.12. 00:35",
        "source": "Myfxbook",
        "metrics": {
-        "long_pct": 57.0
+        "long_pct": 58.0
        }
       },
       {
@@ -1798,15 +1798,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 3.594,06 · SMA50 3.804,02 (fallend) · SMA200 4.228,32",
+       "detail": "Kurs 3.602,31 · SMA50 3.804,18 (fallend) · SMA200 4.228,36",
        "date": "2026-12-29",
        "period": "Stand 29.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 3594.0649999999996,
-        "sma_fast": 3804.01912,
-        "sma_slow": 4228.3225915,
-        "slope": -101.72068399999989
+        "close": 3602.3149999999996,
+        "sma_fast": 3804.18412,
+        "sma_slow": 4228.3638415,
+        "slope": -101.55568399999993
        }
       },
       {
@@ -2036,12 +2036,12 @@
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 41.9015,
+      "last": 42.0305,
       "date": "2026-12-29",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAG= + Swissquote",
-      "time": "2026-12-28T22:00:00.071000099+00:00"
+      "time": "2026-12-28T23:35:43.177999973+00:00"
      },
      "price_source": "CNBC XAG= + Swissquote",
      "factors": [
@@ -2074,8 +2074,8 @@
        "available": true,
        "value": "60 % long · 40 % short",
        "detail": "Myfxbook XAGUSD · kontra: viele Privattrader long = bärisch",
-       "date": "2026-12-28",
-       "period": "Stand 28.12. 23:53",
+       "date": "2026-12-29",
+       "period": "Stand 29.12. 00:35",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 60.0
@@ -2109,15 +2109,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 41,901 · SMA50 47,250 (fallend) · SMA200 62,302",
+       "detail": "Kurs 42,031 · SMA50 46,948 (fallend) · SMA200 62,148",
        "date": "2026-12-29",
        "period": "Stand 29.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 41.9015,
-        "sma_fast": 47.249622,
-        "sma_slow": 62.3018275,
-        "slope": -3.3634199999999908
+        "close": 42.0305,
+        "sma_fast": 46.947848,
+        "sma_slow": 62.14785,
+        "slope": -3.282746000000003
        }
       },
       {
@@ -2347,12 +2347,12 @@
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 106.41500091552734,
+      "last": 106.4219970703125,
       "date": "2026-12-28",
       "unit": "",
       "kind": "",
       "source": "Yahoo Finance DX-Y.NYB",
-      "time": "2026-12-28T22:44:05+00:00"
+      "time": "2026-12-28T23:04:57+00:00"
      },
      "price_source": "Yahoo Finance DX-Y.NYB",
      "factors": [
@@ -2383,13 +2383,13 @@
        "score": 2,
        "usd_score": null,
        "available": true,
-       "value": "24 % long · 76 % short",
+       "value": "25 % long · 75 % short",
        "detail": "USD-Positionierung aus EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF (gewichtet wie der DXY) · kontra: viele Privattrader long = bärisch",
-       "date": "2026-12-28",
-       "period": "Stand 28.12. 23:53",
+       "date": "2026-12-29",
+       "period": "Stand 29.12. 00:35",
        "source": "Myfxbook",
        "metrics": {
-        "long_pct": 24.2
+        "long_pct": 24.8
        }
       },
       {
@@ -2420,15 +2420,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs über SMA200",
-       "detail": "Kurs 106,415 · SMA50 103,775 (steigend) · SMA200 100,878",
+       "detail": "Kurs 106,422 · SMA50 103,775 (steigend) · SMA200 100,879",
        "date": "2026-12-28",
        "period": "Stand 28.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 106.41500091552734,
-        "sma_fast": 103.77450057983398,
-        "sma_slow": 100.8784753036499,
-        "slope": 0.7977001953125011
+        "close": 106.4219970703125,
+        "sma_fast": 103.77464050292969,
+        "sma_slow": 100.87851028442383,
+        "slope": 0.7978401184082031
        }
       },
       {
@@ -3504,12 +3504,12 @@
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 3594.0649999999996,
+      "last": 3602.3149999999996,
       "date": "2026-12-29",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAU= + Swissquote",
-      "time": "2026-12-28T22:00:00.082000017+00:00"
+      "time": "2026-12-28T23:35:40.757999897+00:00"
      },
      "price_source": "CNBC XAU= + Swissquote",
      "factors": [
@@ -3540,13 +3540,13 @@
        "score": 0,
        "usd_score": null,
        "available": true,
-       "value": "57 % long · 43 % short",
+       "value": "58 % long · 42 % short",
        "detail": "Myfxbook XAUUSD · kontra: viele Privattrader long = bärisch",
-       "date": "2026-12-28",
-       "period": "Stand 28.12. 23:53",
+       "date": "2026-12-29",
+       "period": "Stand 29.12. 00:35",
        "source": "Myfxbook",
        "metrics": {
-        "long_pct": 57.0
+        "long_pct": 58.0
        }
       },
       {
@@ -3577,15 +3577,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 3.594,06 · SMA50 3.804,02 (fallend) · SMA200 4.228,32",
+       "detail": "Kurs 3.602,31 · SMA50 3.804,18 (fallend) · SMA200 4.228,36",
        "date": "2026-12-29",
        "period": "Stand 29.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 3594.0649999999996,
-        "sma_fast": 3804.01912,
-        "sma_slow": 4228.3225915,
-        "slope": -101.72068399999989
+        "close": 3602.3149999999996,
+        "sma_fast": 3804.18412,
+        "sma_slow": 4228.3638415,
+        "slope": -101.55568399999993
        }
       },
       {
@@ -3872,12 +3872,12 @@
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 41.9015,
+      "last": 42.0305,
       "date": "2026-12-29",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAG= + Swissquote",
-      "time": "2026-12-28T22:00:00.071000099+00:00"
+      "time": "2026-12-28T23:35:43.177999973+00:00"
      },
      "price_source": "CNBC XAG= + Swissquote",
      "factors": [
@@ -3910,8 +3910,8 @@
        "available": true,
        "value": "60 % long · 40 % short",
        "detail": "Myfxbook XAGUSD · kontra: viele Privattrader long = bärisch",
-       "date": "2026-12-28",
-       "period": "Stand 28.12. 23:53",
+       "date": "2026-12-29",
+       "period": "Stand 29.12. 00:35",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 60.0
@@ -3945,15 +3945,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 41,901 · SMA50 47,250 (fallend) · SMA200 62,302",
+       "detail": "Kurs 42,031 · SMA50 46,948 (fallend) · SMA200 62,148",
        "date": "2026-12-29",
        "period": "Stand 29.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 41.9015,
-        "sma_fast": 47.249622,
-        "sma_slow": 62.3018275,
-        "slope": -3.3634199999999908
+        "close": 42.0305,
+        "sma_fast": 46.947848,
+        "sma_slow": 62.14785,
+        "slope": -3.282746000000003
        }
       },
       {
@@ -4240,12 +4240,12 @@
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 106.41500091552734,
+      "last": 106.4219970703125,
       "date": "2026-12-28",
       "unit": "",
       "kind": "",
       "source": "Yahoo Finance DX-Y.NYB",
-      "time": "2026-12-28T22:44:05+00:00"
+      "time": "2026-12-28T23:04:57+00:00"
      },
      "price_source": "Yahoo Finance DX-Y.NYB",
      "factors": [
@@ -4276,13 +4276,13 @@
        "score": 2,
        "usd_score": null,
        "available": true,
-       "value": "24 % long · 76 % short",
+       "value": "25 % long · 75 % short",
        "detail": "USD-Positionierung aus EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF (gewichtet wie der DXY) · kontra: viele Privattrader long = bärisch",
-       "date": "2026-12-28",
-       "period": "Stand 28.12. 23:53",
+       "date": "2026-12-29",
+       "period": "Stand 29.12. 00:35",
        "source": "Myfxbook",
        "metrics": {
-        "long_pct": 24.2
+        "long_pct": 24.8
        }
       },
       {
@@ -4313,15 +4313,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs über SMA200",
-       "detail": "Kurs 106,415 · SMA50 103,775 (steigend) · SMA200 100,878",
+       "detail": "Kurs 106,422 · SMA50 103,775 (steigend) · SMA200 100,879",
        "date": "2026-12-28",
        "period": "Stand 28.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 106.41500091552734,
-        "sma_fast": 103.77450057983398,
-        "sma_slow": 100.8784753036499,
-        "slope": 0.7977001953125011
+        "close": 106.4219970703125,
+        "sma_fast": 103.77464050292969,
+        "sma_slow": 100.87851028442383,
+        "slope": 0.7978401184082031
        }
       },
       {
@@ -5637,7 +5637,7 @@
  ],
  "crowd": {
   "configured": true,
-  "time": "2026-12-28 23:53"
+  "time": "2026-12-29 00:35"
  },
  "sources": [
   {
@@ -5652,7 +5652,7 @@
   {
    "name": "FRED A191RL1Q225SBEA",
    "ok": true,
-   "source": "FRED, geladen 28.12. 23:08",
+   "source": "FRED",
    "rows": 87,
    "last": "2026-07-01",
    "stale": false,
@@ -5661,7 +5661,7 @@
   {
    "name": "FRED INDPRO",
    "ok": true,
-   "source": "FRED, geladen 28.12. 23:08",
+   "source": "FRED",
    "rows": 263,
    "last": "2026-11-01",
    "stale": false,
@@ -5670,7 +5670,7 @@
   {
    "name": "FRED RSAFS",
    "ok": true,
-   "source": "FRED, geladen 28.12. 23:08",
+   "source": "FRED",
    "rows": 263,
    "last": "2026-11-01",
    "stale": false,
@@ -5679,7 +5679,7 @@
   {
    "name": "FRED UMCSENT",
    "ok": true,
-   "source": "FRED, geladen 28.12. 23:08",
+   "source": "FRED",
    "rows": 263,
    "last": "2026-11-01",
    "stale": false,
@@ -5688,7 +5688,7 @@
   {
    "name": "FRED PAYEMS",
    "ok": true,
-   "source": "FRED, geladen 28.12. 23:08",
+   "source": "FRED",
    "rows": 263,
    "last": "2026-11-01",
    "stale": false,
@@ -5697,7 +5697,7 @@
   {
    "name": "FRED UNRATE",
    "ok": true,
-   "source": "FRED, geladen 28.12. 23:08",
+   "source": "FRED",
    "rows": 262,
    "last": "2026-11-01",
    "stale": false,
@@ -5706,7 +5706,7 @@
   {
    "name": "FRED CPIAUCSL",
    "ok": true,
-   "source": "FRED, geladen 28.12. 23:08",
+   "source": "FRED",
    "rows": 262,
    "last": "2026-11-01",
    "stale": false,
@@ -5715,7 +5715,7 @@
   {
    "name": "FRED DGS2",
    "ok": true,
-   "source": "FRED, geladen 28.12. 23:08",
+   "source": "FRED",
    "rows": 5499,
    "last": "2026-12-24",
    "stale": false,
@@ -5724,7 +5724,7 @@
   {
    "name": "FRED DFII10",
    "ok": true,
-   "source": "FRED, geladen 28.12. 23:08",
+   "source": "FRED",
    "rows": 5499,
    "last": "2026-12-24",
    "stale": false,
@@ -5733,7 +5733,7 @@
   {
    "name": "FRED SP500 (Prüfung)",
    "ok": true,
-   "source": "FRED, geladen 28.12. 23:08",
+   "source": "FRED",
    "rows": 749,
    "last": "2026-12-24",
    "stale": false,
@@ -5742,7 +5742,7 @@
   {
    "name": "FRED NASDAQ100 (Prüfung)",
    "ok": true,
-   "source": "FRED, geladen 28.12. 23:08",
+   "source": "FRED",
    "rows": 749,
    "last": "2026-12-24",
    "stale": false,
@@ -5753,7 +5753,7 @@
    "ok": true,
    "source": "Myfxbook",
    "rows": 86,
-   "last": "2026-12-28",
+   "last": "2026-12-29",
    "stale": false,
    "error": ""
   },
@@ -5815,7 +5815,7 @@
    "name": "Kurse Silber",
    "ok": true,
    "source": "CNBC XAG= + Swissquote",
-   "rows": 6622,
+   "rows": 6623,
    "last": "2026-12-29",
    "stale": false,
    "error": ""
@@ -5888,7 +5888,7 @@
   {
    "name": "Gegenprobe TradingView",
    "status": "ok",
-   "message": "Kurse sowie 50- und 200-Tage-Linien stimmen mit TradingView überein (Kursabweichung: Gold 0,01 %, Silber 0,04 %, Dollar-Index 0,00 %, S&P 500 0,00 %, Nasdaq 100 0,00 %)",
+   "message": "Kurse sowie 50- und 200-Tage-Linien stimmen mit TradingView überein (Kursabweichung: Gold 0,01 %, Silber 0,01 %, Dollar-Index 0,00 %, S&P 500 0,00 %, Nasdaq 100 0,00 %)",
    "fixed": false
   },
   {
@@ -5930,7 +5930,7 @@
   {
    "name": "Retail-Sentiment",
    "status": "ok",
-   "message": "Myfxbook-Daten vom 28.12.2026, 23:53 Uhr",
+   "message": "Myfxbook-Daten vom 29.12.2026, 00:35 Uhr",
    "fixed": false
   }
  ],
