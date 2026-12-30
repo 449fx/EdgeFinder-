@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30T21:27+01:00",
- "generated_label": "30.12.2026, 21:27 Uhr",
+ "generated_at": "2026-12-30T22:12+01:00",
+ "generated_label": "30.12.2026, 22:12 Uhr",
  "thresholds": {
   "very": 10,
   "mild": 4
@@ -22,23 +22,23 @@
  ],
  "bias": {
   "XAUUSD": {
-   "total": -9,
-   "label": "Bärisch"
-  },
-  "XAGUSD": {
    "total": -10,
    "label": "Sehr bärisch"
   },
+  "XAGUSD": {
+   "total": -12,
+   "label": "Sehr bärisch"
+  },
   "DXY": {
-   "total": 14,
+   "total": 13,
    "label": "Sehr bullisch"
   },
   "SPX500": {
-   "total": 0,
+   "total": -2,
    "label": "Neutral"
   },
   "NAS100": {
-   "total": 4,
+   "total": 5,
    "label": "Bullisch"
   }
  },
@@ -49,17 +49,17 @@
      "id": "XAUUSD",
      "name": "Gold",
      "ticker": "XAU/USD",
-     "total": -9,
-     "label": "Bärisch",
+     "total": -10,
+     "label": "Sehr bärisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 3527.7,
+      "last": 3523.8599999999997,
       "date": "2026-12-30",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAU= + Swissquote",
-      "time": "2026-12-30T20:27:55.953999996+00:00"
+      "time": "2026-12-30T21:12:52.016000032+00:00"
      },
      "price_source": "CNBC XAU= + Swissquote",
      "factors": [
@@ -68,18 +68,18 @@
        "short": "COT",
        "label": "COT: Positionierung großer Spekulanten",
        "kind": "market",
-       "score": 0,
+       "score": -1,
        "usd_score": null,
        "available": true,
-       "value": "Netto long 169,8 Tsd. Kontrakte",
-       "detail": "COT-Index 19 von 100 (52 Wochen) · 2-Wochen-Veränderung +2,6 % des Open Interest",
-       "date": "2026-12-21",
-       "period": "Stand 21.12.2026",
+       "value": "Netto long 166,1 Tsd. Kontrakte",
+       "detail": "COT-Index 15 von 100 (52 Wochen) · 2-Wochen-Veränderung −0,4 % des Open Interest",
+       "date": "2026-12-28",
+       "period": "Stand 28.12.2026",
        "source": "CFTC",
        "metrics": {
-        "net": 169813.0,
-        "cot_index": 18.6,
-        "change_2w_oi": 0.0258
+        "net": 166059.0,
+        "cot_index": 14.8,
+        "change_2w_oi": -0.0045
        }
       },
       {
@@ -93,7 +93,7 @@
        "value": "63 % long · 37 % short",
        "detail": "Myfxbook XAUUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-30",
-       "period": "Stand 30.12. 21:27",
+       "period": "Stand 30.12. 22:12",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 63.0
@@ -127,15 +127,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 3.527,70 · SMA50 3.780,08 (fallend) · SMA200 4.218,79",
+       "detail": "Kurs 3.523,86 · SMA50 3.780,00 (fallend) · SMA200 4.218,76",
        "date": "2026-12-30",
        "period": "Stand 30.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 3527.7,
-        "sma_fast": 3780.07785,
-        "sma_slow": 4218.7902745,
-        "slope": -107.41847400000006
+        "close": 3523.8599999999997,
+        "sma_fast": 3780.00105,
+        "sma_slow": 4218.7590605,
+        "slope": -107.49527400000034
        }
       },
       {
@@ -342,17 +342,17 @@
      "id": "XAGUSD",
      "name": "Silber",
      "ticker": "XAG/USD",
-     "total": -10,
+     "total": -12,
      "label": "Sehr bärisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 40.5428,
+      "last": 40.456999999999994,
       "date": "2026-12-30",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAG= + Swissquote",
-      "time": "2026-12-30T20:28:00.585999966+00:00"
+      "time": "2026-12-30T21:12:53.657000065+00:00"
      },
      "price_source": "CNBC XAG= + Swissquote",
      "factors": [
@@ -361,18 +361,18 @@
        "short": "COT",
        "label": "COT: Positionierung großer Spekulanten",
        "kind": "market",
-       "score": -1,
+       "score": -2,
        "usd_score": null,
        "available": true,
-       "value": "Netto long 11,8 Tsd. Kontrakte",
-       "detail": "COT-Index 0 von 100 (52 Wochen) · 2-Wochen-Veränderung −0,7 % des Open Interest",
-       "date": "2026-12-21",
-       "period": "Stand 21.12.2026",
+       "value": "Netto long 11,2 Tsd. Kontrakte",
+       "detail": "COT-Index 0 von 100 (52 Wochen) · 2-Wochen-Veränderung −2,3 % des Open Interest",
+       "date": "2026-12-28",
+       "period": "Stand 28.12.2026",
        "source": "CFTC",
        "metrics": {
-        "net": 11837.0,
+        "net": 11237.0,
         "cot_index": 0.0,
-        "change_2w_oi": -0.007
+        "change_2w_oi": -0.023
        }
       },
       {
@@ -386,7 +386,7 @@
        "value": "61 % long · 39 % short",
        "detail": "Myfxbook XAGUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-30",
-       "period": "Stand 30.12. 21:27",
+       "period": "Stand 30.12. 22:12",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 61.0
@@ -397,18 +397,18 @@
        "short": "Saison",
        "label": "Saisonalität (nächste 30 Tage)",
        "kind": "market",
-       "score": 2,
+       "score": 1,
        "usd_score": null,
        "available": true,
-       "value": "Ø +6,9 %",
-       "detail": "In 10 von 14 Jahren stieg der Kurs in den 30 Tagen ab heute",
+       "value": "Ø +7,6 %",
+       "detail": "In 8 von 12 Jahren stieg der Kurs in den 30 Tagen ab heute",
        "date": "2026-12-30",
-       "period": "14 Jahre",
+       "period": "12 Jahre",
        "source": "Kurse",
        "metrics": {
-        "mean_pct": 6.876,
-        "hit_rate": 0.714,
-        "years": 14
+        "mean_pct": 7.603,
+        "hit_rate": 0.667,
+        "years": 12
        }
       },
       {
@@ -420,15 +420,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 40,543 · SMA50 46,582 (fallend) · SMA200 61,977",
+       "detail": "Kurs 40,457 · SMA50 46,697 (fallend) · SMA200 62,062",
        "date": "2026-12-30",
        "period": "Stand 30.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 40.5428,
-        "sma_fast": 46.581815999999996,
-        "sma_slow": 61.97732,
-        "slope": -3.2774040000000113
+        "close": 40.456999999999994,
+        "sma_fast": 46.696548,
+        "sma_slow": 62.061828000000006,
+        "slope": -3.3465260000000043
        }
       },
       {
@@ -635,17 +635,17 @@
      "id": "DXY",
      "name": "Dollar-Index",
      "ticker": "DXY",
-     "total": 14,
+     "total": 13,
      "label": "Sehr bullisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 106.96099853515625,
+      "last": 106.98500061035156,
       "date": "2026-12-30",
       "unit": "",
       "kind": "",
       "source": "Yahoo Finance DX-Y.NYB",
-      "time": "2026-12-30T20:17:59+00:00"
+      "time": "2026-12-30T21:02:50+00:00"
      },
      "price_source": "Yahoo Finance DX-Y.NYB",
      "factors": [
@@ -654,18 +654,18 @@
        "short": "COT",
        "label": "COT: Positionierung großer Spekulanten",
        "kind": "market",
-       "score": 2,
+       "score": 1,
        "usd_score": null,
        "available": true,
-       "value": "Netto long 18,4 Tsd. Kontrakte",
-       "detail": "COT-Index 86 von 100 (52 Wochen) · 2-Wochen-Veränderung +13,2 % des Open Interest",
-       "date": "2026-12-21",
-       "period": "Stand 21.12.2026",
+       "value": "Netto long 17,9 Tsd. Kontrakte",
+       "detail": "COT-Index 84 von 100 (52 Wochen) · 2-Wochen-Veränderung +0,9 % des Open Interest",
+       "date": "2026-12-28",
+       "period": "Stand 28.12.2026",
        "source": "CFTC",
        "metrics": {
-        "net": 18371.0,
-        "cot_index": 85.7,
-        "change_2w_oi": 0.1316
+        "net": 17927.0,
+        "cot_index": 84.2,
+        "change_2w_oi": 0.0086
        }
       },
       {
@@ -679,7 +679,7 @@
        "value": "24 % long · 76 % short",
        "detail": "USD-Positionierung aus EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF (gewichtet wie der DXY) · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-30",
-       "period": "Stand 30.12. 21:27",
+       "period": "Stand 30.12. 22:12",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 24.0
@@ -713,15 +713,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs über SMA200",
-       "detail": "Kurs 106,961 · SMA50 103,973 (steigend) · SMA200 100,947",
+       "detail": "Kurs 106,985 · SMA50 103,974 (steigend) · SMA200 100,947",
        "date": "2026-12-30",
        "period": "Stand 30.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 106.96099853515625,
-        "sma_fast": 103.97322052001954,
-        "sma_slow": 100.94690528869629,
-        "slope": 0.845620117187508
+        "close": 106.98500061035156,
+        "sma_fast": 103.97370056152344,
+        "sma_slow": 100.94702529907227,
+        "slope": 0.8461001586914136
        }
       },
       {
@@ -928,17 +928,17 @@
      "id": "SPX500",
      "name": "S&P 500",
      "ticker": "SPX",
-     "total": 0,
+     "total": -2,
      "label": "Neutral",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 7323.60986328125,
+      "last": 7331.43994140625,
       "date": "2026-12-30",
       "unit": "USD",
       "kind": "Kassa",
       "source": "Yahoo Finance ^GSPC",
-      "time": "2026-12-30T20:28:01+00:00"
+      "time": "2026-12-30T21:12:53+00:00"
      },
      "price_source": "Yahoo Finance ^GSPC",
      "factors": [
@@ -947,18 +947,18 @@
        "short": "COT",
        "label": "COT: Positionierung großer Spekulanten",
        "kind": "market",
-       "score": -1,
+       "score": -2,
        "usd_score": null,
        "available": true,
-       "value": "Netto short 112,2 Tsd. Kontrakte",
-       "detail": "COT-Index 47 von 100 (52 Wochen) · 2-Wochen-Veränderung −2,3 % des Open Interest",
-       "date": "2026-12-21",
-       "period": "Stand 21.12.2026",
+       "value": "Netto short 142,7 Tsd. Kontrakte",
+       "detail": "COT-Index 34 von 100 (52 Wochen) · 2-Wochen-Veränderung −5,6 % des Open Interest",
+       "date": "2026-12-28",
+       "period": "Stand 28.12.2026",
        "source": "CFTC",
        "metrics": {
-        "net": -112151.0,
-        "cot_index": 46.8,
-        "change_2w_oi": -0.0233
+        "net": -142663.0,
+        "cot_index": 33.7,
+        "change_2w_oi": -0.0561
        }
       },
       {
@@ -966,17 +966,17 @@
        "short": "Retail",
        "label": "Retail-Sentiment (kontra)",
        "kind": "market",
-       "score": 0,
+       "score": -1,
        "usd_score": null,
        "available": true,
-       "value": "Kleinspekulanten durchschnittlich (Index 52/100)",
-       "detail": "65 % ihrer Positionen long; Index = Lage in der 52-Wochen-Spanne · CFTC, nicht meldepflichtige Positionen · kontra: ungewöhnlich viele Longs = bärisch",
-       "date": "2026-12-21",
-       "period": "Stand 21.12.2026",
+       "value": "Kleinspekulanten so long wie selten (Index 65/100)",
+       "detail": "67 % ihrer Positionen long; Index = Lage in der 52-Wochen-Spanne · CFTC, nicht meldepflichtige Positionen · kontra: ungewöhnlich viele Longs = bärisch",
+       "date": "2026-12-28",
+       "period": "Stand 28.12.2026",
        "source": "CFTC",
        "metrics": {
-        "small_index": 52.5,
-        "long_share": 65.1
+        "small_index": 65.3,
+        "long_share": 66.8
        }
       },
       {
@@ -1007,15 +1007,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 7.323,61 · SMA50 7.386,53 (fallend) · SMA200 7.401,99",
+       "detail": "Kurs 7.331,44 · SMA50 7.386,68 (fallend) · SMA200 7.402,03",
        "date": "2026-12-30",
        "period": "Stand 30.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 7323.60986328125,
-        "sma_fast": 7386.526181640625,
-        "sma_slow": 7401.990014648438,
-        "slope": -90.77740234375051
+        "close": 7331.43994140625,
+        "sma_fast": 7386.682783203125,
+        "sma_slow": 7402.029165039063,
+        "slope": -90.62080078125018
        }
       },
       {
@@ -1222,17 +1222,17 @@
      "id": "NAS100",
      "name": "Nasdaq 100",
      "ticker": "NDX",
-     "total": 4,
+     "total": 5,
      "label": "Bullisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 27510.5390625,
+      "last": 27555.18359375,
       "date": "2026-12-30",
       "unit": "USD",
       "kind": "Kassa",
       "source": "Yahoo Finance ^NDX",
-      "time": "2026-12-30T20:28:00+00:00"
+      "time": "2026-12-30T21:12:53+00:00"
      },
      "price_source": "Yahoo Finance ^NDX",
      "factors": [
@@ -1244,15 +1244,15 @@
        "score": 2,
        "usd_score": null,
        "available": true,
-       "value": "Netto long 41,2 Tsd. Kontrakte",
-       "detail": "COT-Index 83 von 100 (52 Wochen) · 2-Wochen-Veränderung +5,1 % des Open Interest",
-       "date": "2026-12-21",
-       "period": "Stand 21.12.2026",
+       "value": "Netto long 40,3 Tsd. Kontrakte",
+       "detail": "COT-Index 82 von 100 (52 Wochen) · 2-Wochen-Veränderung +8,8 % des Open Interest",
+       "date": "2026-12-28",
+       "period": "Stand 28.12.2026",
        "source": "CFTC",
        "metrics": {
-        "net": 41209.0,
-        "cot_index": 82.6,
-        "change_2w_oi": 0.0512
+        "net": 40290.0,
+        "cot_index": 81.7,
+        "change_2w_oi": 0.0879
        }
       },
       {
@@ -1260,17 +1260,17 @@
        "short": "Retail",
        "label": "Retail-Sentiment (kontra)",
        "kind": "market",
-       "score": 0,
+       "score": 1,
        "usd_score": null,
        "available": true,
-       "value": "Kleinspekulanten durchschnittlich (Index 39/100)",
-       "detail": "57 % ihrer Positionen long; Index = Lage in der 52-Wochen-Spanne · CFTC, nicht meldepflichtige Positionen · kontra: ungewöhnlich viele Longs = bärisch",
-       "date": "2026-12-21",
-       "period": "Stand 21.12.2026",
+       "value": "Kleinspekulanten so wenig long wie selten (Index 33/100)",
+       "detail": "55 % ihrer Positionen long; Index = Lage in der 52-Wochen-Spanne · CFTC, nicht meldepflichtige Positionen · kontra: ungewöhnlich viele Longs = bärisch",
+       "date": "2026-12-28",
+       "period": "Stand 28.12.2026",
        "source": "CFTC",
        "metrics": {
-        "small_index": 38.8,
-        "long_share": 56.5
+        "small_index": 32.8,
+        "long_share": 55.3
        }
       },
       {
@@ -1301,15 +1301,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 27.510,54 · SMA50 27.544,75 (fallend) · SMA200 28.346,79",
+       "detail": "Kurs 27.555,18 · SMA50 27.545,64 (fallend) · SMA200 28.347,01",
        "date": "2026-12-30",
        "period": "Stand 30.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 27510.5390625,
-        "sma_fast": 27544.748515625,
-        "sma_slow": 28346.790478515624,
-        "slope": -557.1923046874981
+        "close": 27555.18359375,
+        "sma_fast": 27545.64140625,
+        "sma_slow": 28347.013701171876,
+        "slope": -556.2994140624978
        }
       },
       {
@@ -1720,17 +1720,17 @@
      "id": "XAUUSD",
      "name": "Gold",
      "ticker": "XAU/USD",
-     "total": -10,
+     "total": -11,
      "label": "Sehr bärisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 3527.7,
+      "last": 3523.8599999999997,
       "date": "2026-12-30",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAU= + Swissquote",
-      "time": "2026-12-30T20:27:55.953999996+00:00"
+      "time": "2026-12-30T21:12:52.016000032+00:00"
      },
      "price_source": "CNBC XAU= + Swissquote",
      "factors": [
@@ -1739,18 +1739,18 @@
        "short": "COT",
        "label": "COT: Positionierung großer Spekulanten",
        "kind": "market",
-       "score": 0,
+       "score": -1,
        "usd_score": null,
        "available": true,
-       "value": "Netto long 169,8 Tsd. Kontrakte",
-       "detail": "COT-Index 19 von 100 (52 Wochen) · 2-Wochen-Veränderung +2,6 % des Open Interest",
-       "date": "2026-12-21",
-       "period": "Stand 21.12.2026",
+       "value": "Netto long 166,1 Tsd. Kontrakte",
+       "detail": "COT-Index 15 von 100 (52 Wochen) · 2-Wochen-Veränderung −0,4 % des Open Interest",
+       "date": "2026-12-28",
+       "period": "Stand 28.12.2026",
        "source": "CFTC",
        "metrics": {
-        "net": 169813.0,
-        "cot_index": 18.6,
-        "change_2w_oi": 0.0258
+        "net": 166059.0,
+        "cot_index": 14.8,
+        "change_2w_oi": -0.0045
        }
       },
       {
@@ -1764,7 +1764,7 @@
        "value": "63 % long · 37 % short",
        "detail": "Myfxbook XAUUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-30",
-       "period": "Stand 30.12. 21:27",
+       "period": "Stand 30.12. 22:12",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 63.0
@@ -1798,15 +1798,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 3.527,70 · SMA50 3.780,08 (fallend) · SMA200 4.218,79",
+       "detail": "Kurs 3.523,86 · SMA50 3.780,00 (fallend) · SMA200 4.218,76",
        "date": "2026-12-30",
        "period": "Stand 30.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 3527.7,
-        "sma_fast": 3780.07785,
-        "sma_slow": 4218.7902745,
-        "slope": -107.41847400000006
+        "close": 3523.8599999999997,
+        "sma_fast": 3780.00105,
+        "sma_slow": 4218.7590605,
+        "slope": -107.49527400000034
        }
       },
       {
@@ -2031,17 +2031,17 @@
      "id": "XAGUSD",
      "name": "Silber",
      "ticker": "XAG/USD",
-     "total": -11,
+     "total": -13,
      "label": "Sehr bärisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 40.5428,
+      "last": 40.456999999999994,
       "date": "2026-12-30",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAG= + Swissquote",
-      "time": "2026-12-30T20:28:00.585999966+00:00"
+      "time": "2026-12-30T21:12:53.657000065+00:00"
      },
      "price_source": "CNBC XAG= + Swissquote",
      "factors": [
@@ -2050,18 +2050,18 @@
        "short": "COT",
        "label": "COT: Positionierung großer Spekulanten",
        "kind": "market",
-       "score": -1,
+       "score": -2,
        "usd_score": null,
        "available": true,
-       "value": "Netto long 11,8 Tsd. Kontrakte",
-       "detail": "COT-Index 0 von 100 (52 Wochen) · 2-Wochen-Veränderung −0,7 % des Open Interest",
-       "date": "2026-12-21",
-       "period": "Stand 21.12.2026",
+       "value": "Netto long 11,2 Tsd. Kontrakte",
+       "detail": "COT-Index 0 von 100 (52 Wochen) · 2-Wochen-Veränderung −2,3 % des Open Interest",
+       "date": "2026-12-28",
+       "period": "Stand 28.12.2026",
        "source": "CFTC",
        "metrics": {
-        "net": 11837.0,
+        "net": 11237.0,
         "cot_index": 0.0,
-        "change_2w_oi": -0.007
+        "change_2w_oi": -0.023
        }
       },
       {
@@ -2075,7 +2075,7 @@
        "value": "61 % long · 39 % short",
        "detail": "Myfxbook XAGUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-30",
-       "period": "Stand 30.12. 21:27",
+       "period": "Stand 30.12. 22:12",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 61.0
@@ -2086,18 +2086,18 @@
        "short": "Saison",
        "label": "Saisonalität (nächste 30 Tage)",
        "kind": "market",
-       "score": 2,
+       "score": 1,
        "usd_score": null,
        "available": true,
-       "value": "Ø +6,9 %",
-       "detail": "In 10 von 14 Jahren stieg der Kurs in den 30 Tagen ab heute",
+       "value": "Ø +7,6 %",
+       "detail": "In 8 von 12 Jahren stieg der Kurs in den 30 Tagen ab heute",
        "date": "2026-12-30",
-       "period": "14 Jahre",
+       "period": "12 Jahre",
        "source": "Kurse",
        "metrics": {
-        "mean_pct": 6.876,
-        "hit_rate": 0.714,
-        "years": 14
+        "mean_pct": 7.603,
+        "hit_rate": 0.667,
+        "years": 12
        }
       },
       {
@@ -2109,15 +2109,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 40,543 · SMA50 46,582 (fallend) · SMA200 61,977",
+       "detail": "Kurs 40,457 · SMA50 46,697 (fallend) · SMA200 62,062",
        "date": "2026-12-30",
        "period": "Stand 30.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 40.5428,
-        "sma_fast": 46.581815999999996,
-        "sma_slow": 61.97732,
-        "slope": -3.2774040000000113
+        "close": 40.456999999999994,
+        "sma_fast": 46.696548,
+        "sma_slow": 62.061828000000006,
+        "slope": -3.3465260000000043
        }
       },
       {
@@ -2342,17 +2342,17 @@
      "id": "DXY",
      "name": "Dollar-Index",
      "ticker": "DXY",
-     "total": 15,
+     "total": 14,
      "label": "Sehr bullisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 106.96099853515625,
+      "last": 106.98500061035156,
       "date": "2026-12-30",
       "unit": "",
       "kind": "",
       "source": "Yahoo Finance DX-Y.NYB",
-      "time": "2026-12-30T20:17:59+00:00"
+      "time": "2026-12-30T21:02:50+00:00"
      },
      "price_source": "Yahoo Finance DX-Y.NYB",
      "factors": [
@@ -2361,18 +2361,18 @@
        "short": "COT",
        "label": "COT: Positionierung großer Spekulanten",
        "kind": "market",
-       "score": 2,
+       "score": 1,
        "usd_score": null,
        "available": true,
-       "value": "Netto long 18,4 Tsd. Kontrakte",
-       "detail": "COT-Index 86 von 100 (52 Wochen) · 2-Wochen-Veränderung +13,2 % des Open Interest",
-       "date": "2026-12-21",
-       "period": "Stand 21.12.2026",
+       "value": "Netto long 17,9 Tsd. Kontrakte",
+       "detail": "COT-Index 84 von 100 (52 Wochen) · 2-Wochen-Veränderung +0,9 % des Open Interest",
+       "date": "2026-12-28",
+       "period": "Stand 28.12.2026",
        "source": "CFTC",
        "metrics": {
-        "net": 18371.0,
-        "cot_index": 85.7,
-        "change_2w_oi": 0.1316
+        "net": 17927.0,
+        "cot_index": 84.2,
+        "change_2w_oi": 0.0086
        }
       },
       {
@@ -2386,7 +2386,7 @@
        "value": "24 % long · 76 % short",
        "detail": "USD-Positionierung aus EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF (gewichtet wie der DXY) · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-30",
-       "period": "Stand 30.12. 21:27",
+       "period": "Stand 30.12. 22:12",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 24.0
@@ -2420,15 +2420,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs über SMA200",
-       "detail": "Kurs 106,961 · SMA50 103,973 (steigend) · SMA200 100,947",
+       "detail": "Kurs 106,985 · SMA50 103,974 (steigend) · SMA200 100,947",
        "date": "2026-12-30",
        "period": "Stand 30.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 106.96099853515625,
-        "sma_fast": 103.97322052001954,
-        "sma_slow": 100.94690528869629,
-        "slope": 0.845620117187508
+        "close": 106.98500061035156,
+        "sma_fast": 103.97370056152344,
+        "sma_slow": 100.94702529907227,
+        "slope": 0.8461001586914136
        }
       },
       {
@@ -2653,17 +2653,17 @@
      "id": "SPX500",
      "name": "S&P 500",
      "ticker": "SPX",
-     "total": 1,
+     "total": -1,
      "label": "Neutral",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 7323.60986328125,
+      "last": 7331.43994140625,
       "date": "2026-12-30",
       "unit": "USD",
       "kind": "Kassa",
       "source": "Yahoo Finance ^GSPC",
-      "time": "2026-12-30T20:28:01+00:00"
+      "time": "2026-12-30T21:12:53+00:00"
      },
      "price_source": "Yahoo Finance ^GSPC",
      "factors": [
@@ -2672,18 +2672,18 @@
        "short": "COT",
        "label": "COT: Positionierung großer Spekulanten",
        "kind": "market",
-       "score": -1,
+       "score": -2,
        "usd_score": null,
        "available": true,
-       "value": "Netto short 112,2 Tsd. Kontrakte",
-       "detail": "COT-Index 47 von 100 (52 Wochen) · 2-Wochen-Veränderung −2,3 % des Open Interest",
-       "date": "2026-12-21",
-       "period": "Stand 21.12.2026",
+       "value": "Netto short 142,7 Tsd. Kontrakte",
+       "detail": "COT-Index 34 von 100 (52 Wochen) · 2-Wochen-Veränderung −5,6 % des Open Interest",
+       "date": "2026-12-28",
+       "period": "Stand 28.12.2026",
        "source": "CFTC",
        "metrics": {
-        "net": -112151.0,
-        "cot_index": 46.8,
-        "change_2w_oi": -0.0233
+        "net": -142663.0,
+        "cot_index": 33.7,
+        "change_2w_oi": -0.0561
        }
       },
       {
@@ -2691,17 +2691,17 @@
        "short": "Retail",
        "label": "Retail-Sentiment (kontra)",
        "kind": "market",
-       "score": 0,
+       "score": -1,
        "usd_score": null,
        "available": true,
-       "value": "Kleinspekulanten durchschnittlich (Index 52/100)",
-       "detail": "65 % ihrer Positionen long; Index = Lage in der 52-Wochen-Spanne · CFTC, nicht meldepflichtige Positionen · kontra: ungewöhnlich viele Longs = bärisch",
-       "date": "2026-12-21",
-       "period": "Stand 21.12.2026",
+       "value": "Kleinspekulanten so long wie selten (Index 65/100)",
+       "detail": "67 % ihrer Positionen long; Index = Lage in der 52-Wochen-Spanne · CFTC, nicht meldepflichtige Positionen · kontra: ungewöhnlich viele Longs = bärisch",
+       "date": "2026-12-28",
+       "period": "Stand 28.12.2026",
        "source": "CFTC",
        "metrics": {
-        "small_index": 52.5,
-        "long_share": 65.1
+        "small_index": 65.3,
+        "long_share": 66.8
        }
       },
       {
@@ -2732,15 +2732,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 7.323,61 · SMA50 7.386,53 (fallend) · SMA200 7.401,99",
+       "detail": "Kurs 7.331,44 · SMA50 7.386,68 (fallend) · SMA200 7.402,03",
        "date": "2026-12-30",
        "period": "Stand 30.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 7323.60986328125,
-        "sma_fast": 7386.526181640625,
-        "sma_slow": 7401.990014648438,
-        "slope": -90.77740234375051
+        "close": 7331.43994140625,
+        "sma_fast": 7386.682783203125,
+        "sma_slow": 7402.029165039063,
+        "slope": -90.62080078125018
        }
       },
       {
@@ -2965,17 +2965,17 @@
      "id": "NAS100",
      "name": "Nasdaq 100",
      "ticker": "NDX",
-     "total": 5,
+     "total": 6,
      "label": "Bullisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 27510.5390625,
+      "last": 27555.18359375,
       "date": "2026-12-30",
       "unit": "USD",
       "kind": "Kassa",
       "source": "Yahoo Finance ^NDX",
-      "time": "2026-12-30T20:28:00+00:00"
+      "time": "2026-12-30T21:12:53+00:00"
      },
      "price_source": "Yahoo Finance ^NDX",
      "factors": [
@@ -2987,15 +2987,15 @@
        "score": 2,
        "usd_score": null,
        "available": true,
-       "value": "Netto long 41,2 Tsd. Kontrakte",
-       "detail": "COT-Index 83 von 100 (52 Wochen) · 2-Wochen-Veränderung +5,1 % des Open Interest",
-       "date": "2026-12-21",
-       "period": "Stand 21.12.2026",
+       "value": "Netto long 40,3 Tsd. Kontrakte",
+       "detail": "COT-Index 82 von 100 (52 Wochen) · 2-Wochen-Veränderung +8,8 % des Open Interest",
+       "date": "2026-12-28",
+       "period": "Stand 28.12.2026",
        "source": "CFTC",
        "metrics": {
-        "net": 41209.0,
-        "cot_index": 82.6,
-        "change_2w_oi": 0.0512
+        "net": 40290.0,
+        "cot_index": 81.7,
+        "change_2w_oi": 0.0879
        }
       },
       {
@@ -3003,17 +3003,17 @@
        "short": "Retail",
        "label": "Retail-Sentiment (kontra)",
        "kind": "market",
-       "score": 0,
+       "score": 1,
        "usd_score": null,
        "available": true,
-       "value": "Kleinspekulanten durchschnittlich (Index 39/100)",
-       "detail": "57 % ihrer Positionen long; Index = Lage in der 52-Wochen-Spanne · CFTC, nicht meldepflichtige Positionen · kontra: ungewöhnlich viele Longs = bärisch",
-       "date": "2026-12-21",
-       "period": "Stand 21.12.2026",
+       "value": "Kleinspekulanten so wenig long wie selten (Index 33/100)",
+       "detail": "55 % ihrer Positionen long; Index = Lage in der 52-Wochen-Spanne · CFTC, nicht meldepflichtige Positionen · kontra: ungewöhnlich viele Longs = bärisch",
+       "date": "2026-12-28",
+       "period": "Stand 28.12.2026",
        "source": "CFTC",
        "metrics": {
-        "small_index": 38.8,
-        "long_share": 56.5
+        "small_index": 32.8,
+        "long_share": 55.3
        }
       },
       {
@@ -3044,15 +3044,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 27.510,54 · SMA50 27.544,75 (fallend) · SMA200 28.346,79",
+       "detail": "Kurs 27.555,18 · SMA50 27.545,64 (fallend) · SMA200 28.347,01",
        "date": "2026-12-30",
        "period": "Stand 30.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 27510.5390625,
-        "sma_fast": 27544.748515625,
-        "sma_slow": 28346.790478515624,
-        "slope": -557.1923046874981
+        "close": 27555.18359375,
+        "sma_fast": 27545.64140625,
+        "sma_slow": 28347.013701171876,
+        "slope": -556.2994140624978
        }
       },
       {
@@ -3499,17 +3499,17 @@
      "id": "XAUUSD",
      "name": "Gold",
      "ticker": "XAU/USD",
-     "total": -3,
-     "label": "Neutral",
+     "total": -4,
+     "label": "Bärisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 3527.7,
+      "last": 3523.8599999999997,
       "date": "2026-12-30",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAU= + Swissquote",
-      "time": "2026-12-30T20:27:55.953999996+00:00"
+      "time": "2026-12-30T21:12:52.016000032+00:00"
      },
      "price_source": "CNBC XAU= + Swissquote",
      "factors": [
@@ -3518,18 +3518,18 @@
        "short": "COT",
        "label": "COT: Positionierung großer Spekulanten",
        "kind": "market",
-       "score": 0,
+       "score": -1,
        "usd_score": null,
        "available": true,
-       "value": "Netto long 169,8 Tsd. Kontrakte",
-       "detail": "COT-Index 19 von 100 (52 Wochen) · 2-Wochen-Veränderung +2,6 % des Open Interest",
-       "date": "2026-12-21",
-       "period": "Stand 21.12.2026",
+       "value": "Netto long 166,1 Tsd. Kontrakte",
+       "detail": "COT-Index 15 von 100 (52 Wochen) · 2-Wochen-Veränderung −0,4 % des Open Interest",
+       "date": "2026-12-28",
+       "period": "Stand 28.12.2026",
        "source": "CFTC",
        "metrics": {
-        "net": 169813.0,
-        "cot_index": 18.6,
-        "change_2w_oi": 0.0258
+        "net": 166059.0,
+        "cot_index": 14.8,
+        "change_2w_oi": -0.0045
        }
       },
       {
@@ -3543,7 +3543,7 @@
        "value": "63 % long · 37 % short",
        "detail": "Myfxbook XAUUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-30",
-       "period": "Stand 30.12. 21:27",
+       "period": "Stand 30.12. 22:12",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 63.0
@@ -3577,15 +3577,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 3.527,70 · SMA50 3.780,08 (fallend) · SMA200 4.218,79",
+       "detail": "Kurs 3.523,86 · SMA50 3.780,00 (fallend) · SMA200 4.218,76",
        "date": "2026-12-30",
        "period": "Stand 30.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 3527.7,
-        "sma_fast": 3780.07785,
-        "sma_slow": 4218.7902745,
-        "slope": -107.41847400000006
+        "close": 3523.8599999999997,
+        "sma_fast": 3780.00105,
+        "sma_slow": 4218.7590605,
+        "slope": -107.49527400000034
        }
       },
       {
@@ -3867,17 +3867,17 @@
      "id": "XAGUSD",
      "name": "Silber",
      "ticker": "XAG/USD",
-     "total": -4,
+     "total": -6,
      "label": "Bärisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 40.5428,
+      "last": 40.456999999999994,
       "date": "2026-12-30",
       "unit": "USD",
       "kind": "Spot",
       "source": "CNBC XAG= + Swissquote",
-      "time": "2026-12-30T20:28:00.585999966+00:00"
+      "time": "2026-12-30T21:12:53.657000065+00:00"
      },
      "price_source": "CNBC XAG= + Swissquote",
      "factors": [
@@ -3886,18 +3886,18 @@
        "short": "COT",
        "label": "COT: Positionierung großer Spekulanten",
        "kind": "market",
-       "score": -1,
+       "score": -2,
        "usd_score": null,
        "available": true,
-       "value": "Netto long 11,8 Tsd. Kontrakte",
-       "detail": "COT-Index 0 von 100 (52 Wochen) · 2-Wochen-Veränderung −0,7 % des Open Interest",
-       "date": "2026-12-21",
-       "period": "Stand 21.12.2026",
+       "value": "Netto long 11,2 Tsd. Kontrakte",
+       "detail": "COT-Index 0 von 100 (52 Wochen) · 2-Wochen-Veränderung −2,3 % des Open Interest",
+       "date": "2026-12-28",
+       "period": "Stand 28.12.2026",
        "source": "CFTC",
        "metrics": {
-        "net": 11837.0,
+        "net": 11237.0,
         "cot_index": 0.0,
-        "change_2w_oi": -0.007
+        "change_2w_oi": -0.023
        }
       },
       {
@@ -3911,7 +3911,7 @@
        "value": "61 % long · 39 % short",
        "detail": "Myfxbook XAGUSD · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-30",
-       "period": "Stand 30.12. 21:27",
+       "period": "Stand 30.12. 22:12",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 61.0
@@ -3922,18 +3922,18 @@
        "short": "Saison",
        "label": "Saisonalität (nächste 30 Tage)",
        "kind": "market",
-       "score": 2,
+       "score": 1,
        "usd_score": null,
        "available": true,
-       "value": "Ø +6,9 %",
-       "detail": "In 10 von 14 Jahren stieg der Kurs in den 30 Tagen ab heute",
+       "value": "Ø +7,6 %",
+       "detail": "In 8 von 12 Jahren stieg der Kurs in den 30 Tagen ab heute",
        "date": "2026-12-30",
-       "period": "14 Jahre",
+       "period": "12 Jahre",
        "source": "Kurse",
        "metrics": {
-        "mean_pct": 6.876,
-        "hit_rate": 0.714,
-        "years": 14
+        "mean_pct": 7.603,
+        "hit_rate": 0.667,
+        "years": 12
        }
       },
       {
@@ -3945,15 +3945,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 40,543 · SMA50 46,582 (fallend) · SMA200 61,977",
+       "detail": "Kurs 40,457 · SMA50 46,697 (fallend) · SMA200 62,062",
        "date": "2026-12-30",
        "period": "Stand 30.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 40.5428,
-        "sma_fast": 46.581815999999996,
-        "sma_slow": 61.97732,
-        "slope": -3.2774040000000113
+        "close": 40.456999999999994,
+        "sma_fast": 46.696548,
+        "sma_slow": 62.061828000000006,
+        "slope": -3.3465260000000043
        }
       },
       {
@@ -4235,17 +4235,17 @@
      "id": "DXY",
      "name": "Dollar-Index",
      "ticker": "DXY",
-     "total": 8,
+     "total": 7,
      "label": "Bullisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 106.96099853515625,
+      "last": 106.98500061035156,
       "date": "2026-12-30",
       "unit": "",
       "kind": "",
       "source": "Yahoo Finance DX-Y.NYB",
-      "time": "2026-12-30T20:17:59+00:00"
+      "time": "2026-12-30T21:02:50+00:00"
      },
      "price_source": "Yahoo Finance DX-Y.NYB",
      "factors": [
@@ -4254,18 +4254,18 @@
        "short": "COT",
        "label": "COT: Positionierung großer Spekulanten",
        "kind": "market",
-       "score": 2,
+       "score": 1,
        "usd_score": null,
        "available": true,
-       "value": "Netto long 18,4 Tsd. Kontrakte",
-       "detail": "COT-Index 86 von 100 (52 Wochen) · 2-Wochen-Veränderung +13,2 % des Open Interest",
-       "date": "2026-12-21",
-       "period": "Stand 21.12.2026",
+       "value": "Netto long 17,9 Tsd. Kontrakte",
+       "detail": "COT-Index 84 von 100 (52 Wochen) · 2-Wochen-Veränderung +0,9 % des Open Interest",
+       "date": "2026-12-28",
+       "period": "Stand 28.12.2026",
        "source": "CFTC",
        "metrics": {
-        "net": 18371.0,
-        "cot_index": 85.7,
-        "change_2w_oi": 0.1316
+        "net": 17927.0,
+        "cot_index": 84.2,
+        "change_2w_oi": 0.0086
        }
       },
       {
@@ -4279,7 +4279,7 @@
        "value": "24 % long · 76 % short",
        "detail": "USD-Positionierung aus EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF (gewichtet wie der DXY) · kontra: viele Privattrader long = bärisch",
        "date": "2026-12-30",
-       "period": "Stand 30.12. 21:27",
+       "period": "Stand 30.12. 22:12",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 24.0
@@ -4313,15 +4313,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs über SMA200",
-       "detail": "Kurs 106,961 · SMA50 103,973 (steigend) · SMA200 100,947",
+       "detail": "Kurs 106,985 · SMA50 103,974 (steigend) · SMA200 100,947",
        "date": "2026-12-30",
        "period": "Stand 30.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 106.96099853515625,
-        "sma_fast": 103.97322052001954,
-        "sma_slow": 100.94690528869629,
-        "slope": 0.845620117187508
+        "close": 106.98500061035156,
+        "sma_fast": 103.97370056152344,
+        "sma_slow": 100.94702529907227,
+        "slope": 0.8461001586914136
        }
       },
       {
@@ -4603,17 +4603,17 @@
      "id": "SPX500",
      "name": "S&P 500",
      "ticker": "SPX",
-     "total": -4,
+     "total": -6,
      "label": "Bärisch",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 7323.60986328125,
+      "last": 7331.43994140625,
       "date": "2026-12-30",
       "unit": "USD",
       "kind": "Kassa",
       "source": "Yahoo Finance ^GSPC",
-      "time": "2026-12-30T20:28:01+00:00"
+      "time": "2026-12-30T21:12:53+00:00"
      },
      "price_source": "Yahoo Finance ^GSPC",
      "factors": [
@@ -4622,18 +4622,18 @@
        "short": "COT",
        "label": "COT: Positionierung großer Spekulanten",
        "kind": "market",
-       "score": -1,
+       "score": -2,
        "usd_score": null,
        "available": true,
-       "value": "Netto short 112,2 Tsd. Kontrakte",
-       "detail": "COT-Index 47 von 100 (52 Wochen) · 2-Wochen-Veränderung −2,3 % des Open Interest",
-       "date": "2026-12-21",
-       "period": "Stand 21.12.2026",
+       "value": "Netto short 142,7 Tsd. Kontrakte",
+       "detail": "COT-Index 34 von 100 (52 Wochen) · 2-Wochen-Veränderung −5,6 % des Open Interest",
+       "date": "2026-12-28",
+       "period": "Stand 28.12.2026",
        "source": "CFTC",
        "metrics": {
-        "net": -112151.0,
-        "cot_index": 46.8,
-        "change_2w_oi": -0.0233
+        "net": -142663.0,
+        "cot_index": 33.7,
+        "change_2w_oi": -0.0561
        }
       },
       {
@@ -4641,17 +4641,17 @@
        "short": "Retail",
        "label": "Retail-Sentiment (kontra)",
        "kind": "market",
-       "score": 0,
+       "score": -1,
        "usd_score": null,
        "available": true,
-       "value": "Kleinspekulanten durchschnittlich (Index 52/100)",
-       "detail": "65 % ihrer Positionen long; Index = Lage in der 52-Wochen-Spanne · CFTC, nicht meldepflichtige Positionen · kontra: ungewöhnlich viele Longs = bärisch",
-       "date": "2026-12-21",
-       "period": "Stand 21.12.2026",
+       "value": "Kleinspekulanten so long wie selten (Index 65/100)",
+       "detail": "67 % ihrer Positionen long; Index = Lage in der 52-Wochen-Spanne · CFTC, nicht meldepflichtige Positionen · kontra: ungewöhnlich viele Longs = bärisch",
+       "date": "2026-12-28",
+       "period": "Stand 28.12.2026",
        "source": "CFTC",
        "metrics": {
-        "small_index": 52.5,
-        "long_share": 65.1
+        "small_index": 65.3,
+        "long_share": 66.8
        }
       },
       {
@@ -4682,15 +4682,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 7.323,61 · SMA50 7.386,53 (fallend) · SMA200 7.401,99",
+       "detail": "Kurs 7.331,44 · SMA50 7.386,68 (fallend) · SMA200 7.402,03",
        "date": "2026-12-30",
        "period": "Stand 30.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 7323.60986328125,
-        "sma_fast": 7386.526181640625,
-        "sma_slow": 7401.990014648438,
-        "slope": -90.77740234375051
+        "close": 7331.43994140625,
+        "sma_fast": 7386.682783203125,
+        "sma_slow": 7402.029165039063,
+        "slope": -90.62080078125018
        }
       },
       {
@@ -4972,17 +4972,17 @@
      "id": "NAS100",
      "name": "Nasdaq 100",
      "ticker": "NDX",
-     "total": 0,
+     "total": 1,
      "label": "Neutral",
      "n_factors": 15,
      "max_abs": 30,
      "price": {
-      "last": 27510.5390625,
+      "last": 27555.18359375,
       "date": "2026-12-30",
       "unit": "USD",
       "kind": "Kassa",
       "source": "Yahoo Finance ^NDX",
-      "time": "2026-12-30T20:28:00+00:00"
+      "time": "2026-12-30T21:12:53+00:00"
      },
      "price_source": "Yahoo Finance ^NDX",
      "factors": [
@@ -4994,15 +4994,15 @@
        "score": 2,
        "usd_score": null,
        "available": true,
-       "value": "Netto long 41,2 Tsd. Kontrakte",
-       "detail": "COT-Index 83 von 100 (52 Wochen) · 2-Wochen-Veränderung +5,1 % des Open Interest",
-       "date": "2026-12-21",
-       "period": "Stand 21.12.2026",
+       "value": "Netto long 40,3 Tsd. Kontrakte",
+       "detail": "COT-Index 82 von 100 (52 Wochen) · 2-Wochen-Veränderung +8,8 % des Open Interest",
+       "date": "2026-12-28",
+       "period": "Stand 28.12.2026",
        "source": "CFTC",
        "metrics": {
-        "net": 41209.0,
-        "cot_index": 82.6,
-        "change_2w_oi": 0.0512
+        "net": 40290.0,
+        "cot_index": 81.7,
+        "change_2w_oi": 0.0879
        }
       },
       {
@@ -5010,17 +5010,17 @@
        "short": "Retail",
        "label": "Retail-Sentiment (kontra)",
        "kind": "market",
-       "score": 0,
+       "score": 1,
        "usd_score": null,
        "available": true,
-       "value": "Kleinspekulanten durchschnittlich (Index 39/100)",
-       "detail": "57 % ihrer Positionen long; Index = Lage in der 52-Wochen-Spanne · CFTC, nicht meldepflichtige Positionen · kontra: ungewöhnlich viele Longs = bärisch",
-       "date": "2026-12-21",
-       "period": "Stand 21.12.2026",
+       "value": "Kleinspekulanten so wenig long wie selten (Index 33/100)",
+       "detail": "55 % ihrer Positionen long; Index = Lage in der 52-Wochen-Spanne · CFTC, nicht meldepflichtige Positionen · kontra: ungewöhnlich viele Longs = bärisch",
+       "date": "2026-12-28",
+       "period": "Stand 28.12.2026",
        "source": "CFTC",
        "metrics": {
-        "small_index": 38.8,
-        "long_share": 56.5
+        "small_index": 32.8,
+        "long_share": 55.3
        }
       },
       {
@@ -5051,15 +5051,15 @@
        "usd_score": null,
        "available": true,
        "value": "Kurs unter SMA200",
-       "detail": "Kurs 27.510,54 · SMA50 27.544,75 (fallend) · SMA200 28.346,79",
+       "detail": "Kurs 27.555,18 · SMA50 27.545,64 (fallend) · SMA200 28.347,01",
        "date": "2026-12-30",
        "period": "Stand 30.12.2026",
        "source": "Kurse",
        "metrics": {
-        "close": 27510.5390625,
-        "sma_fast": 27544.748515625,
-        "sma_slow": 28346.790478515624,
-        "slope": -557.1923046874981
+        "close": 27555.18359375,
+        "sma_fast": 27545.64140625,
+        "sma_slow": 28347.013701171876,
+        "slope": -556.2994140624978
        }
       },
       {
@@ -5655,7 +5655,7 @@
  ],
  "crowd": {
   "configured": true,
-  "time": "2026-12-30 21:27"
+  "time": "2026-12-30 22:12"
  },
  "sources": [
   {
@@ -5670,7 +5670,7 @@
   {
    "name": "FRED A191RL1Q225SBEA",
    "ok": true,
-   "source": "FRED",
+   "source": "FRED, geladen 30.12. 21:27",
    "rows": 87,
    "last": "2026-07-01",
    "stale": false,
@@ -5679,7 +5679,7 @@
   {
    "name": "FRED INDPRO",
    "ok": true,
-   "source": "FRED",
+   "source": "FRED, geladen 30.12. 21:27",
    "rows": 263,
    "last": "2026-11-01",
    "stale": false,
@@ -5688,7 +5688,7 @@
   {
    "name": "FRED RSAFS",
    "ok": true,
-   "source": "FRED",
+   "source": "FRED, geladen 30.12. 21:27",
    "rows": 263,
    "last": "2026-11-01",
    "stale": false,
@@ -5697,7 +5697,7 @@
   {
    "name": "FRED UMCSENT",
    "ok": true,
-   "source": "FRED",
+   "source": "FRED, geladen 30.12. 21:27",
    "rows": 263,
    "last": "2026-11-01",
    "stale": false,
@@ -5706,7 +5706,7 @@
   {
    "name": "FRED PAYEMS",
    "ok": true,
-   "source": "FRED",
+   "source": "FRED, geladen 30.12. 21:27",
    "rows": 263,
    "last": "2026-11-01",
    "stale": false,
@@ -5715,7 +5715,7 @@
   {
    "name": "FRED UNRATE",
    "ok": true,
-   "source": "FRED",
+   "source": "FRED, geladen 30.12. 21:27",
    "rows": 262,
    "last": "2026-11-01",
    "stale": false,
@@ -5724,7 +5724,7 @@
   {
    "name": "FRED CPIAUCSL",
    "ok": true,
-   "source": "FRED",
+   "source": "FRED, geladen 30.12. 21:27",
    "rows": 262,
    "last": "2026-11-01",
    "stale": false,
@@ -5733,7 +5733,7 @@
   {
    "name": "FRED DGS2",
    "ok": true,
-   "source": "FRED",
+   "source": "FRED, geladen 30.12. 21:27",
    "rows": 5500,
    "last": "2026-12-28",
    "stale": false,
@@ -5742,7 +5742,7 @@
   {
    "name": "FRED DFII10",
    "ok": true,
-   "source": "FRED",
+   "source": "FRED, geladen 30.12. 21:27",
    "rows": 5500,
    "last": "2026-12-28",
    "stale": false,
@@ -5751,7 +5751,7 @@
   {
    "name": "FRED SP500 (Prüfung)",
    "ok": true,
-   "source": "FRED",
+   "source": "FRED, geladen 30.12. 21:27",
    "rows": 751,
    "last": "2026-12-29",
    "stale": false,
@@ -5760,7 +5760,7 @@
   {
    "name": "FRED NASDAQ100 (Prüfung)",
    "ok": true,
-   "source": "FRED",
+   "source": "FRED, geladen 30.12. 21:27",
    "rows": 751,
    "last": "2026-12-29",
    "stale": false,
@@ -5780,7 +5780,7 @@
    "ok": true,
    "source": "CFTC API",
    "rows": 400,
-   "last": "2026-12-21",
+   "last": "2026-12-28",
    "stale": false,
    "error": ""
   },
@@ -5789,7 +5789,7 @@
    "ok": true,
    "source": "CFTC API",
    "rows": 400,
-   "last": "2026-12-21",
+   "last": "2026-12-28",
    "stale": false,
    "error": ""
   },
@@ -5798,7 +5798,7 @@
    "ok": true,
    "source": "CFTC API",
    "rows": 400,
-   "last": "2026-12-21",
+   "last": "2026-12-28",
    "stale": false,
    "error": ""
   },
@@ -5807,7 +5807,7 @@
    "ok": true,
    "source": "CFTC API",
    "rows": 400,
-   "last": "2026-12-21",
+   "last": "2026-12-28",
    "stale": false,
    "error": ""
   },
@@ -5816,7 +5816,7 @@
    "ok": true,
    "source": "CFTC API",
    "rows": 400,
-   "last": "2026-12-21",
+   "last": "2026-12-28",
    "stale": false,
    "error": ""
   },
@@ -5833,7 +5833,7 @@
    "name": "Kurse Silber",
    "ok": true,
    "source": "CNBC XAG= + Swissquote",
-   "rows": 6886,
+   "rows": 6624,
    "last": "2026-12-30",
    "stale": false,
    "error": ""
@@ -5906,7 +5906,7 @@
   {
    "name": "Gegenprobe TradingView",
    "status": "ok",
-   "message": "Kurse sowie 50- und 200-Tage-Linien stimmen mit TradingView überein (Kursabweichung: Gold 0,03 %, Silber 0,00 %, Dollar-Index 0,00 %, S&P 500 0,13 %, Nasdaq 100 0,24 %)",
+   "message": "Kurse sowie 50- und 200-Tage-Linien stimmen mit TradingView überein (Kursabweichung: Gold 0,00 %, Silber 0,00 %, Dollar-Index 0,00 %, S&P 500 0,00 %, Nasdaq 100 0,03 %)",
    "fixed": false
   },
   {
@@ -5948,7 +5948,7 @@
   {
    "name": "Retail-Sentiment",
    "status": "ok",
-   "message": "Myfxbook-Daten vom 30.12.2026, 21:27 Uhr",
+   "message": "Myfxbook-Daten vom 30.12.2026, 22:12 Uhr",
    "fixed": false
   }
  ],
