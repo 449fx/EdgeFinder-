@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T10:00+01:00",
- "generated_label": "01.01.2027, 10:00 Uhr",
+ "generated_at": "2027-01-01T10:48+01:00",
+ "generated_label": "01.01.2027, 10:48 Uhr",
  "thresholds": {
   "very": 10,
   "mild": 4
@@ -93,7 +93,7 @@
        "value": "55 % long · 45 % short",
        "detail": "Myfxbook XAUUSD · kontra: viele Privattrader long = bärisch",
        "date": "2027-01-01",
-       "period": "Stand 01.01. 10:00",
+       "period": "Stand 01.01. 10:48",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 55.0
@@ -386,7 +386,7 @@
        "value": "61 % long · 39 % short",
        "detail": "Myfxbook XAGUSD · kontra: viele Privattrader long = bärisch",
        "date": "2027-01-01",
-       "period": "Stand 01.01. 10:00",
+       "period": "Stand 01.01. 10:48",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 61.0
@@ -679,7 +679,7 @@
        "value": "24 % long · 76 % short",
        "detail": "USD-Positionierung aus EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF (gewichtet wie der DXY) · kontra: viele Privattrader long = bärisch",
        "date": "2027-01-01",
-       "period": "Stand 01.01. 10:00",
+       "period": "Stand 01.01. 10:48",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 24.3
@@ -1764,7 +1764,7 @@
        "value": "55 % long · 45 % short",
        "detail": "Myfxbook XAUUSD · kontra: viele Privattrader long = bärisch",
        "date": "2027-01-01",
-       "period": "Stand 01.01. 10:00",
+       "period": "Stand 01.01. 10:48",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 55.0
@@ -2075,7 +2075,7 @@
        "value": "61 % long · 39 % short",
        "detail": "Myfxbook XAGUSD · kontra: viele Privattrader long = bärisch",
        "date": "2027-01-01",
-       "period": "Stand 01.01. 10:00",
+       "period": "Stand 01.01. 10:48",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 61.0
@@ -2386,7 +2386,7 @@
        "value": "24 % long · 76 % short",
        "detail": "USD-Positionierung aus EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF (gewichtet wie der DXY) · kontra: viele Privattrader long = bärisch",
        "date": "2027-01-01",
-       "period": "Stand 01.01. 10:00",
+       "period": "Stand 01.01. 10:48",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 24.3
@@ -3543,7 +3543,7 @@
        "value": "55 % long · 45 % short",
        "detail": "Myfxbook XAUUSD · kontra: viele Privattrader long = bärisch",
        "date": "2027-01-01",
-       "period": "Stand 01.01. 10:00",
+       "period": "Stand 01.01. 10:48",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 55.0
@@ -3911,7 +3911,7 @@
        "value": "61 % long · 39 % short",
        "detail": "Myfxbook XAGUSD · kontra: viele Privattrader long = bärisch",
        "date": "2027-01-01",
-       "period": "Stand 01.01. 10:00",
+       "period": "Stand 01.01. 10:48",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 61.0
@@ -4279,7 +4279,7 @@
        "value": "24 % long · 76 % short",
        "detail": "USD-Positionierung aus EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF (gewichtet wie der DXY) · kontra: viele Privattrader long = bärisch",
        "date": "2027-01-01",
-       "period": "Stand 01.01. 10:00",
+       "period": "Stand 01.01. 10:48",
        "source": "Myfxbook",
        "metrics": {
         "long_pct": 24.3
@@ -5682,7 +5682,7 @@
  ],
  "crowd": {
   "configured": true,
-  "time": "2027-01-01 10:00"
+  "time": "2027-01-01 10:48"
  },
  "sources": [
   {
@@ -5697,7 +5697,7 @@
   {
    "name": "FRED A191RL1Q225SBEA",
    "ok": true,
-   "source": "FRED, geladen 01.01. 09:11",
+   "source": "FRED",
    "rows": 87,
    "last": "2026-07-01",
    "stale": false,
@@ -5706,7 +5706,7 @@
   {
    "name": "FRED INDPRO",
    "ok": true,
-   "source": "FRED, geladen 01.01. 09:11",
+   "source": "FRED",
    "rows": 263,
    "last": "2026-11-01",
    "stale": false,
@@ -5715,7 +5715,7 @@
   {
    "name": "FRED RSAFS",
    "ok": true,
-   "source": "FRED, geladen 01.01. 09:11",
+   "source": "FRED",
    "rows": 263,
    "last": "2026-11-01",
    "stale": false,
@@ -5724,7 +5724,7 @@
   {
    "name": "FRED UMCSENT",
    "ok": true,
-   "source": "FRED, geladen 01.01. 09:11",
+   "source": "FRED",
    "rows": 263,
    "last": "2026-11-01",
    "stale": false,
@@ -5733,7 +5733,7 @@
   {
    "name": "FRED PAYEMS",
    "ok": true,
-   "source": "FRED, geladen 01.01. 09:11",
+   "source": "FRED",
    "rows": 263,
    "last": "2026-11-01",
    "stale": false,
@@ -5742,7 +5742,7 @@
   {
    "name": "FRED UNRATE",
    "ok": true,
-   "source": "FRED, geladen 01.01. 09:11",
+   "source": "FRED",
    "rows": 262,
    "last": "2026-11-01",
    "stale": false,
@@ -5751,7 +5751,7 @@
   {
    "name": "FRED CPIAUCSL",
    "ok": true,
-   "source": "FRED, geladen 01.01. 09:11",
+   "source": "FRED",
    "rows": 262,
    "last": "2026-11-01",
    "stale": false,
@@ -5760,7 +5760,7 @@
   {
    "name": "FRED DGS2",
    "ok": true,
-   "source": "FRED, geladen 01.01. 09:11",
+   "source": "FRED",
    "rows": 5502,
    "last": "2026-12-30",
    "stale": false,
@@ -5769,7 +5769,7 @@
   {
    "name": "FRED DFII10",
    "ok": true,
-   "source": "FRED, geladen 01.01. 09:11",
+   "source": "FRED",
    "rows": 5502,
    "last": "2026-12-30",
    "stale": false,
@@ -5778,7 +5778,7 @@
   {
    "name": "FRED SP500 (Prüfung)",
    "ok": true,
-   "source": "FRED, geladen 01.01. 09:11",
+   "source": "FRED",
    "rows": 752,
    "last": "2026-12-30",
    "stale": false,
@@ -5787,7 +5787,7 @@
   {
    "name": "FRED NASDAQ100 (Prüfung)",
    "ok": true,
-   "source": "FRED, geladen 01.01. 09:11",
+   "source": "FRED",
    "rows": 753,
    "last": "2026-12-31",
    "stale": false,
@@ -5975,7 +5975,7 @@
   {
    "name": "Retail-Sentiment",
    "status": "ok",
-   "message": "Myfxbook-Daten vom 01.01.2027, 10:00 Uhr",
+   "message": "Myfxbook-Daten vom 01.01.2027, 10:48 Uhr",
    "fixed": false
   }
  ],
